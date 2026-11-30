@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   AEAI design tokens
+   Emerald (brand) · Ivory (canvas) · Ink (charcoal text) · Saffron (accent)
+   ------------------------------------------------------------------ */
+@theme {
+  --color-emerald-50: #eff7f2;
+  --color-emerald-100: #dcefe4;
+  --color-emerald-200: #b6dcc8;
+  --color-emerald-300: #84c1a4;
+  --color-emerald-400: #4f9f7e;
+  --color-emerald-500: #2b8262;
+  --color-emerald-600: #1c6b50;
+  --color-emerald-700: #155841;
+  --color-emerald-800: #114634;
+  --color-emerald-900: #0c3427;
+  --color-emerald-950: #06211a;
+
+  --color-ivory-50: #fdfcf8;
+  --color-ivory-100: #f9f6ee;
+  --color-ivory-200: #f1ebdc;
+  --color-ivory-300: #e5dcc5;
+  --color-ivory-400: #d3c5a5;
+
+  --color-ink-950: #111513;
+  --color-ink-900: #1a1f1c;
+  --color-ink-800: #272d2a;
+  --color-ink-700: #3a423e;
+  --color-ink-600: #535c57;
+  --color-ink-500: #737c77;
+  --color-ink-400: #9aa29e;
+  --color-ink-300: #c4c9c6;
+  --color-ink-200: #dfe2e0;
+  --color-ink-100: #eef0ef;
+
+  --color-saffron-50: #fcf6ea;
+  --color-saffron-100: #f7e8c8;
+  --color-saffron-300: #e2bb6d;
+  --color-saffron-500: #c38f2c;
+  --color-saffron-600: #a5751f;
+  --color-saffron-700: #835b17;
+
+  --color-coral-50: #fcf0ec;
+  --color-coral-100: #f8dcd3;
+  --color-coral-500: #c0553b;
+  --color-coral-600: #a5422b;
+  --color-coral-700: #86331f;
+
+  --color-sky-50: #eef5f9;
+  --color-sky-100: #d9e8f1;
+  --color-sky-600: #2f6a8c;
+  --color-sky-700: #24536f;
+
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Fraunces Variable", ui-serif, Georgia, serif;
+  --font-arabic: "Noto Naskh Arabic Variable", "IBM Plex Sans Arabic", "Geeza Pro", "Arabic Typesetting", serif;
+  --font-arabic-ui: "IBM Plex Sans Arabic", "Noto Naskh Arabic Variable", system-ui, sans-serif;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-3xl: 1.75rem;
+
+  --shadow-soft: 0 1px 2px rgb(17 21 19 / 0.04), 0 4px 16px -4px rgb(17 21 19 / 0.08);
+  --shadow-lift: 0 2px 4px rgb(17 21 19 / 0.05), 0 12px 32px -8px rgb(17 21 19 / 0.16);
+  --shadow-ring: 0 0 0 4px rgb(43 130 98 / 0.18);
+
+  --animate-rise: rise 420ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-pop: pop 360ms cubic-bezier(0.2, 0.9, 0.3, 1.3) both;
+  --animate-shake: shake 380ms ease-in-out both;
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes pop {
+    0% { opacity: 0; transform: scale(0.92); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20%, 60% { transform: translateX(-5px); }
+    40%, 80% { transform: translateX(5px); }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply bg-ivory-100 text-ink-900 font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  ::selection {
+    background: var(--color-emerald-200);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-emerald-500);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  h1, h2, h3 {
+    @apply font-display text-ink-950;
+    font-optical-sizing: auto;
+    letter-spacing: -0.015em;
+  }
+  /* Arabic: generous size and line-height for learners, correct shaping and bidi. */
+  :lang(ar) {
+    font-family: var(--font-arabic);
+    line-height: 1.85;
+    letter-spacing: 0;
+    font-feature-settings: normal;
+  }
+  [dir="rtl"] { unicode-bidi: isolate; }
+  input:lang(ar), textarea:lang(ar), input[dir="rtl"], textarea[dir="rtl"] {
+    font-family: var(--font-arabic);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 1ms !important;
+      transition-duration: 1ms !important;
+    }
+  }
+}
+
+@layer components {
+  .translit {
+    @apply text-ink-600 italic;
+    font-feature-settings: "ss01";
+  }
+  .eyebrow {
+    @apply text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-emerald-700;
+  }
+  .prose-aeai {
+    @apply text-ink-800 leading-relaxed;
+  }
+  .prose-aeai p { @apply my-3; }
+  .prose-aeai strong { @apply font-semibold text-ink-950; }
+  .prose-aeai ul { @apply my-3 list-disc ps-5 space-y-1; }
+  .prose-aeai table { @apply my-4 w-full border-collapse text-sm overflow-hidden rounded-xl; }
+  .prose-aeai th { @apply bg-emerald-50 text-start font-semibold text-emerald-900 px-3 py-2 border-b border-emerald-100; }
+  .prose-aeai td { @apply px-3 py-2 border-b border-ink-100 align-top; }
+  .prose-aeai em { @apply text-ink-700; }
+  .pattern-arch {
+    background-image: radial-gradient(circle at 1px 1px, rgb(12 52 39 / 0.07) 1px, transparent 0);
+    background-size: 22px 22px;
+  }
+}

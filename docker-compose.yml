@@ -1,0 +1,47 @@
+# Development / single-host deployment. `docker compose up --build`, then open http://localhost:3000
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: aeai
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-aeai_dev_password}
+      POSTGRES_DB: aeai
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U aeai"]
+      interval: 3s
+      retries: 20
+
+  migrate:
+    build: ./backend
+    env_file: [.env]
+    environment:
+      AEAI_DATABASE_URL: postgresql+psycopg://aeai:${POSTGRES_PASSWORD:-aeai_dev_password}@db:5432/aeai
+    command: ["python", "-m", "app.cli", "predeploy"]
+    depends_on:
+      db: { condition: service_healthy }
+
+  api:
+    build: ./backend
+    env_file: [.env]
+    environment:
+      AEAI_DATABASE_URL: postgresql+psycopg://aeai:${POSTGRES_PASSWORD:-aeai_dev_password}@db:5432/aeai
+      # Ollama on the host machine (optional): set AEAI_AI_PROVIDER=ollama in .env
+      AEAI_OLLAMA_BASE_URL: ${AEAI_OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+    volumes: [media:/app/var]
+    depends_on:
+      migrate: { condition: service_completed_successfully }
+    ports: ["8000:8000"]
+
+  web:
+    build:
+      context: ./frontend
+      args: { AEAI_API_URL: http://api:8000 }
+    environment:
+      AEAI_API_URL: http://api:8000
+    depends_on: [api]
+    ports: ["3000:3000"]
+
+volumes:
+  pgdata:
+  media:

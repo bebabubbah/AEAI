@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AEAI dataset record",
+  "type": "object",
+  "required": ["id", "task", "input", "output", "dialect", "review_status", "provenance"],
+  "properties": {
+    "id": {"type": "string", "description": "Stable id, e.g. vocab:12 or sentence:40"},
+    "task": {"enum": ["translate_en_to_emirati", "translate_emirati_to_en", "transliterate_ar_to_latn", "transliterate_latn_to_ar", "msa_to_emirati", "correction", "dialogue_turn"]},
+    "input": {"type": "string"},
+    "output": {"type": "string"},
+    "alternatives": {"type": "array", "items": {"type": "string"}, "description": "Other accepted outputs (spelling variants etc.)"},
+    "dialect": {"const": "emirati"},
+    "script": {"enum": ["ar", "latn", "mixed"]},
+    "review_status": {"enum": ["draft", "awaiting_review", "approved", "published", "rejected"]},
+    "provenance": {
+      "type": "object",
+      "required": ["source", "license"],
+      "properties": {
+        "source": {"type": "string", "description": "e.g. aeai-curriculum, partner-recordings-2027"},
+        "source_ref": {"type": "string"},
+        "license": {"type": "string"},
+        "author": {"type": "string", "description": "Team or pseudonymous contributor id, never personal data"},
+        "consent": {"type": "boolean"},
+        "exported_at": {"type": "string", "format": "date-time"}
+      }
+    }
+  }
+}

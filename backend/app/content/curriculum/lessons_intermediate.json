@@ -1,0 +1,61 @@
+[
+  {
+    "slug": "invitations",
+    "title": "Invitations & plans",
+    "description": "Invite people, accept warmly, or decline politely.",
+    "objectives": ["Invite someone with تعال / تعالي", "Ask whether someone is free", "Accept or decline politely with السموحة"],
+    "notes": "Hospitality is central to Emirati culture, and invitations are frequent and sincere. Declining is fine, but it's polite to apologise (**السموحة**, is-samūḥa) and give a reason.\n\nImperatives change by gender: **تعال** (taʿāl) to a man, **تعالي** (taʿālī) to a woman.",
+    "difficulty": 3, "minutes": 10, "xp": 35, "free": false,
+    "grammar": ["imperatives-gender"],
+    "vocabulary": [
+      {"ar": "تعال", "tr": "taʿāl", "trv": ["ta3al", "taal", "ta3aal"], "en": "come (to a man)", "pos": "verb", "gender": "m", "tags": ["invitations", "verbs"]},
+      {"ar": "تعالي", "tr": "taʿālī", "trv": ["ta3ali", "taali"], "en": "come (to a woman)", "pos": "verb", "gender": "f", "tags": ["invitations", "verbs"]},
+      {"ar": "فاضي", "tr": "fāḍī", "trv": ["fadhi", "fadi", "fa6i", "faadhi"], "en": "free, not busy (man)", "pos": "adjective", "gender": "m", "tags": ["invitations"]},
+      {"ar": "مشغول", "tr": "mashghūl", "trv": ["mashghool", "mash8ool", "mashgool"], "en": "busy (man)", "pos": "adjective", "gender": "m", "tags": ["invitations"]},
+      {"ar": "أكيد", "tr": "akīd", "trv": ["akeed", "akid"], "en": "of course, sure", "pos": "adverb", "tags": ["invitations"]},
+      {"ar": "السموحة", "tr": "is-samūḥa", "trv": ["el samoo7a", "alsamoha", "essamoo7a", "samoha"], "en": "sorry / excuse me", "pos": "phrase", "note": "A characteristically Emirati way to apologise.", "tags": ["invitations", "politeness"]},
+      {"ar": "العشا", "tr": "il-ʿasha", "trv": ["el 3asha", "al asha", "il 3asha"], "arv": ["العشاء"], "en": "dinner", "pos": "noun", "tags": ["food", "invitations"]},
+      {"ar": "عزيمة", "tr": "ʿazīma", "trv": ["3azeema", "azima", "3azima"], "en": "invitation / hosted meal", "pos": "noun", "tags": ["invitations", "culture"]},
+      {"ar": "عندنا", "tr": "ʿindanā", "trv": ["3indana", "endana", "3endna"], "en": "at our place / we have", "pos": "preposition", "tags": ["invitations"]}
+    ],
+    "examples": [
+      {"ar": "انت فاضي باچر؟", "tr": "inta fāḍī bāchir?", "en": "Are you free tomorrow?", "sp": "A"},
+      {"ar": "تعال عندنا على العشا.", "tr": "taʿāl ʿindanā ʿala il-ʿasha.", "en": "Come to ours for dinner.", "sp": "A"},
+      {"ar": "أكيد، إن شاء الله!", "tr": "akīd, in shāʾ allāh!", "en": "Of course, God willing!", "sp": "B"},
+      {"ar": "السموحة، أنا مشغول باچر.", "tr": "is-samūḥa, ana mashghūl bāchir.", "en": "Sorry, I'm busy tomorrow.", "sp": "B"}
+    ],
+    "exercises": [
+      {"type": "conversation_response", "instruction": "Accept the invitation.", "skills": ["invitations", "conversation"],
+       "payload": {"context": [{"speaker": "A", "ar": "انت فاضي باچر؟ تعال عندنا على العشا.", "latn": "inta fāḍī bāchir? taʿāl ʿindanā ʿala il-ʿasha.", "en": "Are you free tomorrow? Come to ours for dinner."}], "task": "Accept the invitation warmly."},
+       "grading": {"rubric": [{"id": "accept", "description": "Accept (e.g. أكيد / إن شاء الله / إي)", "patterns": ["أكيد", "إن شاء الله", "إي", "زين", "akīd", "in shāʾ allāh", "ī"]}], "min_words": 1},
+       "answers": [{"text": "أكيد، إن شاء الله!", "script": "ar"}, {"text": "akīd, in shāʾ allāh!", "script": "latn"}],
+       "hints": ["أكيد = of course."],
+       "explanation": "أكيد، إن شاء الله! is a warm acceptance."},
+      {"type": "conversation_response", "instruction": "Decline politely.", "skills": ["invitations", "conversation", "politeness"],
+       "payload": {"context": [{"speaker": "A", "ar": "انت فاضي باچر؟ تعال عندنا على العشا.", "latn": "inta fāḍī bāchir? taʿāl ʿindanā ʿala il-ʿasha.", "en": "Are you free tomorrow? Come to ours for dinner."}], "task": "Decline politely: apologise and say you're busy."},
+       "grading": {"rubric": [
+         {"id": "sorry", "description": "Apologise (السموحة)", "patterns": ["السموحة", "is-samūḥa", "samūḥa", "آسف", "سامحني"]},
+         {"id": "busy", "description": "Say you're busy (مشغول)", "patterns": ["مشغول", "mashghūl"]}
+       ], "min_words": 2},
+       "answers": [{"text": "السموحة، أنا مشغول باچر.", "script": "ar"}, {"text": "is-samūḥa, ana mashghūl bāchir.", "script": "latn"}],
+       "hints": ["Start with السموحة.", "Busy = مشغول."],
+       "explanation": "السموحة، أنا مشغول باچر."},
+      {"type": "translation", "instruction": "Translate into Emirati Arabic.", "skills": ["invitations", "translation"],
+       "payload": {"source": {"text": "Are you free tomorrow? (to a man)", "script": "en"}, "target": "emirati"},
+       "answers": [{"text": "انت فاضي باچر", "script": "ar"}, {"text": "inta fāḍī bāchir", "script": "latn"}, {"kind": "accepted", "text": "فاضي باچر", "script": "ar"}, {"kind": "accepted", "text": "fāḍī bāchir", "script": "latn"}],
+       "hints": ["Free = فاضي, tomorrow = باچر."],
+       "explanation": "انت فاضي باچر؟"},
+      {"type": "writing", "instruction": "Write an invitation.", "skills": ["invitations", "writing"],
+       "payload": {"task": "Write a short message inviting a friend to dinner at your place tomorrow.", "suggested_words": ["تعال", "عندنا", "العشا", "باچر"]},
+       "grading": {"rubric": [
+         {"id": "invite", "description": "Invite them (تعال / تعالي)", "patterns": ["تعال", "تعالي", "taʿāl", "taʿālī"]},
+         {"id": "when", "description": "Say when (باچر)", "patterns": ["باچر", "باكر", "bāchir"]},
+         {"id": "meal", "description": "Mention the meal (العشا / عزيمة)", "patterns": ["العشا", "عشا", "عزيمة", "il-ʿasha", "ʿasha", "ʿazīma", "غدا", "ghadā"]}
+       ], "min_words": 4},
+       "answers": [{"text": "تعال عندنا باچر على العشا.", "script": "ar"}, {"text": "taʿāl ʿindanā bāchir ʿala il-ʿasha.", "script": "latn"}],
+       "hints": ["تعال عندنا … (taʿāl ʿindanā …)"],
+       "explanation": "For example: تعال عندنا باچر على العشا."}
+    ],
+    "generate": ["matching", "meaning_choice", "transliteration_spelling"]
+  }
+]

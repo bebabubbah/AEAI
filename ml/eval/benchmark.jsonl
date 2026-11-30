@@ -1,0 +1,24 @@
+{"id":"tl-01","task":"latn_to_ar","input":"sh7alak","expected":"شحالك","note":"Arabizi digit"}
+{"id":"tl-02","task":"latn_to_ar","input":"shhalich","expected":"شحالج","note":"feminine"}
+{"id":"tl-03","task":"latn_to_ar","input":"sabah el kheir","expected":"صباح الخير","note":"article spelling"}
+{"id":"tl-04","task":"latn_to_ar","input":"inshallah","expected":"إن شاء الله","note":"no word boundaries"}
+{"id":"tl-05","task":"latn_to_ar","input":"zain","expected":"زين","note":"ē as ai"}
+{"id":"tl-06","task":"latn_to_ar","input":"wayed","expected":"وايد","note":"vowel spelling"}
+{"id":"tl-07","task":"latn_to_ar","input":"bachir","expected":"باچر","note":"Gulf ch"}
+{"id":"tl-08","task":"latn_to_ar","input":"5alas","expected":"خلاص","note":"5 = kh"}
+{"id":"tl-09","task":"latn_to_ar","input":"3ashara","expected":"عشرة","note":"3 = ayn"}
+{"id":"tl-10","task":"latn_to_ar","input":"mashkoor","expected":"مشكور","note":"oo"}
+{"id":"ta-01","task":"ar_to_latn","input":"صباح الخير","expected":"ṣabāḥ il-khēr"}
+{"id":"ta-02","task":"ar_to_latn","input":"شحالك","expected":"shḥālak"}
+{"id":"ta-03","task":"ar_to_latn","input":"باكر","expected":"bāchir","note":"Arabic spelling variant"}
+{"id":"ta-04","task":"ar_to_latn","input":"وايد","expected":"wāyid"}
+{"id":"cl-01","task":"classify","input":"أريد","expected":"msa"}
+{"id":"cl-02","task":"classify","input":"قهوه","expected":"spelling_variant"}
+{"id":"cl-03","task":"classify","input":"شحالكك","expected":"misspelled"}
+{"id":"cl-04","task":"classify","input":"وايد","expected":"ok"}
+{"id":"cl-05","task":"classify","input":"ماذا","expected":"msa"}
+{"id":"cl-06","task":"classify","input":"كمبيوتر","expected":"unverified","note":"not in lexicon: must not guess"}
+{"id":"cl-07","task":"classify","input":"باكر","expected":"spelling_variant"}
+{"id":"qa-01","task":"teacher","input":"How do I say tomorrow?","expected":"باچر"}
+{"id":"qa-02","task":"teacher","input":"How do I say thank you?","expected":"مشكور","expected_any":["مشكور","شكرا"]}
+{"id":"qa-03","task":"teacher","input":"How do I say very?","expected":"وايد"}

@@ -1,0 +1,16 @@
+# PLAN ONLY: this configuration has NOT been run. No fine-tuned AEAI model exists yet.
+# Prerequisite: a native-speaker-approved dataset (review_status in [approved, published]).
+experiment: aeai-lora-000
+base_model: Qwen/Qwen2.5-1.5B-Instruct   # third-party open weights; check licence first
+method: lora
+framework: mlx-lm                          # Apple Silicon friendly; fits 8 GB with 4-bit base
+quantization: 4bit
+lora: { rank: 8, alpha: 16, dropout: 0.05, target_modules: [q_proj, v_proj] }
+training: { epochs: 3, batch_size: 4, learning_rate: 1.0e-4, max_seq_len: 512 }
+data:
+  train: ml/datasets/processed/train.jsonl
+  val: ml/datasets/processed/val.jsonl
+  require_review_status: [approved, published]
+evaluation: ml/eval/run_eval.py
+registry_entry:
+  origin: aeai-fine-tuned

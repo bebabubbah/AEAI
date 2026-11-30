@@ -1,0 +1,67 @@
+"""Import every model so Base.metadata is complete (used by Alembic and tests)."""
+
+from app.models.admin import AuditLog, ContentReview, Organization, OrganizationMember, Subscription
+from app.models.content import (
+    AudioAsset,
+    Course,
+    ExampleSentence,
+    Exercise,
+    ExerciseAnswer,
+    GrammarTopic,
+    Lesson,
+    Level,
+    RoleplayScenario,
+    Unit,
+    VocabularyItem,
+    lesson_grammar,
+    lesson_vocabulary,
+)
+from app.models.progress import (
+    Achievement,
+    ExerciseAttempt,
+    LessonProgress,
+    LessonSession,
+    ReviewItem,
+    UserAchievement,
+    UserWeakness,
+    XpEvent,
+)
+from app.models.tutor import TutorConversation, TutorMessage
+from app.models.user import AuthSession, PasswordResetToken, Profile, Streak, User, UserPreferences
+
+__all__ = [
+    "Achievement",
+    "AudioAsset",
+    "AuditLog",
+    "AuthSession",
+    "ContentReview",
+    "Course",
+    "ExampleSentence",
+    "Exercise",
+    "ExerciseAnswer",
+    "ExerciseAttempt",
+    "GrammarTopic",
+    "Lesson",
+    "LessonProgress",
+    "LessonSession",
+    "Level",
+    "Organization",
+    "OrganizationMember",
+    "PasswordResetToken",
+    "Profile",
+    "ReviewItem",
+    "RoleplayScenario",
+    "Streak",
+    "Subscription",
+    "TutorConversation",
+    "TutorMessage",
+    "Unit",
+    "User",
+    "UserAchievement",
+    "UserPreferences",
+    "UserWeakness",
+    "VocabularyItem",
+    "XpEvent",
+    "lesson_grammar",
+    "lesson_vocabulary",
+]

@@ -1,0 +1,23 @@
+{
+  "_comment": "Source of truth for model provenance. 'origin' must be one of: aeai-software, third-party-open-weights, aeai-fine-tuned, aeai-trained-from-scratch.",
+  "models": [
+    {
+      "id": "aeai-baseline",
+      "version": "0.1.0",
+      "origin": "aeai-software",
+      "description": "Deterministic, curriculum-grounded tutor: lexicon, normalisation, dictionary-first transliteration, rule-based analysis, scripted scenarios.",
+      "trained": false,
+      "location": "backend/app/language, backend/app/services, backend/app/ai",
+      "status": "production default"
+    },
+    {
+      "id": "qwen3.5:2b-q4_K_M",
+      "version": "as distributed via Ollama",
+      "origin": "third-party-open-weights",
+      "description": "Optional local inference for extra explanations. Not trained or modified by AEAI. Output validated against the AEAI lexicon before display.",
+      "trained": false,
+      "license": "See the model's own licence in the Ollama library before any commercial use.",
+      "status": "optional, development"
+    }
+  ]
+}

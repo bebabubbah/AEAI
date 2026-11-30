@@ -1,0 +1,15 @@
+{
+  "_comment": "Placement questions. Deterministic. Thresholds: >=3/4 beginner correct AND >=2/3 elementary => elementary; additionally >=2/3 intermediate => intermediate.",
+  "questions": [
+    {"id": "p1", "level": "beginner", "question": "What is the reply to السلام عليكم?", "options": [{"id": "a", "text": "وعليكم السلام"}, {"id": "b", "text": "صباح النور"}, {"id": "c", "text": "مساء الخير"}], "answer": "a"},
+    {"id": "p2", "level": "beginner", "question": "شحالك؟ means…", "options": [{"id": "a", "text": "What's your name?"}, {"id": "b", "text": "How are you?"}, {"id": "c", "text": "Where are you from?"}], "answer": "b"},
+    {"id": "p3", "level": "beginner", "question": "Which number is خمسة?", "options": [{"id": "a", "text": "3"}, {"id": "b", "text": "8"}, {"id": "c", "text": "5"}], "answer": "c"},
+    {"id": "p4", "level": "beginner", "question": "In the Gulf, عيش means…", "options": [{"id": "a", "text": "bread"}, {"id": "b", "text": "rice"}, {"id": "c", "text": "life"}], "answer": "b"},
+    {"id": "p5", "level": "elementary", "question": "Which is the natural Emirati way to say 'I don't know'?", "options": [{"id": "a", "text": "ما أدري"}, {"id": "b", "text": "مب أدري"}, {"id": "c", "text": "لا أدري أنا"}], "answer": "a"},
+    {"id": "p6", "level": "elementary", "question": "Complete: هذا ___ غالي (This isn't expensive.)", "options": [{"id": "a", "text": "ما"}, {"id": "b", "text": "مب"}, {"id": "c", "text": "لا"}], "answer": "b"},
+    {"id": "p7", "level": "elementary", "question": "وين means…", "options": [{"id": "a", "text": "when"}, {"id": "b", "text": "who"}, {"id": "c", "text": "where"}], "answer": "c"},
+    {"id": "p8", "level": "intermediate", "question": "You're inviting a woman. Which is correct?", "options": [{"id": "a", "text": "تعال عندنا"}, {"id": "b", "text": "تعالي عندنا"}, {"id": "c", "text": "تعالوا عندنا"}], "answer": "b"},
+    {"id": "p9", "level": "intermediate", "question": "السموحة is used to…", "options": [{"id": "a", "text": "apologise"}, {"id": "b", "text": "say goodbye"}, {"id": "c", "text": "give directions"}], "answer": "a"},
+    {"id": "p10", "level": "intermediate", "question": "Someone says الله يعطيك العافية. You reply:", "options": [{"id": "a", "text": "وعليكم السلام"}, {"id": "b", "text": "صباح النور"}, {"id": "c", "text": "الله يعافيك"}], "answer": "c"}
+  ]
+}
