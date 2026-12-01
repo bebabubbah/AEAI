@@ -9,6 +9,7 @@ RUN useradd --create-home --uid 10001 aeai && mkdir -p var/media var/outbox && c
 USER aeai
 ENV PATH="/app/.venv/bin:$PATH" PORT=8000
 EXPOSE 8000
-# Migrations + seeding run separately (Railway preDeployCommand, or the compose `migrate` service).
-# --proxy-headers lets uvicorn report https correctly behind Railway's TLS proxy.
-CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT} --proxy-headers --forwarded-allow-ips='*'"]
+# On start: apply migrations + load seed content (idempotent; safe with a single instance), then serve.
+# Hosts that support a separate release step can run `python -m app.cli predeploy` there instead.
+# --proxy-headers lets uvicorn report https correctly behind the host's TLS proxy.
+CMD ["sh", "-c", "python -m app.cli predeploy && exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT} --proxy-headers --forwarded-allow-ips='*'"]

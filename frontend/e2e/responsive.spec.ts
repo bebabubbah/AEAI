@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { deleteOwnAccount } from "./helpers";
 
 test("landing and auth pages render on mobile without horizontal scroll", async ({ page }) => {
   for (const path of ["/", "/login", "/register"]) {
@@ -33,4 +34,5 @@ test("signed-in mobile shell uses bottom navigation", async ({ page }) => {
   await expect(page).toHaveURL(/\/learn/);
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
   expect(overflow).toBeLessThanOrEqual(1);
+  if (process.env.E2E_CLEANUP === "1") await deleteOwnAccount(page);
 });

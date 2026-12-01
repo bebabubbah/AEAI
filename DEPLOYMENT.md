@@ -16,6 +16,19 @@ This guide publishes the Al Ramsa prototype at a public link you can share with 
 
 Expect about **30–45 minutes** the first time.
 
+> **Live deployment (2 Dec 2026):** frontend https://alramsa-prototype.vercel.app · API https://api-production-70ae33a8.up.railway.app
+> (Railway project `alramsa-prototype`, services `api` + `Postgres`, volume `api-volume` at `/app/var`; Vercel project `alramsa-prototype`).
+>
+> Lessons from the first real deploy, already reflected in the code:
+> - Railway **ignored `railway.json`** for a CLI upload (no pre-deploy step, no health check). The Docker image therefore
+>   runs `python -m app.cli predeploy` (migrations + seed, idempotent) **on start**, before Uvicorn. This works on any host.
+> - Railway volumes are root-owned, so the `api` service sets **`RAILWAY_RUN_UID=0`** to allow writing uploaded audio to `/app/var`.
+> - A Vercel project created from the CLI had **no framework set** and served 404s. `frontend/vercel.json` now pins `"framework": "nextjs"`.
+> - Behind the Vercel proxy, the API sees Vercel's IP addresses rather than each visitor's, so per-IP rate limits are shared
+>   across a few buckets. That's fine for a pilot; before a wide launch, pass a signed client-IP header from a Next.js proxy.
+> - The project was deployed with `railway up` / `vercel deploy` from this machine. To redeploy automatically on `git push`,
+>   connect the GitHub repo in each dashboard (Railway: service → Settings → Source; Vercel: Project → Settings → Git).
+
 ---
 
 ## 0. Before you start

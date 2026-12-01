@@ -5,6 +5,7 @@
  */
 import { expect, request, test, type APIRequestContext, type Page } from "@playwright/test";
 import { ADMIN } from "./global-setup";
+import { deleteOwnAccount } from "./helpers";
 
 type Answer = { kind: string; text: string; script: string };
 type Ex = { id: number; type: string; payload: Record<string, unknown>; grading: Record<string, unknown>; answers: Answer[] };
@@ -16,12 +17,25 @@ async function adminApi(baseURL: string): Promise<APIRequestContext> {
   return ctx;
 }
 
-async function answerKey(admin: APIRequestContext, lessonId: number): Promise<Map<string, Ex>> {
-  const r = await admin.get(`/api/admin/content/exercises?parent_id=${lessonId}`);
-  const items = (await r.json()).items as Ex[];
-  // Key by the instruction+type is ambiguous; key by id and look up via the network response instead.
-  return new Map(items.map((e) => [String(e.id), e]));
+const fingerprint = (e: { type: string; payload: Record<string, unknown> }) => `${e.type}|${JSON.stringify(e.payload)}`;
+
+/**
+ * Answer keys come from the admin API of the stack under test, or, when testing a deployed site
+ * without a production admin account (E2E_KEYS_BASE_URL set), from a local copy with identical seed
+ * content, matched by exercise type + payload.
+ */
+async function answerKey(admin: APIRequestContext, lessonSlug: string, sessionExercises: Ex[]): Promise<Ex[]> {
+  const lessons = (await (await admin.get("/api/admin/content/lessons?limit=500")).json()).items as { id: number; slug: string }[];
+  const lesson = lessons.find((l) => l.slug === lessonSlug)!;
+  const items = (await (await admin.get(`/api/admin/content/exercises?parent_id=${lesson.id}`)).json()).items as Ex[];
+  const byPrint = new Map(items.map((e) => [fingerprint(e), e]));
+  return sessionExercises.map((e) => {
+    const k = byPrint.get(fingerprint(e));
+    if (!k) throw new Error(`No answer key for exercise ${e.id} (${e.type})`);
+    return { ...k, id: e.id };
+  });
 }
+
 
 async function answer(page: Page, ex: Ex, wrong = false) {
   const canonical = ex.answers.find((a) => a.kind === "canonical");
@@ -51,7 +65,7 @@ async function answer(page: Page, ex: Ex, wrong = false) {
 }
 
 test("learner journey end to end", async ({ page, baseURL }) => {
-  const admin = await adminApi(baseURL!);
+  const admin = await adminApi(process.env.E2E_KEYS_BASE_URL ?? baseURL!);
   const email = `e2e-${Date.now()}-${Math.random().toString(36).slice(2, 8)}@aeai-tests.dev`;
   const password = "e2e learner password";
 
@@ -91,11 +105,10 @@ test("learner journey end to end", async ({ page, baseURL }) => {
   await expect(page.getByRole("heading", { name: "Greetings", level: 1 })).toBeVisible();
   await expect(page.getByText("صباح الخير").first()).toBeVisible();
   const lessonId = Number(page.url().match(/learn\/(\d+)/)![1]);
-  const key = await answerKey(admin, lessonId);
   const sessionPromise = page.waitForResponse((r) => r.url().includes(`/api/lessons/${lessonId}/sessions`));
   await page.getByRole("link", { name: /Start exercises/ }).click();
   const session = await (await sessionPromise).json();
-  const order: Ex[] = session.exercises.map((e: { id: number }) => key.get(String(e.id))!);
+  const order: Ex[] = await answerKey(admin, "greetings", session.exercises);
 
   // 5. Complete exercises: first one wrong (then retried at the end), rest right.
   const queue = [...order, order[0]];
@@ -154,4 +167,5 @@ test("learner journey end to end", async ({ page, baseURL }) => {
   // The best-score label is shown from the sm breakpoint up; on phones completion shows as a check icon.
   await expect(page.getByText(/Best \d+%/).first()).toBeAttached();
   await admin.dispose();
+  if (process.env.E2E_CLEANUP === "1") await deleteOwnAccount(page);
 });
