@@ -1,7 +1,7 @@
 import clsx, { type ClassValue } from "clsx";
 import { extendTailwindMerge } from "tailwind-merge";
 
-// Teach tailwind-merge about AEAI's custom colour palette and shadows so overrides
+// Teach tailwind-merge about Al Ramsa's custom colour palette and shadows so overrides
 // like <Card className="bg-emerald-900"> win over the component default.
 const twMerge = extendTailwindMerge({
   extend: {

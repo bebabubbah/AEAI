@@ -107,7 +107,7 @@ ACHIEVEMENTS = [
     (
         "first_conversation",
         "First conversation",
-        "Send your first message to the AEAI tutor.",
+        "Send your first message to the Al Ramsa tutor.",
         "message-circle",
         {"metric": "tutor_messages", "threshold": 1},
     ),
@@ -358,10 +358,21 @@ class Loader:
                 )
         self.db.flush()
 
+    # ------------------------------------------------------------ standalone lexicons
+    def load_lexicons(self, folder: Path) -> None:
+        """Vocabulary not attached to a lesson (e.g. the Gahwa subset): browsable, searchable,
+        and used by the tutor and writing checker."""
+        for path in sorted(folder.glob("*.json")):
+            data = json.loads(path.read_text(encoding="utf-8"))
+            for v in data.get("entries", []):
+                self.vocab(v)
+            self.db.flush()
+
     def run(self) -> SeedReport:
         cur = CONTENT_DIR / "curriculum"
         self.load_grammar(cur / "grammar.json")
         self.load_course(cur / "course.json", sorted(cur.glob("lessons_*.json")))
+        self.load_lexicons(CONTENT_DIR / "lexicon")
         self.load_scenarios(CONTENT_DIR / "scenarios" / "scenarios.json")
         self.load_achievements()
         self.db.commit()
@@ -470,7 +481,7 @@ def generate_exercises(spec: dict[str, Any], vocab: list[VocabularyItem]) -> lis
                             "Arabizi numbers are fine: 7 = ḥ, 3 = ʿ, 5 = kh.",
                             f"It starts with “{target.transliteration[:2]}”.",
                         ],
-                        "explanation": f"AEAI writes it {target.transliteration}. Other accepted spellings: "
+                        "explanation": f"Al Ramsa writes it {target.transliteration}. Other accepted spellings: "
                         + (", ".join(target.transliteration_variants[:3]) or "none recorded yet")
                         + ".",
                     },

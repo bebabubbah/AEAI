@@ -1,8 +1,8 @@
 """Optional local inference through Ollama (https://ollama.com), free and self-hosted.
 
 The model used here is a third-party open-weight model (e.g. Qwen). It is NOT an
-AEAI-trained model. Its output is always passed through AEAI validation, which
-flags any Arabic it produces that is not in the reviewed AEAI lexicon.
+Al Ramsa-trained model. Its output is always passed through Al Ramsa validation, which
+flags any Arabic it produces that is not in the reviewed Al Ramsa lexicon.
 """
 
 from __future__ import annotations

@@ -1,4 +1,4 @@
-"""The AEAI tutor.
+"""The Al Ramsa tutor.
 
 Architecture (per learner turn):
 
@@ -140,7 +140,7 @@ def _card_block(entries: list[LexEntry], lang: str) -> dict[str, Any]:
 def _unverified_notice(entries: list[LexEntry]) -> str | None:
     if any(not e.verified for e in entries):
         return (
-            "This content is from AEAI's draft curriculum and is still awaiting native-speaker review. "
+            "This content is from the prototype's draft curriculum and is still awaiting review by native Emirati teachers. "
             "Treat it as a well-informed draft, not a verified reference."
         )
     return None
@@ -254,14 +254,14 @@ def teacher_answer(ctx: TutorContext, text: str, reply: TutorReply) -> TutorRepl
             if top.usage_notes and tr(top.usage_notes, lang):
                 reply.text(tr(top.usage_notes, lang))
             if len(best) > 1:
-                reply.text("Related entries from the AEAI lexicon:")
+                reply.text("Related entries from the Al Ramsa lexicon:")
                 reply.blocks.append(_card_block(best[1:4], lang))
             reply.grounding += [{"kind": e.kind, "id": e.id} for e in best[:4]]
             if n := _unverified_notice(best[:1]):
                 reply.notice("unverified", n)
             return reply
         reply.text(
-            f"I don't have “{phrase}” in the AEAI lexicon yet, so I won't guess at a translation "
+            f"I don't have “{phrase}” in the Al Ramsa lexicon yet, so I won't guess at a translation "
             "that might be wrong. Try a simpler word, or ask about something from your lessons."
         )
         return reply
@@ -309,7 +309,7 @@ def teacher_answer(ctx: TutorContext, text: str, reply: TutorReply) -> TutorRepl
             reply.blocks.append(_card_block(near, lang))
             return reply
         if m:
-            reply.text(f"“{term}” isn't in the AEAI lexicon yet, so I can't give you a verified meaning.")
+            reply.text(f"“{term}” isn't in the Al Ramsa lexicon yet, so I can't give you a verified meaning.")
             return reply
     # 3. grammar / topic questions
     slugs: list[str] = []
@@ -318,7 +318,7 @@ def teacher_answer(ctx: TutorContext, text: str, reply: TutorReply) -> TutorRepl
             slugs += [s for s in topic_slugs if s not in slugs]
     topics = _grammar_topics(ctx.db, slugs[:2])
     if topics:
-        reply.text("Here's what the AEAI curriculum says:")
+        reply.text("Here's what the Al Ramsa curriculum says:")
         for g in topics:
             reply.blocks.append(_grammar_block(g, lang))
             reply.grounding.append({"kind": "grammar", "id": g.id})
@@ -328,12 +328,12 @@ def teacher_answer(ctx: TutorContext, text: str, reply: TutorReply) -> TutorRepl
     # 4. general retrieval
     hits = lex.search(q, lang, limit=4)
     if hits:
-        reply.text("I found these related entries in the AEAI lexicon:")
+        reply.text("I found these related entries in the Al Ramsa lexicon:")
         reply.blocks.append(_card_block(hits, lang))
         reply.grounding += [{"kind": e.kind, "id": e.id} for e in hits]
         return reply
     reply.text(
-        "I couldn't find that in the AEAI curriculum yet. I only teach from reviewed curriculum data, so I'd rather "
+        "I couldn't find that in the Al Ramsa curriculum yet. I only teach from reviewed curriculum data, so I'd rather "
         "say so than guess. Try asking: “How do I say thank you?”, “What does وايد mean?”, or “What's the "
         "difference between Emirati and MSA?”"
     )
@@ -359,7 +359,7 @@ def examine_writing(ctx: TutorContext, text: str, reply: TutorReply) -> TutorRep
 
     if not errors and not suggestions and not unverified:
         reply.text(
-            "This looks right. Every word matches the AEAI lexicon."
+            "This looks right. Every word matches the Al Ramsa lexicon."
             if not variants
             else "This looks right. You used some alternative spellings, which are fine:"
         )
@@ -411,8 +411,8 @@ def examine_writing(ctx: TutorContext, text: str, reply: TutorReply) -> TutorRep
     if unverified:
         reply.notice(
             "unverified",
-            "Words marked “can't verify” aren't in AEAI's lexicon yet. They may be perfectly "
-            "correct; AEAI just won't pretend to know.",
+            "Words marked “can't verify” aren't in Al Ramsa's lexicon yet. They may be perfectly "
+            "correct; Al Ramsa just won't pretend to know.",
         )
     if variants:
         reply.notice(
@@ -834,7 +834,7 @@ def start_conversation(ctx: TutorContext, scenario: RoleplayScenario | None) -> 
         TutorMode.TEACHER.value: "Ask me anything about Emirati Arabic: vocabulary (“How do I say thank you?”), meanings "
         "(“What does وايد mean?”), grammar, pronunciation, or how Emirati differs from Modern Standard Arabic.",
         TutorMode.WRITING_EXAMINER.value: "Send me a sentence in Emirati Arabic, in Arabic script or Latin letters. I'll "
-        "check each word against the AEAI lexicon, separate real mistakes from acceptable spelling variants, and "
+        "check each word against the Al Ramsa lexicon, separate real mistakes from acceptable spelling variants, and "
         "suggest a natural alternative.",
         TutorMode.CONVERSATION.value: "Let's chat! Write to me in Emirati Arabic. For the best practice, choose a guided "
         "conversation topic.",

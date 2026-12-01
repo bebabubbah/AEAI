@@ -1,4 +1,4 @@
-"""AEAI tutor: grounding, honesty about unverified language, modes, validation and limits."""
+"""Al Ramsa tutor: grounding, honesty about unverified language, modes, validation and limits."""
 
 from unittest.mock import patch
 
@@ -87,7 +87,7 @@ def test_writing_examiner_separates_variants_errors_and_msa(api: ApiClient):
     assert suggested and suggested[0]["arabic"].startswith("أبا")
     data = say(api, cid, "شحالكك")
     assert any(i["type"] == "spelling" for i in blocks(data, "corrections")[0]["items"])
-    data = say(api, cid, "بطاطس")
+    data = say(api, cid, "زلبطيقون")  # a made-up word: must be "can't verify", never guessed
     assert blocks(data, "corrections")[0]["items"][0]["type"] == "unverified"
 
 
@@ -164,8 +164,8 @@ def test_validation_flags_and_rejects_unverified_arabic(db: Session):
     assert ok.accepted and not ok.unverified
     bad = validate_generated("قل كيفك يا صاحبي العزيز اليوم بالتأكيد", lex)
     assert not bad.accepted and "unverified_arabic" in bad.reasons
-    one_invented = validate_generated("وايد means very, e.g. مستوى وايد.", lex)
-    assert not one_invented.accepted and one_invented.unverified == ["مستوى"]
+    one_invented = validate_generated("وايد means very, e.g. زلبطيقون وايد.", lex)
+    assert not one_invented.accepted and one_invented.unverified == ["زلبطيقون"]
     assert validate_generated("Final ة is sometimes written ه.", lex).accepted
     assert not validate_generated("As an AI language model I think…", lex).accepted
 
@@ -183,7 +183,7 @@ def test_llm_enrichment_is_validated_and_labelled(api: ApiClient):
             return True
 
         def generate(self, messages, **kw):
-            assert any("AEAI CONTEXT" in m.content for m in messages)  # grounded prompt
+            assert any("Al Ramsa CONTEXT" in m.content for m in messages)  # grounded prompt
             return GenerationResult(
                 "Use باچر when talking about plans, e.g. باچر الجمعة.", "ollama", "fake-model"
             )

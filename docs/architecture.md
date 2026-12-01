@@ -1,4 +1,4 @@
-# AEAI architecture
+# Al Ramsa architecture
 
 ```
 Browser (Next.js app, React client components)

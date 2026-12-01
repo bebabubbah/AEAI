@@ -122,7 +122,7 @@ export default function ProfilePage() {
         <h2 className="text-xl">Delete account</h2>
         <p className="mt-1 text-sm text-ink-600">Permanently deletes your account, progress and tutor conversations.</p>
         <Button variant="danger" className="mt-4" onClick={async () => {
-          if (!window.confirm("Delete your AEAI account permanently? This can't be undone.")) return;
+          if (!window.confirm("Delete your Al Ramsa account permanently? This can't be undone.")) return;
           try { await api.del("/me"); await logout().catch(() => {}); router.replace("/"); } catch (e) { alert(e instanceof ApiError ? e.message : "Couldn't delete."); }
         }}>Delete my account</Button>
       </Card>

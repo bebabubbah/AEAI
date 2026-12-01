@@ -29,6 +29,8 @@
 9. **Docker images not built** on the development machine (the daemon wasn't running). Compose config is validated.
 10. **Content edit side-effect:** editing published language returns it to review, which hides it from learners when preview mode is off. Content versioning would fix this.
 
+11. **Imported vocabulary (1,250 Gahwa words) isn't hand-checked.** Transliterations are machine-generated, some glosses combine different meanings of the same spelling, and a larger lexicon makes word-level validation of LLM text more permissive (real words in an unnatural combination pass).
+
 ## Roadmap
 
 **Near term**
@@ -58,4 +60,4 @@
 
 - Experiment 001: LoRA on an approved dataset (`ml/configs/lora-small.yaml`).
 - Self-hosted whisper.cpp ASR fine-tuned on consented Emirati speech, then pronunciation feedback.
-- Long-term: evaluate whether an AEAI-trained model is justified by data volume and quality.
+- Long-term: evaluate whether an Al Ramsa-trained model is justified by data volume and quality.

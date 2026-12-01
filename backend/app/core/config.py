@@ -25,7 +25,7 @@ class Settings(BaseSettings):
     )
 
     env: Literal["development", "test", "production"] = "development"
-    app_name: str = "AEAI"
+    app_name: str = "Al Ramsa"
 
     # Accepts AEAI_DATABASE_URL, or the DATABASE_URL that Railway/Heroku-style hosts inject.
     database_url: str = Field(
@@ -60,7 +60,7 @@ class Settings(BaseSettings):
     smtp_port: int = 587
     smtp_username: str = ""
     smtp_password: str = ""
-    smtp_from: str = "AEAI <no-reply@localhost>"
+    smtp_from: str = "Al Ramsa <no-reply@localhost>"
     smtp_starttls: bool = True
 
     # Content visibility. When true, learners can see content that is still awaiting
@@ -68,7 +68,7 @@ class Settings(BaseSettings):
     # unless the operator deliberately opts in.
     preview_unreviewed_content: bool = True
 
-    # AI inference. "none" = deterministic AEAI tutor only (always available).
+    # AI inference. "none" = deterministic Al Ramsa tutor only (always available).
     ai_provider: Literal["none", "ollama"] = "none"
     ollama_base_url: str = "http://localhost:11434"
     ollama_model: str = "qwen3.5:2b-q4_K_M"

@@ -2,11 +2,11 @@
 
 For each word or phrase in a learner's text the analyser decides one of:
 
-* ``ok``: matches the AEAI lexicon exactly.
+* ``ok``: matches the Al Ramsa lexicon exactly.
 * ``spelling_variant``: an accepted alternative spelling (not an error).
 * ``msa``: Modern Standard Arabic where Emirati speakers usually use a dialect form (suggestion).
 * ``misspelled``: close to a known word; probably a typo (error).
-* ``unverified``: not in the lexicon. AEAI cannot confirm it either way and says so,
+* ``unverified``: not in the lexicon. Al Ramsa cannot confirm it either way and says so,
   rather than guessing.
 """
 
@@ -106,7 +106,20 @@ def _analyse_at(words: list[str], i: int, script: str, lex: Lexicon, lang: str) 
                     },
                 }
     word = words[i]
-    # 3. clitic + known stem (Arabic only)
+    # 3a. Latin clitics written with a hyphen: w-ukht (and a sister), b-il-bēt, il-yōm …
+    if script == "latn":
+        m = _LATIN_CLITIC.match(word)
+        if m:
+            stem = m.group("stem").rstrip(".,!?;:")
+            stem_entry = lex.lookup_latin(stem) or lex.lookup_latin(_LATIN_ARTICLE.sub("", stem))
+            if stem_entry:
+                return 1, {
+                    "text": word,
+                    "status": "clitic",
+                    "prefix": m.group("prefix"),
+                    "entry": stem_entry.card(lang),
+                }
+    # 3b. clitic + known stem (Arabic)
     if script == "ar":
         bare = ar.strict_normalize(word)
         for prefix, _ in _AR_PREFIXES:
@@ -119,7 +132,20 @@ def _analyse_at(words: list[str], i: int, script: str, lex: Lexicon, lang: str) 
                         "prefix": prefix,
                         "entry": stem_entry.card(lang),
                     }
-    # 4. near misses → probable misspelling
+    # 4. probable names: the word after "my name is", or a capitalised Latin word mid-sentence.
+    if _looks_like_name(words, i, script):
+        return 1, {
+            "text": word,
+            "status": "unverified",
+            "issue": {
+                "type": "unverified",
+                "severity": "unverified",
+                "text": word,
+                "suggestion": None,
+                "message": f"“{word}” looks like a name, so it isn't checked.",
+            },
+        }
+    # 5. near misses → probable misspelling
     near = lex.nearest_arabic(word) if script == "ar" else lex.nearest_latin(word)
     if near:
         best = near[0]
@@ -136,7 +162,7 @@ def _analyse_at(words: list[str], i: int, script: str, lex: Lexicon, lang: str) 
                 "message": f"“{word}” looks like a misspelling of {suggestion} (“{_gloss(best, lang)}”).",
             },
         }
-    # 5. unknown: be honest
+    # 6. unknown: be honest
     return 1, {
         "text": word,
         "status": "unverified",
@@ -145,9 +171,26 @@ def _analyse_at(words: list[str], i: int, script: str, lex: Lexicon, lang: str) 
             "severity": "unverified",
             "text": word,
             "suggestion": None,
-            "message": f"“{word}” isn't in the AEAI lexicon yet, so it can't be verified. It may be correct.",
+            "message": f"“{word}” isn't in the Al Ramsa lexicon yet, so it can't be verified. It may be correct.",
         },
     }
+
+
+_LATIN_CLITIC = re.compile(
+    r"^(?P<prefix>(?:wa|w|bi|b|li|l|fi|f)-(?:(?:il|al|el)-)?|(?:il|al|el)-)(?P<stem>.+)$", re.I
+)
+_LATIN_ARTICLE = re.compile(r"^(?:il|al|el)-", re.I)
+
+_NAME_INTRO = {"اسمي", "ismi", "esmi", "ismy"}
+
+
+def _looks_like_name(words: list[str], i: int, script: str) -> bool:
+    prev = words[i - 1] if i > 0 else ""
+    prev_key = ar.strict_normalize(prev) if script == "ar" else la.plain_normalize(prev)
+    if prev_key in _NAME_INTRO:
+        return True
+    word = words[i]
+    return script == "latn" and i > 0 and word[:1].isupper() and not prev.rstrip().endswith((".", "!", "?"))
 
 
 def _spelling_status(chunk: str, entry: LexEntry, script: str) -> tuple[str, str]:

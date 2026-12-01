@@ -1,4 +1,4 @@
-"""The AEAI lexicon: a dictionary-first view of approved/visible curriculum language.
+"""The Al Ramsa lexicon: a dictionary-first view of approved/visible curriculum language.
 
 Transliteration between Arabic script and Latin is done in this order:
 
@@ -51,6 +51,11 @@ class LexEntry:
     @property
     def verified(self) -> bool:
         return self.status in VERIFIED_STATUSES
+
+    @property
+    def bulk(self) -> bool:
+        """Imported reference vocabulary (not hand-written lesson content)."""
+        return "source:gahwa" in self.tags
 
     def card(self, lang: str = "en") -> dict[str, Any]:
         return {
@@ -125,26 +130,73 @@ _LEADING_CONSONANT = re.compile(r"^(sh|th|dh|kh|gh|ch|[bcdfghjklmnpqrstvwxyzḥ�
 
 
 def rule_arabic_to_latin(word: str) -> str:
+    """Approximate romanisation. Uses short-vowel marks when present; without them
+    (normal Arabic writing) vowels are guessed only from ا و ي, so results are rough."""
+    text = word if ar.ARABIC_DIACRITICS.search(word) else ar.strict_normalize(word)
+    text = text.replace(ar.TATWEEL, "")
+    # Put shadda before the vowel mark so "consonant + shadda + vowel" is handled uniformly.
+    text = re.sub(f"([{''.join(_HARAKAT)}]){_SHADDA}", rf"{_SHADDA}\1", text)
+    vowelled = bool(ar.ARABIC_DIACRITICS.search(word))
     out: list[str] = []
-    chars = list(ar.strict_normalize(word) if not ar.ARABIC_DIACRITICS.search(word) else word)
-    for i, ch in enumerate(chars):
-        if ch in _HARAKAT:
-            out.append(_HARAKAT[ch])
-        elif ch == _SHADDA and out:
-            out.append(out[-1][-1:])
-        elif ch == "و":
-            out.append("w" if i == 0 or (i + 1 < len(chars) and chars[i + 1] in "اَُِ") else "ū")
-        elif ch == "ي":
-            out.append("y" if i == 0 or (i + 1 < len(chars) and chars[i + 1] in "اَُِ") else "ī")
-        elif ch == "ا":
-            out.append("a" if i == 0 else "ā")
-        elif ch in _AR_TO_LATIN:
-            out.append(_AR_TO_LATIN[ch])
-        elif ch in ar.TATWEEL or ar.ARABIC_DIACRITICS.match(ch):
+    last_vowel = ""  # short vowel just written ("a", "i", "u") or ""
+    for i, ch in enumerate(text):
+        nxt = text[i + 1] if i + 1 < len(text) else ""
+        if last_vowel == "skip-next" and ch in _HARAKAT:
+            last_vowel = ""
             continue
-        else:
-            out.append(ch)
-    return "".join(out)
+        if ch in _HARAKAT:
+            v = _HARAKAT[ch]
+            if not out:  # vowel on a word-initial alef already handled
+                continue
+            out.append(v)
+            last_vowel = v
+            continue
+        if ch == _SHADDA:
+            if out:
+                out.append(out[-1])  # geminate the consonant
+            continue
+        if ch == "ا" or ch == "ى":
+            if i == 0 or not out:
+                vowel = _HARAKAT.get(nxt, "a")
+                out.append(vowel or "a")
+                last_vowel = "skip-next"
+                continue
+            if last_vowel == "a":
+                out[-1] = "ā"
+            else:
+                out.append("ā" if ch == "ا" else "a")
+            last_vowel = ""
+            continue
+        if ch in "وي":
+            long_v, cons = ("ū", "w") if ch == "و" else ("ī", "y")
+            short = "u" if ch == "و" else "i"
+            consonantal = (
+                i == 0
+                or bool(out and out[-1] == "ā")
+                or (bool(nxt) and (nxt in _HARAKAT or nxt == _SHADDA or nxt in "اةى"))
+            )
+            if not consonantal and last_vowel == short:
+                out[-1] = long_v
+            elif not consonantal and last_vowel in ("", "skip-next") and out:
+                out.append(long_v)
+            else:
+                out.append(cons)
+            last_vowel = ""
+            continue
+        mapped = _AR_TO_LATIN.get(ch)
+        if vowelled and ch in "أإؤئء":
+            mapped = "ʾ"  # the vowel comes from the diacritic, not the hamza seat
+        if mapped is None:
+            if ar.ARABIC_DIACRITICS.match(ch):
+                continue
+            mapped = ch
+        if ch == "ة" and last_vowel == "a":
+            last_vowel = ""
+            continue  # fatha + taa marbuta → single "a"
+        out.append(mapped)
+        last_vowel = ""
+    result = "".join(out)
+    return result.replace("aā", "ā").replace("ʾaa", "ʾā")
 
 
 def rule_latin_to_arabic(word: str) -> str:
@@ -168,6 +220,16 @@ def rule_latin_to_arabic(word: str) -> str:
                 out.append("ة")
             i += 1
     return "".join(out)
+
+
+_TRAILING_PUNCT = ".!?؟،,;:"
+
+
+def _match_punctuation(output: str, source: str) -> str:
+    """Sentence entries carry punctuation; only keep it if the learner typed some too."""
+    if source.rstrip()[-1:] in _TRAILING_PUNCT:
+        return output
+    return output.rstrip(_TRAILING_PUNCT).rstrip()
 
 
 # ---------------------------------------------------------------- lexicon
@@ -205,7 +267,7 @@ class Lexicon:
     # -- lookups ---------------------------------------------------------
     @staticmethod
     def _prefer(cands: list[LexEntry]) -> LexEntry:
-        return sorted(cands, key=lambda e: (not e.verified, e.kind != "vocab", e.id))[0]
+        return sorted(cands, key=lambda e: (not e.verified, e.bulk, e.kind != "vocab", e.id))[0]
 
     def lookup_arabic(self, text: str) -> LexEntry | None:
         cands = self.ar_index.get(ar.loose_normalize(text))
@@ -226,7 +288,7 @@ class Lexicon:
         key = ar.loose_normalize(word)
         scored = []
         for form, entries in self.ar_index.items():
-            if " " in form:
+            if " " in form or all(e.bulk for e in entries):
                 continue
             if ar.is_near_miss(key, form):
                 scored.append((ar.levenshtein(key, form), entries[0]))
@@ -237,7 +299,7 @@ class Lexicon:
         key = la.skeleton(word)
         scored = []
         for form, entries in self.skel_index.items():
-            if " " in form:
+            if " " in form or all(e.bulk for e in entries):
                 continue
             if ar.is_near_miss(key, form):
                 scored.append((ar.levenshtein(key, form), entries[0]))
@@ -262,7 +324,7 @@ class Lexicon:
                     overlap = max((len(qtokens & set(f.split())) for f in forms), default=0)
                     score = overlap * 2.0 + (1.0 if any(qn in f for f in forms) else 0.0)
                 if score > 0:
-                    results.append((score + (0.5 if e.kind == "vocab" else 0), e))
+                    results.append((score + (0.5 if e.kind == "vocab" else 0) - (1.0 if e.bulk else 0), e))
         else:
             qs = la.skeleton(q)
             qwords = set(la.english_normalize(q).split()) - _STOPWORDS
@@ -279,7 +341,7 @@ class Lexicon:
                     overlap = len(qwords & gwords)
                     score += overlap * 3.0 / (1 + abs(len(gwords) - overlap) * 0.5)
                 if score > 0:
-                    results.append((score + (0.5 if e.kind == "vocab" else 0), e))
+                    results.append((score + (0.5 if e.kind == "vocab" else 0) - (1.0 if e.bulk else 0), e))
         results.sort(key=lambda x: -x[0])
         return [e for _, e in results[:limit]]
 
@@ -299,7 +361,7 @@ class Lexicon:
                     segments.append(
                         Segment(
                             chunk,
-                            entry.transliteration,
+                            _match_punctuation(entry.transliteration, chunk),
                             "phrase" if n > 1 else "lexicon",
                             "high",
                             entry.id,
@@ -352,7 +414,7 @@ class Lexicon:
                     segments.append(
                         Segment(
                             chunk,
-                            entry.arabic,
+                            _match_punctuation(entry.arabic, chunk),
                             "phrase" if n > 1 else "lexicon",
                             "high",
                             entry.id,

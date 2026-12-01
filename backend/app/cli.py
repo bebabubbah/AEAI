@@ -1,4 +1,4 @@
-"""AEAI management CLI.
+"""Al Ramsa management CLI.
 
 Usage (from backend/):
     uv run python -m app.cli predeploy            # migrations + seed (hosting release step)

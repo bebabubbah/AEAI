@@ -17,7 +17,9 @@
 {"id":"cl-03","task":"classify","input":"شحالكك","expected":"misspelled"}
 {"id":"cl-04","task":"classify","input":"وايد","expected":"ok"}
 {"id":"cl-05","task":"classify","input":"ماذا","expected":"msa"}
-{"id":"cl-06","task":"classify","input":"كمبيوتر","expected":"unverified","note":"not in lexicon: must not guess"}
+{"id":"cl-06","task":"classify","input":"زلبطيقون","expected":"unverified","note":"made-up word: must not guess"}
+{"id":"cl-08","task":"classify","input":"دير بالك","expected":"ok","note":"Gahwa lexicon expression (be careful)"}
+{"id":"cl-09","task":"classify","input":"كمبيوتر","expected":"ok","note":"loanword present in the Gahwa lexicon"}
 {"id":"cl-07","task":"classify","input":"باكر","expected":"spelling_variant"}
 {"id":"qa-01","task":"teacher","input":"How do I say tomorrow?","expected":"باچر"}
 {"id":"qa-02","task":"teacher","input":"How do I say thank you?","expected":"مشكور","expected_any":["مشكور","شكرا"]}

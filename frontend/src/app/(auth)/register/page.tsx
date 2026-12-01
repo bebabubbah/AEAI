@@ -56,7 +56,7 @@ export default function RegisterPage() {
         </Field>
         <label className="flex items-start gap-3 text-sm text-ink-700">
           <input type="checkbox" checked={form.accept_terms} onChange={set("accept_terms")} className="mt-0.5 size-4 accent-emerald-700" />
-          <span>I agree to the AEAI terms of use and privacy policy.</span>
+          <span>I agree to the Al Ramsa terms of use and privacy policy.</span>
         </label>
         {errors.accept_terms && <p className="text-sm text-coral-600">{errors.accept_terms}</p>}
         <Button type="submit" size="lg" className="w-full" loading={busy}>Create account</Button>

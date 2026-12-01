@@ -1,15 +1,15 @@
-# AEAI model development
+# Al Ramsa model development
 
-This directory holds AEAI's language-intelligence research: datasets, preprocessing,
+This directory holds Al Ramsa's language-intelligence research: datasets, preprocessing,
 evaluation and model configuration. **Nothing here is required to run the product.**
-The app works with the deterministic AEAI baseline tutor alone.
+The app works with the deterministic Al Ramsa baseline tutor alone.
 
-## What "AEAI's own AI" means today: be precise
+## What "Al Ramsa's own AI" means today: be precise
 
 | # | Category | Status in this repo |
 |---|----------|---------------------|
-| 1 | **AEAI software & tutoring system**: lexicon, Arabic/Arabizi normalisation, dictionary-first transliteration, deterministic grading, writing analyser, scripted scenario engine, retrieval, output validation | **Built, ours.** Lives in `backend/app/language`, `backend/app/services`, `backend/app/ai`. Registered as `aeai-baseline`. |
-| 2 | **Open-weight models used for local inference** (e.g. Qwen via Ollama) | **Optional integration only.** Third-party weights, not trained or modified by AEAI. Output is always validated against the lexicon. |
+| 1 | **Al Ramsa software & tutoring system**: lexicon, Arabic/Arabizi normalisation, dictionary-first transliteration, deterministic grading, writing analyser, scripted scenario engine, retrieval, output validation | **Built, ours.** Lives in `backend/app/language`, `backend/app/services`, `backend/app/ai`. Registered as `aeai-baseline`. |
+| 2 | **Open-weight models used for local inference** (e.g. Qwen via Ollama) | **Optional integration only.** Third-party weights, not trained or modified by Al Ramsa. Output is always validated against the lexicon. |
 | 3 | **Models fine-tuned on approved Emirati Arabic data** | **Not done yet.** `configs/lora-small.yaml` is a plan, not a result. Requires a native-speaker-reviewed dataset first. |
 | 4 | **A model trained from random initialisation** | **Not done, not claimed.** Not realistic on the current hardware; would require a large licensed corpus. |
 
@@ -31,7 +31,7 @@ cd ml
 uv run --project ../backend python scripts/export_curriculum.py --out datasets/curriculum.jsonl --include-unreviewed
 # 2. Clean, deduplicate and split deterministically
 uv run --project ../backend python scripts/preprocess.py datasets/curriculum.jsonl --out datasets/processed
-# 3. Evaluate the AEAI language engine (and optionally a local LLM) on the benchmark
+# 3. Evaluate the Al Ramsa language engine (and optionally a local LLM) on the benchmark
 uv run --project ../backend python eval/run_eval.py
 uv run --project ../backend python eval/run_eval.py --llm   # needs Ollama running
 ```

@@ -23,7 +23,11 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   // Standalone output is for the Docker image; Vercel uses its own output format.
   output: onVercel ? undefined : "standalone",
-  env: { AEAI_ALLOW_INDEXING: allowIndexing ? "true" : "false" },
+  env: {
+    AEAI_ALLOW_INDEXING: allowIndexing ? "true" : "false",
+    // Prototype notice for Al Ramsa Institute; set AEAI_PROTOTYPE_NOTICE=false once they approve.
+    AEAI_PROTOTYPE_NOTICE: process.env.AEAI_PROTOTYPE_NOTICE === "false" ? "false" : "true",
+  },
   turbopack: {
     rules: {
       "*.css": {

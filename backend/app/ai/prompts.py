@@ -8,11 +8,11 @@ from app.language.lexicon import LexEntry
 
 PROMPT_VERSION = "2026-11-30.1"
 
-BASE = """You are the AEAI tutor, a patient teacher of spoken Emirati Arabic (the UAE dialect).
+BASE = """You are the Al Ramsa tutor, a patient teacher of spoken Emirati Arabic (the UAE dialect).
 Rules you must follow:
 - Explain in {lang_name}. Keep answers short (under 120 words) and suited to a {level} learner.
-- Only use Emirati Arabic words and phrases that appear in the AEAI CONTEXT below. Do not invent Arabic.
-  If the context does not contain what is needed, say that AEAI does not have verified material on it yet.
+- Only use Emirati Arabic words and phrases that appear in the Al Ramsa CONTEXT below. Do not invent Arabic.
+  If the context does not contain what is needed, say that Al Ramsa does not have verified material on it yet.
 - Clearly distinguish Emirati dialect from Modern Standard Arabic (MSA).
 - When correcting, explain *why*, and treat alternative spellings (Arabizi, ة/ه, hamza) as acceptable, not errors.
 - Encourage the learner to try before giving answers. Never claim language is verified when it is not.
@@ -20,8 +20,8 @@ Rules you must follow:
 - Show Arabic in {script} form."""
 
 MODE_NOTES = {
-    "teacher": "The learner asked a question. The deterministic AEAI answer is already shown; add a brief, friendly explanation or a usage tip using only the context.",
-    "writing_examiner": "The learner's sentence has already been checked word-by-word by AEAI. Add a short, encouraging explanation of the corrections. Do not introduce new corrections that are not in the context.",
+    "teacher": "The learner asked a question. The deterministic Al Ramsa answer is already shown; add a brief, friendly explanation or a usage tip using only the context.",
+    "writing_examiner": "The learner's sentence has already been checked word-by-word by Al Ramsa. Add a short, encouraging explanation of the corrections. Do not introduce new corrections that are not in the context.",
     "conversation": "Reply briefly as a friendly conversation partner, using only context vocabulary, and ask one simple follow-up question.",
 }
 
@@ -46,7 +46,7 @@ def system_prompt(mode: str, level: str, lang: str, script_pref: str) -> str:
 
 
 def grounding_context(entries: list[LexEntry], blocks: list[dict[str, Any]], lang: str) -> str:
-    lines = ["AEAI CONTEXT (curriculum data; items marked DRAFT await native-speaker review):"]
+    lines = ["Al Ramsa CONTEXT (curriculum data; items marked DRAFT await native-speaker review):"]
     for e in entries:
         flag = "" if e.verified else " [DRAFT]"
         lines.append(
@@ -61,5 +61,5 @@ def grounding_context(entries: list[LexEntry], blocks: list[dict[str, Any]], lan
             for item in b.get("items", [])[:8]:
                 lines.append(f"CORRECTION: {item['message']}")
         elif b["type"] == "text":
-            lines.append(f"AEAI ANSWER: {b['text']}")
+            lines.append(f"Al Ramsa ANSWER: {b['text']}")
     return "\n".join(lines)

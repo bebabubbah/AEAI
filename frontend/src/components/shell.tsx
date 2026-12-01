@@ -11,6 +11,7 @@ import { useEffect } from "react";
 import { useAuth } from "@/lib/auth";
 import { useT } from "@/lib/i18n";
 import { Logo } from "./logo";
+import { PrototypeNote } from "./prototype-notice";
 import { Spinner } from "./ui";
 
 export function RequireAuth({ children, allowUnonboarded = false, staffOnly = false }: { children: React.ReactNode; allowUnonboarded?: boolean; staffOnly?: boolean }) {
@@ -68,6 +69,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <div className="rounded-2xl bg-white p-3 ring-1 ring-ink-200/70">
           <p className="truncate text-sm font-semibold text-ink-900">{me?.profile.display_name}</p>
           <p className="truncate text-xs text-ink-500">{me?.email}</p>
+          <PrototypeNote className="mt-2 text-[0.7rem] leading-snug text-ink-400" />
           <button onClick={async () => { await logout(); router.replace("/login"); }}
             className="mt-2 inline-flex items-center gap-1.5 text-xs font-medium text-ink-600 hover:text-coral-600">
             <LogOut className="size-3.5" /> {t("nav.signout")}

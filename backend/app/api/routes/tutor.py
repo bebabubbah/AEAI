@@ -104,7 +104,7 @@ def tutor_status(db: DB, user: CurrentUser) -> dict[str, Any]:
     available = provider.is_available()
     info: dict[str, Any] = {
         "engine": BASELINE_PROVIDER,
-        "engine_description": "AEAI's own curriculum-grounded tutor: lexicon lookup, rule-based analysis and scripted "
+        "engine_description": "The app's own curriculum-grounded tutor: lexicon lookup, rule-based analysis and scripted "
         "scenarios. Works without any language model.",
         "llm_enrichment": available,
         "modes": [
@@ -118,7 +118,7 @@ def tutor_status(db: DB, user: CurrentUser) -> dict[str, Any]:
             "name": provider.name,
             "model": provider.model or None,
             "available": available,
-            "note": "Third-party open-weight model used for local inference only; not trained by AEAI."
+            "note": "Third-party open-weight model used for local inference only; not trained for this app."
             if provider.name != "none"
             else None,
         }
@@ -174,7 +174,9 @@ def create_conversation(body: NewConversationIn, db: DB, user: CurrentUser) -> d
     mode = body.mode.value
     plan = entitlements.current_plan(db, user)
     if mode == TutorMode.REVISION_COACH.value and plan == Plan.FREE.value and not entitlements.is_staff(user):
-        raise HTTPException(status.HTTP_402_PAYMENT_REQUIRED, "The revision coach is part of AEAI Premium.")
+        raise HTTPException(
+            status.HTTP_402_PAYMENT_REQUIRED, "The revision coach is part of Al Ramsa Premium."
+        )
     scenario = None
     if mode in (TutorMode.ROLEPLAY.value, TutorMode.CONVERSATION.value) and body.scenario_id is not None:
         scenario = db.get(RoleplayScenario, body.scenario_id)

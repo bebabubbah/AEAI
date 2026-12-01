@@ -19,7 +19,7 @@ export default function AdminOverview() {
   const max = Math.max(1, ...data.activity.daily.map((d) => d.active_learners));
   return (
     <div className="space-y-6">
-      <PageHeader eyebrow="AEAI Studio" title="Overview" />
+      <PageHeader eyebrow="Al Ramsa Studio" title="Overview" />
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-6">
         {[["Users", data.users.total], ["New (7d)", data.users.new_7d], ["Active (7d)", data.users.active_7d], ["Answers (7d)", data.activity.attempts_7d], ["Lessons done (7d)", data.activity.lessons_completed_7d], ["Tutor msgs (7d)", data.activity.tutor_messages_7d]].map(([l, v]) => (
           <Card key={l as string} className="p-4"><p className="font-display text-3xl font-semibold tabular-nums">{v}</p><p className="text-xs text-ink-500">{l}</p></Card>

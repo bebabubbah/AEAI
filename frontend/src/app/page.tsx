@@ -1,6 +1,7 @@
 import { ArrowRight, BookOpenCheck, Languages, MessagesSquare, PenLine, ShieldCheck, Sparkles } from "lucide-react";
 import Link from "next/link";
 import { LandingNav } from "@/components/landing-nav";
+import { PrototypeBar } from "@/components/prototype-notice";
 import { Logo } from "@/components/logo";
 
 const pillars = [
@@ -12,12 +13,12 @@ const pillars = [
   {
     icon: MessagesSquare,
     title: "A tutor that teaches",
-    body: "Practise roleplays at a café, in a taxi or in a majlis. Get corrections that explain why, grounded in AEAI's own curriculum.",
+    body: "Practise roleplays at a café, in a taxi or in a majlis. Get corrections that explain why, grounded in the app's own curriculum.",
   },
   {
     icon: Languages,
     title: "Arabic script, Latin, or both",
-    body: "Read and write شحالك or shḥālak or sh7alak. AEAI knows the difference between a spelling variant and a mistake.",
+    body: "Read and write شحالك or shḥālak or sh7alak. Al Ramsa knows the difference between a spelling variant and a mistake.",
   },
 ];
 
@@ -26,18 +27,19 @@ const audiences = ["Living in the UAE", "International students", "Emirati frien
 export default function Landing() {
   return (
     <div className="min-h-dvh overflow-x-clip">
+      <PrototypeBar />
       <LandingNav />
 
       <section className="relative">
         <div className="pattern-arch absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_at_top,black,transparent_70%)]" />
         <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-12 sm:px-8 lg:grid-cols-[1.15fr_1fr] lg:pt-20">
           <div className="animate-rise">
-            <p className="eyebrow">Emirati Arabic, made accessible</p>
+            <p className="eyebrow">Learn Emirati, feel at home · الرمسة</p>
             <h1 className="mt-4 text-[2.7rem] leading-[1.04] sm:text-6xl">
               Speak the Arabic you <em className="font-display italic text-emerald-700">actually hear</em> in the Emirates.
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-600">
-              AEAI takes you from your very first word to confident conversation in Emirati Arabic, with lessons,
+              Al Ramsa takes you from your very first word to confident conversation in Emirati Arabic, with lessons,
               practice and an AI tutor built around the dialect itself, not textbook Arabic.
             </p>
             <div className="mt-9 flex flex-wrap gap-3">
@@ -96,7 +98,7 @@ export default function Landing() {
             <h2 className="mt-3 text-3xl sm:text-4xl">Language you can trust, and we tell you when it&apos;s still being checked.</h2>
             <p className="mt-4 leading-relaxed text-ink-600">
               Emirati Arabic varies between speakers, regions and generations, and it has no single standard spelling.
-              Every word and sentence in AEAI carries a review status. Content still awaiting native-speaker
+              Every word and sentence in Al Ramsa carries a review status. Content still awaiting native-speaker
               review is clearly marked, and the tutor will say “I don&apos;t know that yet” rather than invent Arabic.
             </p>
           </div>
@@ -104,7 +106,7 @@ export default function Landing() {
             {[
               [ShieldCheck, "Native-speaker review workflow", "Draft → review → approved → published."],
               [PenLine, "Spelling variants ≠ mistakes", "ة or ه, 7 or ḥ: we accept real-world spellings."],
-              [Sparkles, "Works without paid AI", "AEAI's own curriculum-grounded tutor runs anywhere."],
+              [Sparkles, "Works without paid AI", "The app's own curriculum-grounded tutor runs anywhere."],
               [MessagesSquare, "Dialect vs MSA, explained", "Know when you're speaking Emirati and when it's formal Arabic."],
             ].map(([Icon, t, d]) => {
               const I = Icon as typeof ShieldCheck;
@@ -136,7 +138,7 @@ export default function Landing() {
       <footer className="border-t border-ink-200/70">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-10 text-sm text-ink-500 sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <Logo />
-          <p>AEAI is an independent Emirati Arabic learning platform. Curriculum content is under ongoing native-speaker review.</p>
+          <p>A prototype concept prepared for Al Ramsa Institute (معهد الرمسة). Not an official Al Ramsa product. Lesson content is a draft awaiting review by native Emirati teachers.</p>
         </div>
       </footer>
     </div>

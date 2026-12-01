@@ -138,7 +138,7 @@ export default function LessonPage() {
         </Card>
       ))}
 
-      {!data.review.verified && <Alert tone="warning" title="About this lesson">This lesson was drafted by the AEAI team and is awaiting review by native Emirati speakers. Usage varies between speakers and regions.</Alert>}
+      {!data.review.verified && <Alert tone="warning" title="About this lesson">This lesson was drafted by the prototype team and is awaiting review by native Emirati speakers. Usage varies between speakers and regions.</Alert>}
     </div>
   );
 }

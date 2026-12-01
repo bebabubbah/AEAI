@@ -1,90 +1,205 @@
 {
-  "_comment": "AEAI initial curriculum skeleton. ALL language content in this repository was drafted by the engineering team and is seeded with status 'awaiting_review'. It has NOT been verified by native Emirati speakers. Do not publish without review.",
+  "_comment": "Al Ramsa initial curriculum skeleton. ALL language content in this repository was drafted by the engineering team and is seeded with status 'awaiting_review'. It has NOT been verified by native Emirati speakers. Do not publish without review.",
   "course": {
     "slug": "emirati-arabic",
-    "title": {"en": "Emirati Arabic"},
-    "description": {"en": "Spoken Emirati Arabic from your very first greeting to natural conversation, in Arabic script, Latin transliteration, or both."},
+    "title": {
+      "en": "Emirati Arabic"
+    },
+    "description": {
+      "en": "Spoken Emirati Arabic from your very first greeting to natural conversation, in Arabic script, Latin transliteration, or both."
+    },
     "dialect": "emirati"
   },
   "levels": [
     {
       "code": "beginner",
-      "title": {"en": "Beginner"},
+      "title": {
+        "en": "Beginner"
+      },
       "cefr_inspired": "A1",
-      "description": {"en": "Greet people, introduce yourself, handle numbers, food and shopping."},
-      "outcomes": {"en": [
-        "Greet people and reply to greetings appropriately for the time of day",
-        "Ask how someone is, addressing men and women correctly",
-        "Introduce yourself and ask where someone is from",
-        "Recognise the distinctive sounds of Emirati speech (ḥ, ʿ, kh, gh, g for ق)",
-        "Count from one to ten and read Eastern Arabic numerals",
-        "Order food and drink and ask prices",
-        "Use everyday expressions such as in shāʾ allāh and mā shāʾ allāh appropriately"
-      ]},
+      "description": {
+        "en": "Greet people, introduce yourself, handle numbers, food and shopping."
+      },
+      "outcomes": {
+        "en": [
+          "Greet people and reply to greetings appropriately for the time of day",
+          "Ask how someone is, addressing men and women correctly",
+          "Introduce yourself and ask where someone is from",
+          "Recognise the distinctive sounds of Emirati speech (ḥ, ʿ, kh, gh, g for ق)",
+          "Count from one to ten and read Eastern Arabic numerals",
+          "Order food and drink and ask prices",
+          "Use everyday expressions such as in shāʾ allāh and mā shāʾ allāh appropriately"
+        ]
+      },
       "units": [
-        {"slug": "first-words", "title": {"en": "First words"}, "description": {"en": "Greetings, wellbeing and introductions."},
-         "lessons": ["greetings", "how-are-you", "introductions"]},
-        {"slug": "sounds-and-numbers", "title": {"en": "Sounds & numbers"}, "description": {"en": "The sounds of Emirati Arabic and counting to ten."},
-         "lessons": ["emirati-sounds", "numbers-1-10"]},
-        {"slug": "everyday-life", "title": {"en": "Everyday life"}, "description": {"en": "Time, family, food and shopping."},
-         "lessons": ["days-and-time", "family", "food-and-drink", "shopping", "common-expressions"]}
+        {
+          "slug": "first-words",
+          "title": {
+            "en": "First words"
+          },
+          "description": {
+            "en": "Greetings, wellbeing and introductions."
+          },
+          "lessons": [
+            "greetings",
+            "how-are-you",
+            "introductions"
+          ]
+        },
+        {
+          "slug": "sounds-and-numbers",
+          "title": {
+            "en": "Sounds & numbers"
+          },
+          "description": {
+            "en": "The sounds of Emirati Arabic and counting to ten."
+          },
+          "lessons": [
+            "emirati-sounds",
+            "numbers-1-10"
+          ]
+        },
+        {
+          "slug": "everyday-life",
+          "title": {
+            "en": "Everyday life"
+          },
+          "description": {
+            "en": "Time, family, food and shopping."
+          },
+          "lessons": [
+            "days-and-time",
+            "family",
+            "food-and-drink",
+            "shopping",
+            "common-expressions"
+          ]
+        },
+        {
+          "slug": "everyday-phrases",
+          "title": {
+            "en": "Everyday phrases"
+          },
+          "description": {
+            "en": "Phrases on topics from Al Ramsa Institute's public video lessons."
+          },
+          "lessons": [
+            "everyday-phrases"
+          ]
+        }
       ]
     },
     {
       "code": "elementary",
-      "title": {"en": "Elementary"},
+      "title": {
+        "en": "Elementary"
+      },
       "cefr_inspired": "A2",
-      "description": {"en": "Build your own sentences: pronouns, questions, negation and directions."},
-      "outcomes": {"en": [
-        "Use personal pronouns, including gender distinctions",
-        "Ask questions with shū, wēn, minū, lēsh, mita and kēf",
-        "Negate verbs with mā and other words with mub",
-        "Ask for and follow simple directions, including in a taxi"
-      ]},
+      "description": {
+        "en": "Build your own sentences: pronouns, questions, negation and directions."
+      },
+      "outcomes": {
+        "en": [
+          "Use personal pronouns, including gender distinctions",
+          "Ask questions with shū, wēn, minū, lēsh, mita and kēf",
+          "Negate verbs with mā and other words with mub",
+          "Ask for and follow simple directions, including in a taxi"
+        ]
+      },
       "units": [
-        {"slug": "building-sentences", "title": {"en": "Building sentences"}, "description": {"en": "Pronouns, questions and negation."},
-         "lessons": ["pronouns", "question-words", "negation"]},
-        {"slug": "getting-around", "title": {"en": "Getting around"}, "description": {"en": "Directions and travel."},
-         "lessons": ["directions"]}
+        {
+          "slug": "building-sentences",
+          "title": {
+            "en": "Building sentences"
+          },
+          "description": {
+            "en": "Pronouns, questions and negation."
+          },
+          "lessons": [
+            "pronouns",
+            "question-words",
+            "negation"
+          ]
+        },
+        {
+          "slug": "getting-around",
+          "title": {
+            "en": "Getting around"
+          },
+          "description": {
+            "en": "Directions and travel."
+          },
+          "lessons": [
+            "directions"
+          ]
+        }
       ]
     },
     {
       "code": "intermediate",
-      "title": {"en": "Intermediate"},
+      "title": {
+        "en": "Intermediate"
+      },
       "cefr_inspired": "B1",
-      "description": {"en": "Social life: plans, invitations and longer conversations."},
-      "outcomes": {"en": [
-        "Make, accept and politely decline invitations",
-        "Talk about plans and availability",
-        "Follow and take part in longer everyday conversations"
-      ]},
+      "description": {
+        "en": "Social life: plans, invitations and longer conversations."
+      },
+      "outcomes": {
+        "en": [
+          "Make, accept and politely decline invitations",
+          "Talk about plans and availability",
+          "Follow and take part in longer everyday conversations"
+        ]
+      },
       "units": [
-        {"slug": "social-life", "title": {"en": "Social life"}, "description": {"en": "Invitations and plans."},
-         "lessons": ["invitations"]}
+        {
+          "slug": "social-life",
+          "title": {
+            "en": "Social life"
+          },
+          "description": {
+            "en": "Invitations and plans."
+          },
+          "lessons": [
+            "invitations"
+          ]
+        }
       ]
     },
     {
       "code": "upper_intermediate",
-      "title": {"en": "Upper Intermediate"},
+      "title": {
+        "en": "Upper Intermediate"
+      },
       "cefr_inspired": "B2",
-      "description": {"en": "Opinions, nuance and natural conversational flow."},
-      "outcomes": {"en": [
-        "Express and justify opinions",
-        "Use natural connectors and fillers in conversation",
-        "Understand longer listening passages at natural speed"
-      ]},
+      "description": {
+        "en": "Opinions, nuance and natural conversational flow."
+      },
+      "outcomes": {
+        "en": [
+          "Express and justify opinions",
+          "Use natural connectors and fillers in conversation",
+          "Understand longer listening passages at natural speed"
+        ]
+      },
       "units": []
     },
     {
       "code": "advanced",
-      "title": {"en": "Advanced"},
+      "title": {
+        "en": "Advanced"
+      },
       "cefr_inspired": "C1",
-      "description": {"en": "Idioms, dialect variation and culturally nuanced communication."},
-      "outcomes": {"en": [
-        "Understand and use common Emirati idioms",
-        "Recognise regional and generational variation within Emirati Arabic",
-        "Communicate with cultural nuance in formal and informal settings"
-      ]},
+      "description": {
+        "en": "Idioms, dialect variation and culturally nuanced communication."
+      },
+      "outcomes": {
+        "en": [
+          "Understand and use common Emirati idioms",
+          "Recognise regional and generational variation within Emirati Arabic",
+          "Communicate with cultural nuance in formal and informal settings"
+        ]
+      },
       "units": []
     }
   ]

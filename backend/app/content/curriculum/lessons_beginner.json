@@ -3,494 +3,3380 @@
     "slug": "greetings",
     "title": "Greetings",
     "description": "Say hello at any time of day, and give the right reply.",
-    "objectives": ["Greet someone with as-salāmu ʿalaykum and reply correctly", "Say good morning and good evening, and answer them", "Choose between formal and casual greetings"],
+    "objectives": [
+      "Greet someone with as-salāmu ʿalaykum and reply correctly",
+      "Say good morning and good evening, and answer them",
+      "Choose between formal and casual greetings"
+    ],
     "notes": "Many Emirati greetings come in **pairs**: a greeting and its set reply. Learning them as pairs is more useful than learning single words.\n\n*as-salāmu ʿalaykum* is appropriate in every situation. *halā* is warmer and more casual.",
-    "difficulty": 1, "minutes": 6, "xp": 20, "free": true,
-    "grammar": ["greeting-pairs"],
+    "difficulty": 1,
+    "minutes": 6,
+    "xp": 20,
+    "free": true,
+    "grammar": [
+      "greeting-pairs"
+    ],
     "vocabulary": [
-      {"ar": "السلام عليكم", "tr": "as-salāmu ʿalaykum", "trv": ["assalamu alaikum", "salam alaikum", "assalam 3alaikum"], "en": "hello (lit. peace be upon you)", "pos": "phrase", "register": "neutral", "tags": ["greetings"]},
-      {"ar": "وعليكم السلام", "tr": "wa ʿalaykum as-salām", "trv": ["wa alaikum assalam", "w 3alaikum el salam"], "en": "hello (reply; lit. and upon you peace)", "pos": "phrase", "register": "neutral", "tags": ["greetings"]},
-      {"ar": "مرحبا", "tr": "marḥaba", "trv": ["marhaba", "mar7aba"], "en": "hello", "pos": "interjection", "register": "neutral", "tags": ["greetings"]},
-      {"ar": "هلا", "tr": "halā", "trv": ["hala"], "en": "hi / welcome", "pos": "interjection", "register": "casual", "tags": ["greetings"]},
-      {"ar": "هلا والله", "tr": "halā wallāh", "trv": ["hala wallah", "hala walla"], "en": "hi, so good to see you (warm welcome)", "pos": "phrase", "register": "casual", "tags": ["greetings"]},
-      {"ar": "صباح الخير", "tr": "ṣabāḥ il-khēr", "trv": ["sabah el kheir", "sabah al khair", "9aba7 al5air"], "en": "good morning", "pos": "phrase", "tags": ["greetings", "time"]},
-      {"ar": "صباح النور", "tr": "ṣabāḥ in-nūr", "trv": ["sabah al noor", "sabah el nour"], "en": "good morning (reply)", "pos": "phrase", "tags": ["greetings", "time"]},
-      {"ar": "مساء الخير", "tr": "masāʾ il-khēr", "trv": ["masa el kheir", "masa2 al khair"], "en": "good evening", "pos": "phrase", "tags": ["greetings", "time"]},
-      {"ar": "مساء النور", "tr": "masāʾ in-nūr", "trv": ["masa al noor", "masa el nour"], "en": "good evening (reply)", "pos": "phrase", "tags": ["greetings", "time"]}
+      {
+        "ar": "السلام عليكم",
+        "tr": "as-salāmu ʿalaykum",
+        "trv": [
+          "assalamu alaikum",
+          "salam alaikum",
+          "assalam 3alaikum"
+        ],
+        "en": "hello (lit. peace be upon you)",
+        "pos": "phrase",
+        "register": "neutral",
+        "tags": [
+          "greetings"
+        ]
+      },
+      {
+        "ar": "وعليكم السلام",
+        "tr": "wa ʿalaykum as-salām",
+        "trv": [
+          "wa alaikum assalam",
+          "w 3alaikum el salam"
+        ],
+        "en": "hello (reply; lit. and upon you peace)",
+        "pos": "phrase",
+        "register": "neutral",
+        "tags": [
+          "greetings"
+        ]
+      },
+      {
+        "ar": "مرحبا",
+        "tr": "marḥaba",
+        "trv": [
+          "marhaba",
+          "mar7aba"
+        ],
+        "en": "hello",
+        "pos": "interjection",
+        "register": "neutral",
+        "tags": [
+          "greetings"
+        ]
+      },
+      {
+        "ar": "هلا",
+        "tr": "halā",
+        "trv": [
+          "hala"
+        ],
+        "en": "hi / welcome",
+        "pos": "interjection",
+        "register": "casual",
+        "tags": [
+          "greetings"
+        ]
+      },
+      {
+        "ar": "هلا والله",
+        "tr": "halā wallāh",
+        "trv": [
+          "hala wallah",
+          "hala walla"
+        ],
+        "en": "hi, so good to see you (warm welcome)",
+        "pos": "phrase",
+        "register": "casual",
+        "tags": [
+          "greetings"
+        ]
+      },
+      {
+        "ar": "صباح الخير",
+        "tr": "ṣabāḥ il-khēr",
+        "trv": [
+          "sabah el kheir",
+          "sabah al khair",
+          "9aba7 al5air"
+        ],
+        "en": "good morning",
+        "pos": "phrase",
+        "tags": [
+          "greetings",
+          "time"
+        ]
+      },
+      {
+        "ar": "صباح النور",
+        "tr": "ṣabāḥ in-nūr",
+        "trv": [
+          "sabah al noor",
+          "sabah el nour"
+        ],
+        "en": "good morning (reply)",
+        "pos": "phrase",
+        "tags": [
+          "greetings",
+          "time"
+        ]
+      },
+      {
+        "ar": "مساء الخير",
+        "tr": "masāʾ il-khēr",
+        "trv": [
+          "masa el kheir",
+          "masa2 al khair"
+        ],
+        "en": "good evening",
+        "pos": "phrase",
+        "tags": [
+          "greetings",
+          "time"
+        ]
+      },
+      {
+        "ar": "مساء النور",
+        "tr": "masāʾ in-nūr",
+        "trv": [
+          "masa al noor",
+          "masa el nour"
+        ],
+        "en": "good evening (reply)",
+        "pos": "phrase",
+        "tags": [
+          "greetings",
+          "time"
+        ]
+      }
     ],
     "examples": [
-      {"ar": "السلام عليكم.", "tr": "as-salāmu ʿalaykum.", "en": "Hello. (Peace be upon you.)", "sp": "A"},
-      {"ar": "وعليكم السلام.", "tr": "wa ʿalaykum as-salām.", "en": "Hello. (And upon you peace.)", "sp": "B"},
-      {"ar": "صباح الخير!", "tr": "ṣabāḥ il-khēr!", "en": "Good morning!", "sp": "A"},
-      {"ar": "صباح النور.", "tr": "ṣabāḥ in-nūr.", "en": "Good morning. (lit. morning of light)", "sp": "B"},
-      {"ar": "هلا والله!", "tr": "halā wallāh!", "en": "Hi! So good to see you!", "sp": "A"}
+      {
+        "ar": "السلام عليكم.",
+        "tr": "as-salāmu ʿalaykum.",
+        "en": "Hello. (Peace be upon you.)",
+        "sp": "A"
+      },
+      {
+        "ar": "وعليكم السلام.",
+        "tr": "wa ʿalaykum as-salām.",
+        "en": "Hello. (And upon you peace.)",
+        "sp": "B"
+      },
+      {
+        "ar": "صباح الخير!",
+        "tr": "ṣabāḥ il-khēr!",
+        "en": "Good morning!",
+        "sp": "A"
+      },
+      {
+        "ar": "صباح النور.",
+        "tr": "ṣabāḥ in-nūr.",
+        "en": "Good morning. (lit. morning of light)",
+        "sp": "B"
+      },
+      {
+        "ar": "هلا والله!",
+        "tr": "halā wallāh!",
+        "en": "Hi! So good to see you!",
+        "sp": "A"
+      }
     ],
     "exercises": [
-      {"type": "multiple_choice", "instruction": "Choose the usual reply.", "skills": ["greetings"],
-       "payload": {"question": "Someone says صباح الخير (ṣabāḥ il-khēr). What is the usual reply?",
-                   "options": [{"id": "a", "text": "صباح النور", "latn": "ṣabāḥ in-nūr"}, {"id": "b", "text": "مساء النور", "latn": "masāʾ in-nūr"}, {"id": "c", "text": "وعليكم السلام", "latn": "wa ʿalaykum as-salām"}, {"id": "d", "text": "هلا والله", "latn": "halā wallāh"}]},
-       "answers": [{"text": "a", "script": "id"}, {"kind": "known_error", "text": "b", "script": "id", "feedback": "مساء النور is the reply to مساء الخير (good evening)."}, {"kind": "known_error", "text": "c", "script": "id", "feedback": "وعليكم السلام replies to السلام عليكم, not to good morning."}],
-       "hints": ["The reply swaps الخير (goodness) for another positive word.", "It means 'morning of light'."],
-       "explanation": "صباح الخير (good morning) is answered with صباح النور (morning of light)."},
-      {"type": "conversation_response", "instruction": "Reply to the greeting.", "skills": ["greetings", "conversation"],
-       "payload": {"context": [{"speaker": "A", "ar": "السلام عليكم.", "latn": "as-salāmu ʿalaykum.", "en": "Hello. (Peace be upon you.)"}], "task": "Reply to this greeting in Emirati Arabic."},
-       "answers": [{"text": "وعليكم السلام", "script": "ar"}, {"text": "wa ʿalaykum as-salām", "script": "latn"}, {"kind": "accepted", "text": "وعليكم السلام ورحمة الله", "script": "ar"}, {"kind": "accepted", "text": "wa ʿalaykum as-salām wa raḥmat allāh", "script": "latn"}, {"kind": "known_error", "text": "السلام عليكم", "script": "ar", "feedback": "That's the greeting itself. The reply starts with وعليكم (and upon you)."}],
-       "hints": ["The reply starts with و (and).", "wa ʿalaykum …"],
-       "explanation": "The reply reverses the greeting: وعليكم السلام, 'and upon you peace'."},
-      {"type": "translation", "instruction": "Translate into Emirati Arabic.", "skills": ["greetings", "translation"],
-       "payload": {"source": {"text": "Good evening", "script": "en"}, "target": "emirati"},
-       "answers": [{"text": "مساء الخير", "script": "ar"}, {"text": "masāʾ il-khēr", "script": "latn"}],
-       "hints": ["It follows the same pattern as صباح الخير.", "masāʾ means evening."],
-       "explanation": "مساء (evening) + الخير (the goodness)."},
-      {"type": "word_order", "instruction": "Put the words in order to make the reply to 'hello'.", "skills": ["greetings", "word_order"],
-       "payload": {"tiles": ["السلام", "وعليكم"], "translation": "And upon you peace (the reply to hello)", "script": "ar"},
-       "answers": [{"text": "وعليكم السلام", "script": "ar"}],
-       "hints": ["The reply begins with 'and upon you'."],
-       "explanation": "وعليكم السلام: 'and upon you' comes first."}
+      {
+        "type": "multiple_choice",
+        "instruction": "Choose the usual reply.",
+        "skills": [
+          "greetings"
+        ],
+        "payload": {
+          "question": "Someone says صباح الخير (ṣabāḥ il-khēr). What is the usual reply?",
+          "options": [
+            {
+              "id": "a",
+              "text": "صباح النور",
+              "latn": "ṣabāḥ in-nūr"
+            },
+            {
+              "id": "b",
+              "text": "مساء النور",
+              "latn": "masāʾ in-nūr"
+            },
+            {
+              "id": "c",
+              "text": "وعليكم السلام",
+              "latn": "wa ʿalaykum as-salām"
+            },
+            {
+              "id": "d",
+              "text": "هلا والله",
+              "latn": "halā wallāh"
+            }
+          ]
+        },
+        "answers": [
+          {
+            "text": "a",
+            "script": "id"
+          },
+          {
+            "kind": "known_error",
+            "text": "b",
+            "script": "id",
+            "feedback": "مساء النور is the reply to مساء الخير (good evening)."
+          },
+          {
+            "kind": "known_error",
+            "text": "c",
+            "script": "id",
+            "feedback": "وعليكم السلام replies to السلام عليكم, not to good morning."
+          }
+        ],
+        "hints": [
+          "The reply swaps الخير (goodness) for another positive word.",
+          "It means 'morning of light'."
+        ],
+        "explanation": "صباح الخير (good morning) is answered with صباح النور (morning of light)."
+      },
+      {
+        "type": "conversation_response",
+        "instruction": "Reply to the greeting.",
+        "skills": [
+          "greetings",
+          "conversation"
+        ],
+        "payload": {
+          "context": [
+            {
+              "speaker": "A",
+              "ar": "السلام عليكم.",
+              "latn": "as-salāmu ʿalaykum.",
+              "en": "Hello. (Peace be upon you.)"
+            }
+          ],
+          "task": "Reply to this greeting in Emirati Arabic."
+        },
+        "answers": [
+          {
+            "text": "وعليكم السلام",
+            "script": "ar"
+          },
+          {
+            "text": "wa ʿalaykum as-salām",
+            "script": "latn"
+          },
+          {
+            "kind": "accepted",
+            "text": "وعليكم السلام ورحمة الله",
+            "script": "ar"
+          },
+          {
+            "kind": "accepted",
+            "text": "wa ʿalaykum as-salām wa raḥmat allāh",
+            "script": "latn"
+          },
+          {
+            "kind": "known_error",
+            "text": "السلام عليكم",
+            "script": "ar",
+            "feedback": "That's the greeting itself. The reply starts with وعليكم (and upon you)."
+          }
+        ],
+        "hints": [
+          "The reply starts with و (and).",
+          "wa ʿalaykum …"
+        ],
+        "explanation": "The reply reverses the greeting: وعليكم السلام, 'and upon you peace'."
+      },
+      {
+        "type": "translation",
+        "instruction": "Translate into Emirati Arabic.",
+        "skills": [
+          "greetings",
+          "translation"
+        ],
+        "payload": {
+          "source": {
+            "text": "Good evening",
+            "script": "en"
+          },
+          "target": "emirati"
+        },
+        "answers": [
+          {
+            "text": "مساء الخير",
+            "script": "ar"
+          },
+          {
+            "text": "masāʾ il-khēr",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "It follows the same pattern as صباح الخير.",
+          "masāʾ means evening."
+        ],
+        "explanation": "مساء (evening) + الخير (the goodness)."
+      },
+      {
+        "type": "word_order",
+        "instruction": "Put the words in order to make the reply to 'hello'.",
+        "skills": [
+          "greetings",
+          "word_order"
+        ],
+        "payload": {
+          "tiles": [
+            "السلام",
+            "وعليكم"
+          ],
+          "translation": "And upon you peace (the reply to hello)",
+          "script": "ar"
+        },
+        "answers": [
+          {
+            "text": "وعليكم السلام",
+            "script": "ar"
+          }
+        ],
+        "hints": [
+          "The reply begins with 'and upon you'."
+        ],
+        "explanation": "وعليكم السلام: 'and upon you' comes first."
+      }
     ],
-    "generate": ["matching", "meaning_choice", "transliteration_spelling", "arabic_spelling", "listening"]
+    "generate": [
+      "matching",
+      "meaning_choice",
+      "transliteration_spelling",
+      "arabic_spelling",
+      "listening"
+    ]
   },
   {
     "slug": "how-are-you",
     "title": "How are you?",
     "description": "Ask how someone is, to a man or a woman, and answer.",
-    "objectives": ["Ask 'how are you?' to a man (shḥālak) and a woman (shḥālich)", "Answer that you are fine, thank God", "Return the question politely"],
+    "objectives": [
+      "Ask 'how are you?' to a man (shḥālak) and a woman (shḥālich)",
+      "Answer that you are fine, thank God",
+      "Return the question politely"
+    ],
     "notes": "Emirati Arabic changes the ending of *you/your* depending on who you are talking to: **-ak** for a man and **-ich** for a woman (written ج or چ). So شحالك (shḥālak) is said to a man and شحالج (shḥālich) to a woman.\n\nAnswering with الحمد لله (thank God) is the most common way to say you are well, whatever your religion.",
-    "difficulty": 1, "minutes": 7, "xp": 20, "free": true,
-    "grammar": ["addressing-men-and-women"],
+    "difficulty": 1,
+    "minutes": 7,
+    "xp": 20,
+    "free": true,
+    "grammar": [
+      "addressing-men-and-women"
+    ],
     "vocabulary": [
-      {"ar": "شحالك", "tr": "shḥālak", "trv": ["sh7alak", "shhalak"], "en": "how are you? (to a man)", "pos": "phrase", "gender": "m", "msa": "كيف حالك", "note": "Emirati/Gulf. Literally 'what is your state?'.", "tags": ["wellbeing"]},
-      {"ar": "شحالج", "tr": "shḥālich", "trv": ["sh7alich", "shhalich", "sh7alech"], "arv": ["شحالچ"], "en": "how are you? (to a woman)", "pos": "phrase", "gender": "f", "note": "The -ich ending addresses a woman.", "tags": ["wellbeing"]},
-      {"ar": "بخير", "tr": "b-khēr", "trv": ["bekhair", "bkhair", "b5air"], "en": "fine, well", "pos": "adjective", "tags": ["wellbeing"]},
-      {"ar": "الحمد لله", "tr": "il-ḥamdu lillāh", "trv": ["alhamdulillah", "el7amdellah", "alhamdolilah", "al hamdu lillah"], "en": "thank God (lit. praise be to God)", "pos": "phrase", "tags": ["wellbeing", "expressions"]},
-      {"ar": "زين", "tr": "zēn", "trv": ["zain", "zein", "zeen"], "en": "good, fine", "pos": "adjective", "tags": ["wellbeing"]},
-      {"ar": "وانت", "tr": "w-inta", "trv": ["w inta", "wenta", "winta"], "en": "and you? (to a man)", "pos": "phrase", "gender": "m", "tags": ["wellbeing"]},
-      {"ar": "وانتي", "tr": "w-inti", "trv": ["w inti", "wenti", "winti"], "en": "and you? (to a woman)", "pos": "phrase", "gender": "f", "tags": ["wellbeing"]},
-      {"ar": "شو أخبارك", "tr": "shū akhbārak", "trv": ["shu akhbarak", "sho a5barak"], "en": "how are things? / what's new? (to a man)", "pos": "phrase", "gender": "m", "msa": "ما أخبارك", "tags": ["wellbeing"]}
+      {
+        "ar": "شحالك",
+        "tr": "shḥālak",
+        "trv": [
+          "sh7alak",
+          "shhalak"
+        ],
+        "en": "how are you? (to a man)",
+        "pos": "phrase",
+        "gender": "m",
+        "msa": "كيف حالك",
+        "note": "Emirati/Gulf. Literally 'what is your state?'.",
+        "tags": [
+          "wellbeing"
+        ]
+      },
+      {
+        "ar": "شحالج",
+        "tr": "shḥālich",
+        "trv": [
+          "sh7alich",
+          "shhalich",
+          "sh7alech"
+        ],
+        "arv": [
+          "شحالچ"
+        ],
+        "en": "how are you? (to a woman)",
+        "pos": "phrase",
+        "gender": "f",
+        "note": "The -ich ending addresses a woman.",
+        "tags": [
+          "wellbeing"
+        ]
+      },
+      {
+        "ar": "بخير",
+        "tr": "b-khēr",
+        "trv": [
+          "bekhair",
+          "bkhair",
+          "b5air"
+        ],
+        "en": "fine, well",
+        "pos": "adjective",
+        "tags": [
+          "wellbeing"
+        ]
+      },
+      {
+        "ar": "الحمد لله",
+        "tr": "il-ḥamdu lillāh",
+        "trv": [
+          "alhamdulillah",
+          "el7amdellah",
+          "alhamdolilah",
+          "al hamdu lillah"
+        ],
+        "en": "thank God (lit. praise be to God)",
+        "pos": "phrase",
+        "tags": [
+          "wellbeing",
+          "expressions"
+        ]
+      },
+      {
+        "ar": "زين",
+        "tr": "zēn",
+        "trv": [
+          "zain",
+          "zein",
+          "zeen"
+        ],
+        "en": "good, fine",
+        "pos": "adjective",
+        "tags": [
+          "wellbeing"
+        ]
+      },
+      {
+        "ar": "وانت",
+        "tr": "w-inta",
+        "trv": [
+          "w inta",
+          "wenta",
+          "winta"
+        ],
+        "en": "and you? (to a man)",
+        "pos": "phrase",
+        "gender": "m",
+        "tags": [
+          "wellbeing"
+        ]
+      },
+      {
+        "ar": "وانتي",
+        "tr": "w-inti",
+        "trv": [
+          "w inti",
+          "wenti",
+          "winti"
+        ],
+        "en": "and you? (to a woman)",
+        "pos": "phrase",
+        "gender": "f",
+        "tags": [
+          "wellbeing"
+        ]
+      },
+      {
+        "ar": "شو أخبارك",
+        "tr": "shū akhbārak",
+        "trv": [
+          "shu akhbarak",
+          "sho a5barak"
+        ],
+        "en": "how are things? / what's new? (to a man)",
+        "pos": "phrase",
+        "gender": "m",
+        "msa": "ما أخبارك",
+        "tags": [
+          "wellbeing"
+        ]
+      }
     ],
     "examples": [
-      {"ar": "شحالك؟", "tr": "shḥālak?", "en": "How are you? (to a man)", "sp": "A"},
-      {"ar": "بخير، الحمد لله. وانت؟", "tr": "b-khēr, il-ḥamdu lillāh. w-inta?", "en": "Fine, thank God. And you?", "sp": "B"},
-      {"ar": "زين، الحمد لله.", "tr": "zēn, il-ḥamdu lillāh.", "en": "Good, thank God.", "sp": "A"},
-      {"ar": "شحالج؟", "tr": "shḥālich?", "en": "How are you? (to a woman)", "sp": "A"}
+      {
+        "ar": "شحالك؟",
+        "tr": "shḥālak?",
+        "en": "How are you? (to a man)",
+        "sp": "A"
+      },
+      {
+        "ar": "بخير، الحمد لله. وانت؟",
+        "tr": "b-khēr, il-ḥamdu lillāh. w-inta?",
+        "en": "Fine, thank God. And you?",
+        "sp": "B"
+      },
+      {
+        "ar": "زين، الحمد لله.",
+        "tr": "zēn, il-ḥamdu lillāh.",
+        "en": "Good, thank God.",
+        "sp": "A"
+      },
+      {
+        "ar": "شحالج؟",
+        "tr": "shḥālich?",
+        "en": "How are you? (to a woman)",
+        "sp": "A"
+      }
     ],
     "exercises": [
-      {"type": "multiple_choice", "instruction": "Choose the right question.", "skills": ["wellbeing", "grammar:gender"],
-       "payload": {"question": "You meet a woman. How do you ask how she is?",
-                   "options": [{"id": "a", "text": "شحالك؟", "latn": "shḥālak?"}, {"id": "b", "text": "شحالج؟", "latn": "shḥālich?"}, {"id": "c", "text": "وانت؟", "latn": "w-inta?"}, {"id": "d", "text": "زين", "latn": "zēn"}]},
-       "answers": [{"text": "b", "script": "id"}, {"kind": "known_error", "text": "a", "script": "id", "feedback": "شحالك (shḥālak) is said to a man. For a woman, the ending changes to -ich."}],
-       "hints": ["Listen for the ending: -ak or -ich?"],
-       "explanation": "شحالج (shḥālich) uses the feminine ending -ich."},
-      {"type": "grammar", "instruction": "Complete the reply.", "skills": ["grammar:gender", "wellbeing"],
-       "payload": {"answer_format": "choice", "question": "You are replying to a man: بخير، الحمد لله. ___؟ (Fine, thank God. And you?)",
-                   "options": [{"id": "a", "text": "وانت", "latn": "w-inta"}, {"id": "b", "text": "وانتي", "latn": "w-inti"}, {"id": "c", "text": "شحالج", "latn": "shḥālich"}]},
-       "answers": [{"text": "a", "script": "id"}, {"kind": "known_error", "text": "b", "script": "id", "feedback": "وانتي (w-inti) is for a woman."}],
-       "hints": ["Masculine 'you' is inta."],
-       "explanation": "Use وانت (w-inta) for a man and وانتي (w-inti) for a woman."},
-      {"type": "conversation_response", "instruction": "Answer the question.", "skills": ["wellbeing", "conversation"],
-       "payload": {"context": [{"speaker": "A", "ar": "شحالك؟", "latn": "shḥālak?", "en": "How are you?"}], "task": "Say that you are fine, thank God."},
-       "grading": {"rubric": [{"id": "fine", "description": "Say that you are fine", "patterns": ["بخير", "زين", "الحمد لله", "b-khēr", "zēn", "il-ḥamdu lillāh"]}], "min_words": 1},
-       "answers": [{"text": "بخير، الحمد لله", "script": "ar"}, {"text": "b-khēr, il-ḥamdu lillāh", "script": "latn"}],
-       "hints": ["'Fine' is بخير (b-khēr) or زين (zēn).", "Add الحمد لله (thank God)."],
-       "explanation": "بخير، الحمد لله is the most common answer."},
-      {"type": "fill_blank", "instruction": "Fill in the missing word.", "skills": ["wellbeing", "vocab"],
-       "payload": {"sentence": {"ar": "___، الحمد لله.", "latn": "___, il-ḥamdu lillāh."}, "translation": "Fine, thank God."},
-       "answers": [{"text": "بخير", "script": "ar"}, {"text": "b-khēr", "script": "latn"}, {"kind": "accepted", "text": "زين", "script": "ar"}, {"kind": "accepted", "text": "zēn", "script": "latn"}],
-       "hints": ["It starts with ب."],
-       "explanation": "بخير (b-khēr) means 'fine, well'. زين (zēn, good) also works."}
+      {
+        "type": "multiple_choice",
+        "instruction": "Choose the right question.",
+        "skills": [
+          "wellbeing",
+          "grammar:gender"
+        ],
+        "payload": {
+          "question": "You meet a woman. How do you ask how she is?",
+          "options": [
+            {
+              "id": "a",
+              "text": "شحالك؟",
+              "latn": "shḥālak?"
+            },
+            {
+              "id": "b",
+              "text": "شحالج؟",
+              "latn": "shḥālich?"
+            },
+            {
+              "id": "c",
+              "text": "وانت؟",
+              "latn": "w-inta?"
+            },
+            {
+              "id": "d",
+              "text": "زين",
+              "latn": "zēn"
+            }
+          ]
+        },
+        "answers": [
+          {
+            "text": "b",
+            "script": "id"
+          },
+          {
+            "kind": "known_error",
+            "text": "a",
+            "script": "id",
+            "feedback": "شحالك (shḥālak) is said to a man. For a woman, the ending changes to -ich."
+          }
+        ],
+        "hints": [
+          "Listen for the ending: -ak or -ich?"
+        ],
+        "explanation": "شحالج (shḥālich) uses the feminine ending -ich."
+      },
+      {
+        "type": "grammar",
+        "instruction": "Complete the reply.",
+        "skills": [
+          "grammar:gender",
+          "wellbeing"
+        ],
+        "payload": {
+          "answer_format": "choice",
+          "question": "You are replying to a man: بخير، الحمد لله. ___؟ (Fine, thank God. And you?)",
+          "options": [
+            {
+              "id": "a",
+              "text": "وانت",
+              "latn": "w-inta"
+            },
+            {
+              "id": "b",
+              "text": "وانتي",
+              "latn": "w-inti"
+            },
+            {
+              "id": "c",
+              "text": "شحالج",
+              "latn": "shḥālich"
+            }
+          ]
+        },
+        "answers": [
+          {
+            "text": "a",
+            "script": "id"
+          },
+          {
+            "kind": "known_error",
+            "text": "b",
+            "script": "id",
+            "feedback": "وانتي (w-inti) is for a woman."
+          }
+        ],
+        "hints": [
+          "Masculine 'you' is inta."
+        ],
+        "explanation": "Use وانت (w-inta) for a man and وانتي (w-inti) for a woman."
+      },
+      {
+        "type": "conversation_response",
+        "instruction": "Answer the question.",
+        "skills": [
+          "wellbeing",
+          "conversation"
+        ],
+        "payload": {
+          "context": [
+            {
+              "speaker": "A",
+              "ar": "شحالك؟",
+              "latn": "shḥālak?",
+              "en": "How are you?"
+            }
+          ],
+          "task": "Say that you are fine, thank God."
+        },
+        "grading": {
+          "rubric": [
+            {
+              "id": "fine",
+              "description": "Say that you are fine",
+              "patterns": [
+                "بخير",
+                "زين",
+                "الحمد لله",
+                "b-khēr",
+                "zēn",
+                "il-ḥamdu lillāh"
+              ]
+            }
+          ],
+          "min_words": 1
+        },
+        "answers": [
+          {
+            "text": "بخير، الحمد لله",
+            "script": "ar"
+          },
+          {
+            "text": "b-khēr, il-ḥamdu lillāh",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "'Fine' is بخير (b-khēr) or زين (zēn).",
+          "Add الحمد لله (thank God)."
+        ],
+        "explanation": "بخير، الحمد لله is the most common answer."
+      },
+      {
+        "type": "fill_blank",
+        "instruction": "Fill in the missing word.",
+        "skills": [
+          "wellbeing",
+          "vocab"
+        ],
+        "payload": {
+          "sentence": {
+            "ar": "___، الحمد لله.",
+            "latn": "___, il-ḥamdu lillāh."
+          },
+          "translation": "Fine, thank God."
+        },
+        "answers": [
+          {
+            "text": "بخير",
+            "script": "ar"
+          },
+          {
+            "text": "b-khēr",
+            "script": "latn"
+          },
+          {
+            "kind": "accepted",
+            "text": "زين",
+            "script": "ar"
+          },
+          {
+            "kind": "accepted",
+            "text": "zēn",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "It starts with ب."
+        ],
+        "explanation": "بخير (b-khēr) means 'fine, well'. زين (zēn, good) also works."
+      }
     ],
-    "generate": ["matching", "meaning_choice", "transliteration_spelling", "arabic_spelling", "listening"]
+    "generate": [
+      "matching",
+      "meaning_choice",
+      "transliteration_spelling",
+      "arabic_spelling",
+      "listening"
+    ]
   },
   {
     "slug": "introductions",
     "title": "Introductions",
     "description": "Say your name and where you're from, and ask others.",
-    "objectives": ["Ask someone's name (to a man or a woman)", "Say 'my name is …'", "Ask and say where someone is from", "Say 'nice to meet you'"],
+    "objectives": [
+      "Ask someone's name (to a man or a woman)",
+      "Say 'my name is …'",
+      "Ask and say where someone is from",
+      "Say 'nice to meet you'"
+    ],
     "notes": "Notice the same gender pattern as before: اسمك (ismak, your name, to a man) and اسمج (ismich, to a woman).\n\nIn Emirati Arabic there is no separate word for 'is' in sentences like 'my name is Salim': you simply say اسمي سالم (ismī Sālim).",
-    "difficulty": 1, "minutes": 8, "xp": 25, "free": true,
-    "grammar": ["addressing-men-and-women"],
+    "difficulty": 1,
+    "minutes": 8,
+    "xp": 25,
+    "free": true,
+    "grammar": [
+      "addressing-men-and-women"
+    ],
     "vocabulary": [
-      {"ar": "شو اسمك", "tr": "shū ismak", "trv": ["shu esmak", "sho ismak", "shoo esmak"], "en": "what's your name? (to a man)", "pos": "phrase", "gender": "m", "msa": "ما اسمك", "tags": ["introductions"]},
-      {"ar": "شو اسمج", "tr": "shū ismich", "trv": ["shu esmich", "sho ismich"], "arv": ["شو اسمچ"], "en": "what's your name? (to a woman)", "pos": "phrase", "gender": "f", "tags": ["introductions"]},
-      {"ar": "اسمي", "tr": "ismī", "trv": ["esmi", "ismi"], "en": "my name (is)", "pos": "noun", "tags": ["introductions"]},
-      {"ar": "أنا", "tr": "ana", "trv": [], "en": "I", "pos": "pronoun", "tags": ["pronouns", "introductions"]},
-      {"ar": "من", "sense": "from", "tr": "min", "trv": ["men", "mn"], "en": "from", "pos": "preposition", "tags": ["introductions"]},
-      {"ar": "وين", "tr": "wēn", "trv": ["wain", "wein", "ween"], "en": "where", "pos": "question", "msa": "أين", "tags": ["questions"]},
-      {"ar": "من وين انت", "tr": "min wēn inta", "trv": ["min wain enta", "men wen inta"], "en": "where are you from? (to a man)", "pos": "phrase", "gender": "m", "msa": "من أين أنت", "tags": ["introductions"]},
-      {"ar": "تشرفنا", "tr": "tsharrafnā", "trv": ["tsharafna", "tesharrafna", "tasharrafna"], "en": "nice to meet you", "pos": "phrase", "tags": ["introductions"]}
+      {
+        "ar": "شو اسمك",
+        "tr": "shū ismak",
+        "trv": [
+          "shu esmak",
+          "sho ismak",
+          "shoo esmak"
+        ],
+        "en": "what's your name? (to a man)",
+        "pos": "phrase",
+        "gender": "m",
+        "msa": "ما اسمك",
+        "tags": [
+          "introductions"
+        ]
+      },
+      {
+        "ar": "شو اسمج",
+        "tr": "shū ismich",
+        "trv": [
+          "shu esmich",
+          "sho ismich"
+        ],
+        "arv": [
+          "شو اسمچ"
+        ],
+        "en": "what's your name? (to a woman)",
+        "pos": "phrase",
+        "gender": "f",
+        "tags": [
+          "introductions"
+        ]
+      },
+      {
+        "ar": "اسمي",
+        "tr": "ismī",
+        "trv": [
+          "esmi",
+          "ismi"
+        ],
+        "en": "my name (is)",
+        "pos": "noun",
+        "tags": [
+          "introductions"
+        ]
+      },
+      {
+        "ar": "أنا",
+        "tr": "ana",
+        "trv": [],
+        "en": "I",
+        "pos": "pronoun",
+        "tags": [
+          "pronouns",
+          "introductions"
+        ]
+      },
+      {
+        "ar": "من",
+        "sense": "from",
+        "tr": "min",
+        "trv": [
+          "men",
+          "mn"
+        ],
+        "en": "from",
+        "pos": "preposition",
+        "tags": [
+          "introductions"
+        ]
+      },
+      {
+        "ar": "وين",
+        "tr": "wēn",
+        "trv": [
+          "wain",
+          "wein",
+          "ween"
+        ],
+        "en": "where",
+        "pos": "question",
+        "msa": "أين",
+        "tags": [
+          "questions"
+        ]
+      },
+      {
+        "ar": "من وين انت",
+        "tr": "min wēn inta",
+        "trv": [
+          "min wain enta",
+          "men wen inta"
+        ],
+        "en": "where are you from? (to a man)",
+        "pos": "phrase",
+        "gender": "m",
+        "msa": "من أين أنت",
+        "tags": [
+          "introductions"
+        ]
+      },
+      {
+        "ar": "تشرفنا",
+        "tr": "tsharrafnā",
+        "trv": [
+          "tsharafna",
+          "tesharrafna",
+          "tasharrafna"
+        ],
+        "en": "nice to meet you",
+        "pos": "phrase",
+        "tags": [
+          "introductions"
+        ]
+      }
     ],
     "examples": [
-      {"ar": "شو اسمك؟", "tr": "shū ismak?", "en": "What's your name?", "sp": "A"},
-      {"ar": "اسمي سالم. وانتي، شو اسمج؟", "tr": "ismī Sālim. w-inti, shū ismich?", "en": "My name is Salim. And you, what's your name?", "sp": "B"},
-      {"ar": "اسمي مريم. تشرفنا.", "tr": "ismī Maryam. tsharrafnā.", "en": "My name is Maryam. Nice to meet you.", "sp": "A"},
-      {"ar": "من وين انت؟", "tr": "min wēn inta?", "en": "Where are you from?", "sp": "A"},
-      {"ar": "أنا من الهند.", "tr": "ana min il-hind.", "en": "I'm from India.", "sp": "B"}
+      {
+        "ar": "شو اسمك؟",
+        "tr": "shū ismak?",
+        "en": "What's your name?",
+        "sp": "A"
+      },
+      {
+        "ar": "اسمي سالم. وانتي، شو اسمج؟",
+        "tr": "ismī Sālim. w-inti, shū ismich?",
+        "en": "My name is Salim. And you, what's your name?",
+        "sp": "B"
+      },
+      {
+        "ar": "اسمي مريم. تشرفنا.",
+        "tr": "ismī Maryam. tsharrafnā.",
+        "en": "My name is Maryam. Nice to meet you.",
+        "sp": "A"
+      },
+      {
+        "ar": "من وين انت؟",
+        "tr": "min wēn inta?",
+        "en": "Where are you from?",
+        "sp": "A"
+      },
+      {
+        "ar": "أنا من الهند.",
+        "tr": "ana min il-hind.",
+        "en": "I'm from India.",
+        "sp": "B"
+      }
     ],
     "exercises": [
-      {"type": "word_order", "instruction": "Build the question.", "skills": ["introductions", "word_order", "questions"],
-       "payload": {"tiles": ["انت", "من", "وين"], "translation": "Where are you from? (to a man)", "script": "ar"},
-       "answers": [{"text": "من وين انت", "script": "ar"}, {"kind": "accepted", "text": "انت من وين", "script": "ar"}],
-       "hints": ["It starts with 'from'.", "min wēn …"],
-       "explanation": "من وين انت؟ literally 'from where you?'. انت من وين؟ is also natural."},
-      {"type": "translation", "instruction": "Translate into Emirati Arabic.", "skills": ["introductions", "translation"],
-       "payload": {"source": {"text": "My name is Sara.", "script": "en"}, "target": "emirati"},
-       "answers": [{"text": "اسمي سارة", "script": "ar"}, {"text": "ismī Sāra", "script": "latn"}],
-       "hints": ["'My name' is one word in Arabic.", "There is no word for 'is'."],
-       "explanation": "اسمي سارة: 'my name' + the name, no verb needed."},
-      {"type": "conversation_response", "instruction": "Answer the question.", "skills": ["introductions", "conversation"],
-       "payload": {"context": [{"speaker": "A", "ar": "شو اسمك؟", "latn": "shū ismak?", "en": "What's your name?"}], "task": "Tell them your name (any name is fine)."},
-       "grading": {"rubric": [{"id": "name", "description": "Say 'my name is …'", "patterns": ["اسمي", "ismī", "esmi"]}], "min_words": 2},
-       "answers": [{"text": "اسمي …", "script": "ar"}, {"text": "ismī …", "script": "latn"}],
-       "hints": ["Start with اسمي (ismī)."],
-       "explanation": "اسمي + your name."},
-      {"type": "writing", "instruction": "Write a short self-introduction.", "skills": ["introductions", "writing"],
-       "payload": {"task": "Introduce yourself in Emirati Arabic: say your name and where you are from. Use Arabic script or Latin letters.", "suggested_words": ["اسمي", "أنا من", "تشرفنا"]},
-       "grading": {"rubric": [
-         {"id": "name", "description": "Say your name", "patterns": ["اسمي", "ismī", "esmi"]},
-         {"id": "origin", "description": "Say where you are from", "patterns": ["من", "min"]},
-         {"id": "polite", "description": "Bonus: say nice to meet you", "patterns": ["تشرفنا", "tsharrafnā"], "required": false}
-       ], "min_words": 4},
-       "answers": [{"text": "اسمي سارة، أنا من كندا. تشرفنا.", "script": "ar"}, {"text": "ismī Sāra, ana min Kanada. tsharrafnā.", "script": "latn"}],
-       "hints": ["اسمي … (ismī …)", "أنا من … (ana min …)"],
-       "explanation": "A complete introduction: name + origin + 'nice to meet you'."}
+      {
+        "type": "word_order",
+        "instruction": "Build the question.",
+        "skills": [
+          "introductions",
+          "word_order",
+          "questions"
+        ],
+        "payload": {
+          "tiles": [
+            "انت",
+            "من",
+            "وين"
+          ],
+          "translation": "Where are you from? (to a man)",
+          "script": "ar"
+        },
+        "answers": [
+          {
+            "text": "من وين انت",
+            "script": "ar"
+          },
+          {
+            "kind": "accepted",
+            "text": "انت من وين",
+            "script": "ar"
+          }
+        ],
+        "hints": [
+          "It starts with 'from'.",
+          "min wēn …"
+        ],
+        "explanation": "من وين انت؟ literally 'from where you?'. انت من وين؟ is also natural."
+      },
+      {
+        "type": "translation",
+        "instruction": "Translate into Emirati Arabic.",
+        "skills": [
+          "introductions",
+          "translation"
+        ],
+        "payload": {
+          "source": {
+            "text": "My name is Sara.",
+            "script": "en"
+          },
+          "target": "emirati"
+        },
+        "answers": [
+          {
+            "text": "اسمي سارة",
+            "script": "ar"
+          },
+          {
+            "text": "ismī Sāra",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "'My name' is one word in Arabic.",
+          "There is no word for 'is'."
+        ],
+        "explanation": "اسمي سارة: 'my name' + the name, no verb needed."
+      },
+      {
+        "type": "conversation_response",
+        "instruction": "Answer the question.",
+        "skills": [
+          "introductions",
+          "conversation"
+        ],
+        "payload": {
+          "context": [
+            {
+              "speaker": "A",
+              "ar": "شو اسمك؟",
+              "latn": "shū ismak?",
+              "en": "What's your name?"
+            }
+          ],
+          "task": "Tell them your name (any name is fine)."
+        },
+        "grading": {
+          "rubric": [
+            {
+              "id": "name",
+              "description": "Say 'my name is …'",
+              "patterns": [
+                "اسمي",
+                "ismī",
+                "esmi"
+              ]
+            }
+          ],
+          "min_words": 2
+        },
+        "answers": [
+          {
+            "text": "اسمي …",
+            "script": "ar"
+          },
+          {
+            "text": "ismī …",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "Start with اسمي (ismī)."
+        ],
+        "explanation": "اسمي + your name."
+      },
+      {
+        "type": "writing",
+        "instruction": "Write a short self-introduction.",
+        "skills": [
+          "introductions",
+          "writing"
+        ],
+        "payload": {
+          "task": "Introduce yourself in Emirati Arabic: say your name and where you are from. Use Arabic script or Latin letters.",
+          "suggested_words": [
+            "اسمي",
+            "أنا من",
+            "تشرفنا"
+          ]
+        },
+        "grading": {
+          "rubric": [
+            {
+              "id": "name",
+              "description": "Say your name",
+              "patterns": [
+                "اسمي",
+                "ismī",
+                "esmi"
+              ]
+            },
+            {
+              "id": "origin",
+              "description": "Say where you are from",
+              "patterns": [
+                "من",
+                "min"
+              ]
+            },
+            {
+              "id": "polite",
+              "description": "Bonus: say nice to meet you",
+              "patterns": [
+                "تشرفنا",
+                "tsharrafnā"
+              ],
+              "required": false
+            }
+          ],
+          "min_words": 4
+        },
+        "answers": [
+          {
+            "text": "اسمي سارة، أنا من كندا. تشرفنا.",
+            "script": "ar"
+          },
+          {
+            "text": "ismī Sāra, ana min Kanada. tsharrafnā.",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "اسمي … (ismī …)",
+          "أنا من … (ana min …)"
+        ],
+        "explanation": "A complete introduction: name + origin + 'nice to meet you'."
+      }
     ],
-    "generate": ["matching", "meaning_choice", "transliteration_spelling", "listening"]
+    "generate": [
+      "matching",
+      "meaning_choice",
+      "transliteration_spelling",
+      "listening"
+    ]
   },
   {
     "slug": "emirati-sounds",
     "title": "Emirati sounds",
     "description": "The sounds that make Emirati Arabic sound Emirati, and how to write them in Latin letters.",
-    "objectives": ["Recognise ḥ (ح), ʿ (ع), kh (خ) and gh (غ)", "Know that ق is usually pronounced g in Emirati speech", "Read Arabizi numerals: 7 = ح, 3 = ع, 5 = خ"],
-    "notes": "**ḥ (ح)** is a breathy h from deep in the throat. **ʿ (ع)** is a voiced squeeze of the throat. **kh (خ)** is like the 'ch' in Scottish 'loch', and **gh (غ)** is its voiced partner, close to a French r.\n\nIn Emirati speech **ق is usually pronounced g**: قهوة (coffee) sounds like *gahwa*.\n\nMany people type Arabic with Latin letters and numbers (Arabizi): **7 = ح, 3 = ع, 5 = kh, 2 = hamza, 6 = ط, 9 = ص**. AEAI accepts these.",
-    "difficulty": 1, "minutes": 8, "xp": 25, "free": true,
-    "grammar": ["emirati-sounds", "arabizi-guide"],
+    "objectives": [
+      "Recognise ḥ (ح), ʿ (ع), kh (خ) and gh (غ)",
+      "Know that ق is usually pronounced g in Emirati speech",
+      "Read Arabizi numerals: 7 = ح, 3 = ع, 5 = خ"
+    ],
+    "notes": "**ḥ (ح)** is a breathy h from deep in the throat. **ʿ (ع)** is a voiced squeeze of the throat. **kh (خ)** is like the 'ch' in Scottish 'loch', and **gh (غ)** is its voiced partner, close to a French r.\n\nIn Emirati speech **ق is usually pronounced g**: قهوة (coffee) sounds like *gahwa*.\n\nMany people type Arabic with Latin letters and numbers (Arabizi): **7 = ح, 3 = ع, 5 = kh, 2 = hamza, 6 = ط, 9 = ص**. Al Ramsa accepts these.",
+    "difficulty": 1,
+    "minutes": 8,
+    "xp": 25,
+    "free": true,
+    "grammar": [
+      "emirati-sounds",
+      "arabizi-guide"
+    ],
     "vocabulary": [
-      {"ar": "حليب", "tr": "ḥalīb", "trv": ["7aleeb", "haleeb"], "en": "milk", "pos": "noun", "tags": ["food", "sound:ḥ"]},
-      {"ar": "عين", "tr": "ʿēn", "trv": ["3ain", "3een", "ain"], "en": "eye", "pos": "noun", "tags": ["body", "sound:ʿ"]},
-      {"ar": "خبز", "tr": "khubz", "trv": ["5ubz", "khobz"], "en": "bread", "pos": "noun", "tags": ["food", "sound:kh"]},
-      {"ar": "غدا", "tr": "ghadā", "trv": ["ghada", "8ada"], "en": "lunch", "pos": "noun", "tags": ["food", "sound:gh"]},
-      {"ar": "قهوة", "tr": "gahwa", "trv": ["gahwa", "qahwa"], "en": "coffee", "pos": "noun", "note": "ق is pronounced g in Emirati speech.", "tags": ["food", "sound:g"]},
-      {"ar": "شاي", "tr": "shāy", "trv": ["shai", "chai", "chay"], "arv": ["چاي"], "en": "tea", "pos": "noun", "note": "Some Gulf speakers say چاي (chāy).", "tags": ["food"]},
-      {"ar": "ماي", "tr": "māy", "trv": ["mai", "may"], "en": "water", "pos": "noun", "msa": "ماء", "note": "Everyday Emirati word for water; ماء is the formal MSA word.", "tags": ["food"]}
+      {
+        "ar": "حليب",
+        "tr": "ḥalīb",
+        "trv": [
+          "7aleeb",
+          "haleeb"
+        ],
+        "en": "milk",
+        "pos": "noun",
+        "tags": [
+          "food",
+          "sound:ḥ"
+        ]
+      },
+      {
+        "ar": "عين",
+        "tr": "ʿēn",
+        "trv": [
+          "3ain",
+          "3een",
+          "ain"
+        ],
+        "en": "eye",
+        "pos": "noun",
+        "tags": [
+          "body",
+          "sound:ʿ"
+        ]
+      },
+      {
+        "ar": "خبز",
+        "tr": "khubz",
+        "trv": [
+          "5ubz",
+          "khobz"
+        ],
+        "en": "bread",
+        "pos": "noun",
+        "tags": [
+          "food",
+          "sound:kh"
+        ]
+      },
+      {
+        "ar": "غدا",
+        "tr": "ghadā",
+        "trv": [
+          "ghada",
+          "8ada"
+        ],
+        "en": "lunch",
+        "pos": "noun",
+        "tags": [
+          "food",
+          "sound:gh"
+        ]
+      },
+      {
+        "ar": "قهوة",
+        "tr": "gahwa",
+        "trv": [
+          "gahwa",
+          "qahwa"
+        ],
+        "en": "coffee",
+        "pos": "noun",
+        "note": "ق is pronounced g in Emirati speech.",
+        "tags": [
+          "food",
+          "sound:g"
+        ]
+      },
+      {
+        "ar": "شاي",
+        "tr": "shāy",
+        "trv": [
+          "shai",
+          "chai",
+          "chay"
+        ],
+        "arv": [
+          "چاي"
+        ],
+        "en": "tea",
+        "pos": "noun",
+        "note": "Some Gulf speakers say چاي (chāy).",
+        "tags": [
+          "food"
+        ]
+      },
+      {
+        "ar": "ماي",
+        "tr": "māy",
+        "trv": [
+          "mai",
+          "may"
+        ],
+        "en": "water",
+        "pos": "noun",
+        "msa": "ماء",
+        "note": "Everyday Emirati word for water; ماء is the formal MSA word.",
+        "tags": [
+          "food"
+        ]
+      }
     ],
     "examples": [
-      {"ar": "قهوة عربية", "tr": "gahwa ʿarabiyya", "en": "Arabic coffee"},
-      {"ar": "شاي حليب", "tr": "shāy ḥalīb", "en": "tea with milk"},
-      {"ar": "ماي لو سمحت", "tr": "māy law samaḥt", "en": "Water, please."}
+      {
+        "ar": "قهوة عربية",
+        "tr": "gahwa ʿarabiyya",
+        "en": "Arabic coffee"
+      },
+      {
+        "ar": "شاي حليب",
+        "tr": "shāy ḥalīb",
+        "en": "tea with milk"
+      },
+      {
+        "ar": "ماي لو سمحت",
+        "tr": "māy law samaḥt",
+        "en": "Water, please."
+      }
     ],
     "exercises": [
-      {"type": "multiple_choice", "instruction": "Choose the Emirati pronunciation.", "skills": ["pronunciation", "sound:g"],
-       "payload": {"question": "In Emirati speech, قهوة (coffee) usually sounds like…",
-                   "options": [{"id": "a", "text": "gahwa"}, {"id": "b", "text": "qahwa"}, {"id": "c", "text": "kahwa"}, {"id": "d", "text": "jahwa"}]},
-       "answers": [{"text": "a", "script": "id"}, {"kind": "known_error", "text": "b", "script": "id", "feedback": "qahwa is the Modern Standard Arabic pronunciation. People will understand you, but Emiratis usually say gahwa."}],
-       "hints": ["In Emirati speech, ق changes to a sound you also find in English 'go'."],
-       "explanation": "Emirati speakers usually pronounce ق as g."},
-      {"type": "multiple_choice", "instruction": "Read the Arabizi.", "skills": ["arabizi", "sound:ḥ"],
-       "payload": {"question": "In Arabizi, which Arabic letter is written as the number 7?",
-                   "options": [{"id": "a", "text": "ح"}, {"id": "b", "text": "ه"}, {"id": "c", "text": "خ"}, {"id": "d", "text": "ع"}]},
-       "answers": [{"text": "a", "script": "id"}, {"kind": "known_error", "text": "b", "script": "id", "feedback": "ه is an ordinary h, written h."}, {"kind": "known_error", "text": "c", "script": "id", "feedback": "خ is written kh or 5."}, {"kind": "known_error", "text": "d", "script": "id", "feedback": "ع is written 3."}],
-       "hints": ["7 looks a little like the shape of ح."],
-       "explanation": "7 = ح (ḥ), 3 = ع (ʿ), 5 = خ (kh)."},
-      {"type": "multiple_choice", "instruction": "Choose the everyday word.", "skills": ["msa_vs_dialect", "vocab"],
-       "payload": {"question": "Which word is the everyday Emirati word for 'water'?",
-                   "options": [{"id": "a", "text": "ماي", "latn": "māy"}, {"id": "b", "text": "ماء", "latn": "māʾ"}, {"id": "c", "text": "حليب", "latn": "ḥalīb"}, {"id": "d", "text": "قهوة", "latn": "gahwa"}]},
-       "answers": [{"text": "a", "script": "id"}, {"kind": "known_error", "text": "b", "script": "id", "feedback": "ماء is Modern Standard Arabic. It's correct but sounds formal in conversation."}],
-       "hints": ["The MSA word is ماء; the dialect word is slightly different."],
-       "explanation": "ماي (māy) is the everyday word; ماء (māʾ) is the formal word."}
+      {
+        "type": "multiple_choice",
+        "instruction": "Choose the Emirati pronunciation.",
+        "skills": [
+          "pronunciation",
+          "sound:g"
+        ],
+        "payload": {
+          "question": "In Emirati speech, قهوة (coffee) usually sounds like…",
+          "options": [
+            {
+              "id": "a",
+              "text": "gahwa"
+            },
+            {
+              "id": "b",
+              "text": "qahwa"
+            },
+            {
+              "id": "c",
+              "text": "kahwa"
+            },
+            {
+              "id": "d",
+              "text": "jahwa"
+            }
+          ]
+        },
+        "answers": [
+          {
+            "text": "a",
+            "script": "id"
+          },
+          {
+            "kind": "known_error",
+            "text": "b",
+            "script": "id",
+            "feedback": "qahwa is the Modern Standard Arabic pronunciation. People will understand you, but Emiratis usually say gahwa."
+          }
+        ],
+        "hints": [
+          "In Emirati speech, ق changes to a sound you also find in English 'go'."
+        ],
+        "explanation": "Emirati speakers usually pronounce ق as g."
+      },
+      {
+        "type": "multiple_choice",
+        "instruction": "Read the Arabizi.",
+        "skills": [
+          "arabizi",
+          "sound:ḥ"
+        ],
+        "payload": {
+          "question": "In Arabizi, which Arabic letter is written as the number 7?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ح"
+            },
+            {
+              "id": "b",
+              "text": "ه"
+            },
+            {
+              "id": "c",
+              "text": "خ"
+            },
+            {
+              "id": "d",
+              "text": "ع"
+            }
+          ]
+        },
+        "answers": [
+          {
+            "text": "a",
+            "script": "id"
+          },
+          {
+            "kind": "known_error",
+            "text": "b",
+            "script": "id",
+            "feedback": "ه is an ordinary h, written h."
+          },
+          {
+            "kind": "known_error",
+            "text": "c",
+            "script": "id",
+            "feedback": "خ is written kh or 5."
+          },
+          {
+            "kind": "known_error",
+            "text": "d",
+            "script": "id",
+            "feedback": "ع is written 3."
+          }
+        ],
+        "hints": [
+          "7 looks a little like the shape of ح."
+        ],
+        "explanation": "7 = ح (ḥ), 3 = ع (ʿ), 5 = خ (kh)."
+      },
+      {
+        "type": "multiple_choice",
+        "instruction": "Choose the everyday word.",
+        "skills": [
+          "msa_vs_dialect",
+          "vocab"
+        ],
+        "payload": {
+          "question": "Which word is the everyday Emirati word for 'water'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ماي",
+              "latn": "māy"
+            },
+            {
+              "id": "b",
+              "text": "ماء",
+              "latn": "māʾ"
+            },
+            {
+              "id": "c",
+              "text": "حليب",
+              "latn": "ḥalīb"
+            },
+            {
+              "id": "d",
+              "text": "قهوة",
+              "latn": "gahwa"
+            }
+          ]
+        },
+        "answers": [
+          {
+            "text": "a",
+            "script": "id"
+          },
+          {
+            "kind": "known_error",
+            "text": "b",
+            "script": "id",
+            "feedback": "ماء is Modern Standard Arabic. It's correct but sounds formal in conversation."
+          }
+        ],
+        "hints": [
+          "The MSA word is ماء; the dialect word is slightly different."
+        ],
+        "explanation": "ماي (māy) is the everyday word; ماء (māʾ) is the formal word."
+      }
     ],
-    "generate": ["matching", "transliteration_spelling", "arabic_spelling", "listening"]
+    "generate": [
+      "matching",
+      "transliteration_spelling",
+      "arabic_spelling",
+      "listening"
+    ]
   },
   {
     "slug": "numbers-1-10",
     "title": "Numbers 1–10",
     "description": "Count to ten and read Eastern Arabic numerals.",
-    "objectives": ["Count from one to ten", "Read the Eastern Arabic numerals ١–١٠", "Use numbers when ordering"],
+    "objectives": [
+      "Count from one to ten",
+      "Read the Eastern Arabic numerals ١–١٠",
+      "Use numbers when ordering"
+    ],
     "notes": "Arabic uses two sets of digits. Western digits (1, 2, 3) are common in the UAE, but you will also see **Eastern Arabic numerals**: ١ ٢ ٣ ٤ ٥ ٦ ٧ ٨ ٩ ١٠.\n\nNumbers are written left-to-right even inside right-to-left Arabic text.",
-    "difficulty": 1, "minutes": 7, "xp": 20, "free": true,
+    "difficulty": 1,
+    "minutes": 7,
+    "xp": 20,
+    "free": true,
     "grammar": [],
     "vocabulary": [
-      {"ar": "واحد", "tr": "wāḥid", "trv": ["wa7ed", "wahid", "wahed"], "en": "one", "pos": "number", "tags": ["numbers"]},
-      {"ar": "اثنين", "tr": "ithnēn", "trv": ["ithnain", "ethnain", "thnain", "ethnen"], "arv": ["ثنين"], "en": "two", "pos": "number", "tags": ["numbers"]},
-      {"ar": "ثلاثة", "tr": "thalātha", "trv": ["thalatha", "thlatha"], "en": "three", "pos": "number", "tags": ["numbers"]},
-      {"ar": "أربعة", "tr": "arbaʿa", "trv": ["arba3a", "arbaa"], "en": "four", "pos": "number", "tags": ["numbers"]},
-      {"ar": "خمسة", "tr": "khamsa", "trv": ["5amsa"], "en": "five", "pos": "number", "tags": ["numbers"]},
-      {"ar": "ستة", "tr": "sitta", "trv": ["setta"], "en": "six", "pos": "number", "tags": ["numbers"]},
-      {"ar": "سبعة", "tr": "sabʿa", "trv": ["sab3a", "saba"], "en": "seven", "pos": "number", "tags": ["numbers"]},
-      {"ar": "ثمانية", "tr": "thamānya", "trv": ["thamanya", "thmanya", "thamaniya"], "en": "eight", "pos": "number", "tags": ["numbers"]},
-      {"ar": "تسعة", "tr": "tisʿa", "trv": ["tis3a", "tesa3"], "en": "nine", "pos": "number", "tags": ["numbers"]},
-      {"ar": "عشرة", "tr": "ʿashara", "trv": ["3ashara", "ashara", "ashra"], "en": "ten", "pos": "number", "tags": ["numbers"]}
+      {
+        "ar": "واحد",
+        "tr": "wāḥid",
+        "trv": [
+          "wa7ed",
+          "wahid",
+          "wahed"
+        ],
+        "en": "one",
+        "pos": "number",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "ar": "اثنين",
+        "tr": "ithnēn",
+        "trv": [
+          "ithnain",
+          "ethnain",
+          "thnain",
+          "ethnen"
+        ],
+        "arv": [
+          "ثنين"
+        ],
+        "en": "two",
+        "pos": "number",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "ar": "ثلاثة",
+        "tr": "thalātha",
+        "trv": [
+          "thalatha",
+          "thlatha"
+        ],
+        "en": "three",
+        "pos": "number",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "ar": "أربعة",
+        "tr": "arbaʿa",
+        "trv": [
+          "arba3a",
+          "arbaa"
+        ],
+        "en": "four",
+        "pos": "number",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "ar": "خمسة",
+        "tr": "khamsa",
+        "trv": [
+          "5amsa"
+        ],
+        "en": "five",
+        "pos": "number",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "ar": "ستة",
+        "tr": "sitta",
+        "trv": [
+          "setta"
+        ],
+        "en": "six",
+        "pos": "number",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "ar": "سبعة",
+        "tr": "sabʿa",
+        "trv": [
+          "sab3a",
+          "saba"
+        ],
+        "en": "seven",
+        "pos": "number",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "ar": "ثمانية",
+        "tr": "thamānya",
+        "trv": [
+          "thamanya",
+          "thmanya",
+          "thamaniya"
+        ],
+        "en": "eight",
+        "pos": "number",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "ar": "تسعة",
+        "tr": "tisʿa",
+        "trv": [
+          "tis3a",
+          "tesa3"
+        ],
+        "en": "nine",
+        "pos": "number",
+        "tags": [
+          "numbers"
+        ]
+      },
+      {
+        "ar": "عشرة",
+        "tr": "ʿashara",
+        "trv": [
+          "3ashara",
+          "ashara",
+          "ashra"
+        ],
+        "en": "ten",
+        "pos": "number",
+        "tags": [
+          "numbers"
+        ]
+      }
     ],
     "examples": [
-      {"ar": "اثنين قهوة لو سمحت.", "tr": "ithnēn gahwa law samaḥt.", "en": "Two coffees, please."},
-      {"ar": "الساعة خمسة.", "tr": "is-sāʿa khamsa.", "en": "It's five o'clock."},
-      {"ar": "عندي ثلاثة عيال.", "tr": "ʿindī thalātha ʿiyāl.", "en": "I have three children."}
+      {
+        "ar": "اثنين قهوة لو سمحت.",
+        "tr": "ithnēn gahwa law samaḥt.",
+        "en": "Two coffees, please."
+      },
+      {
+        "ar": "الساعة خمسة.",
+        "tr": "is-sāʿa khamsa.",
+        "en": "It's five o'clock."
+      },
+      {
+        "ar": "عندي ثلاثة عيال.",
+        "tr": "ʿindī thalātha ʿiyāl.",
+        "en": "I have three children."
+      }
     ],
     "exercises": [
-      {"type": "matching", "instruction": "Match the numerals to the words.", "skills": ["numbers", "reading"],
-       "payload": {"left": [{"id": "l1", "text": "٣"}, {"id": "l2", "text": "٥"}, {"id": "l3", "text": "٧"}, {"id": "l4", "text": "١٠"}],
-                   "right": [{"id": "r1", "text": "عشرة", "latn": "ʿashara"}, {"id": "r2", "text": "ثلاثة", "latn": "thalātha"}, {"id": "r3", "text": "سبعة", "latn": "sabʿa"}, {"id": "r4", "text": "خمسة", "latn": "khamsa"}]},
-       "grading": {"pairs": {"l1": "r2", "l2": "r4", "l3": "r3", "l4": "r1"}},
-       "answers": [],
-       "hints": ["٥ looks like a small circle.", "١٠ is a one followed by a zero (٠)."],
-       "explanation": "٣ = ثلاثة, ٥ = خمسة, ٧ = سبعة, ١٠ = عشرة."},
-      {"type": "multiple_choice", "instruction": "Read the numeral.", "skills": ["numbers", "reading"],
-       "payload": {"question": "Which number is ٨?",
-                   "options": [{"id": "a", "text": "ثمانية", "latn": "thamānya"}, {"id": "b", "text": "ستة", "latn": "sitta"}, {"id": "c", "text": "تسعة", "latn": "tisʿa"}, {"id": "d", "text": "أربعة", "latn": "arbaʿa"}]},
-       "answers": [{"text": "a", "script": "id"}],
-       "hints": ["٨ looks like an upside-down V."],
-       "explanation": "٨ is eight: ثمانية (thamānya)."},
-      {"type": "fill_blank", "instruction": "Continue the sequence.", "skills": ["numbers"],
-       "payload": {"sentence": {"ar": "واحد، اثنين، ___، أربعة", "latn": "wāḥid, ithnēn, ___, arbaʿa"}, "translation": "one, two, ___, four"},
-       "answers": [{"text": "ثلاثة", "script": "ar"}, {"text": "thalātha", "script": "latn"}],
-       "hints": ["It comes after two."],
-       "explanation": "ثلاثة (thalātha) = three."},
-      {"type": "translation", "instruction": "Translate into Emirati Arabic.", "skills": ["numbers", "translation"],
-       "payload": {"source": {"text": "two", "script": "en"}, "target": "emirati"},
-       "answers": [{"text": "اثنين", "script": "ar"}, {"text": "ithnēn", "script": "latn"}, {"kind": "spelling_variant", "text": "ثنين", "script": "ar", "feedback": "ثنين (thnēn) is a common shortened form."}, {"kind": "spelling_variant", "text": "thnēn", "script": "latn", "feedback": "thnēn is a common shortened form."}],
-       "hints": ["It starts with ith- / th-."],
-       "explanation": "اثنين (ithnēn), often shortened to ثنين (thnēn)."}
+      {
+        "type": "matching",
+        "instruction": "Match the numerals to the words.",
+        "skills": [
+          "numbers",
+          "reading"
+        ],
+        "payload": {
+          "left": [
+            {
+              "id": "l1",
+              "text": "٣"
+            },
+            {
+              "id": "l2",
+              "text": "٥"
+            },
+            {
+              "id": "l3",
+              "text": "٧"
+            },
+            {
+              "id": "l4",
+              "text": "١٠"
+            }
+          ],
+          "right": [
+            {
+              "id": "r1",
+              "text": "عشرة",
+              "latn": "ʿashara"
+            },
+            {
+              "id": "r2",
+              "text": "ثلاثة",
+              "latn": "thalātha"
+            },
+            {
+              "id": "r3",
+              "text": "سبعة",
+              "latn": "sabʿa"
+            },
+            {
+              "id": "r4",
+              "text": "خمسة",
+              "latn": "khamsa"
+            }
+          ]
+        },
+        "grading": {
+          "pairs": {
+            "l1": "r2",
+            "l2": "r4",
+            "l3": "r3",
+            "l4": "r1"
+          }
+        },
+        "answers": [],
+        "hints": [
+          "٥ looks like a small circle.",
+          "١٠ is a one followed by a zero (٠)."
+        ],
+        "explanation": "٣ = ثلاثة, ٥ = خمسة, ٧ = سبعة, ١٠ = عشرة."
+      },
+      {
+        "type": "multiple_choice",
+        "instruction": "Read the numeral.",
+        "skills": [
+          "numbers",
+          "reading"
+        ],
+        "payload": {
+          "question": "Which number is ٨?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ثمانية",
+              "latn": "thamānya"
+            },
+            {
+              "id": "b",
+              "text": "ستة",
+              "latn": "sitta"
+            },
+            {
+              "id": "c",
+              "text": "تسعة",
+              "latn": "tisʿa"
+            },
+            {
+              "id": "d",
+              "text": "أربعة",
+              "latn": "arbaʿa"
+            }
+          ]
+        },
+        "answers": [
+          {
+            "text": "a",
+            "script": "id"
+          }
+        ],
+        "hints": [
+          "٨ looks like an upside-down V."
+        ],
+        "explanation": "٨ is eight: ثمانية (thamānya)."
+      },
+      {
+        "type": "fill_blank",
+        "instruction": "Continue the sequence.",
+        "skills": [
+          "numbers"
+        ],
+        "payload": {
+          "sentence": {
+            "ar": "واحد، اثنين، ___، أربعة",
+            "latn": "wāḥid, ithnēn, ___, arbaʿa"
+          },
+          "translation": "one, two, ___, four"
+        },
+        "answers": [
+          {
+            "text": "ثلاثة",
+            "script": "ar"
+          },
+          {
+            "text": "thalātha",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "It comes after two."
+        ],
+        "explanation": "ثلاثة (thalātha) = three."
+      },
+      {
+        "type": "translation",
+        "instruction": "Translate into Emirati Arabic.",
+        "skills": [
+          "numbers",
+          "translation"
+        ],
+        "payload": {
+          "source": {
+            "text": "two",
+            "script": "en"
+          },
+          "target": "emirati"
+        },
+        "answers": [
+          {
+            "text": "اثنين",
+            "script": "ar"
+          },
+          {
+            "text": "ithnēn",
+            "script": "latn"
+          },
+          {
+            "kind": "spelling_variant",
+            "text": "ثنين",
+            "script": "ar",
+            "feedback": "ثنين (thnēn) is a common shortened form."
+          },
+          {
+            "kind": "spelling_variant",
+            "text": "thnēn",
+            "script": "latn",
+            "feedback": "thnēn is a common shortened form."
+          }
+        ],
+        "hints": [
+          "It starts with ith- / th-."
+        ],
+        "explanation": "اثنين (ithnēn), often shortened to ثنين (thnēn)."
+      }
     ],
-    "generate": ["transliteration_spelling", "arabic_spelling", "listening"]
+    "generate": [
+      "transliteration_spelling",
+      "arabic_spelling",
+      "listening"
+    ]
   },
   {
     "slug": "days-and-time",
     "title": "Days & time",
     "description": "Today, tomorrow, the days of the week and asking the time.",
-    "objectives": ["Say today, tomorrow, yesterday and now", "Name days of the week", "Ask and tell the time on the hour"],
+    "objectives": [
+      "Say today, tomorrow, yesterday and now",
+      "Name days of the week",
+      "Ask and tell the time on the hour"
+    ],
     "notes": "The definite article **il-** (ال) is part of many time words: اليوم (il-yōm, today), الحين (il-ḥīn, now).\n\nباچر (bāchir, tomorrow) shows another Emirati sound change: **ك is pronounced ch** in some words. It is also written باكر.",
-    "difficulty": 2, "minutes": 8, "xp": 25, "free": true,
-    "grammar": ["emirati-sounds"],
+    "difficulty": 2,
+    "minutes": 8,
+    "xp": 25,
+    "free": true,
+    "grammar": [
+      "emirati-sounds"
+    ],
     "vocabulary": [
-      {"ar": "اليوم", "tr": "il-yōm", "trv": ["el yom", "alyoum", "il youm"], "en": "today", "pos": "adverb", "tags": ["time"]},
-      {"ar": "باچر", "tr": "bāchir", "trv": ["bachir", "bacher", "baachir"], "arv": ["باكر"], "en": "tomorrow", "pos": "adverb", "msa": "غدا", "tags": ["time"]},
-      {"ar": "أمس", "tr": "ams", "trv": ["ems", "amis"], "en": "yesterday", "pos": "adverb", "tags": ["time"]},
-      {"ar": "الحين", "tr": "il-ḥīn", "trv": ["el7in", "alheen", "il heen", "el 7een"], "en": "now", "pos": "adverb", "msa": "الآن", "tags": ["time"]},
-      {"ar": "كم الساعة", "tr": "kam is-sāʿa", "trv": ["kam el sa3a", "kam alsaa", "kam essa3a"], "en": "what time is it?", "pos": "phrase", "tags": ["time"]},
-      {"ar": "الساعة", "tr": "is-sāʿa", "trv": ["el sa3a", "alsa3a", "essa3a"], "en": "the hour / o'clock / the clock", "pos": "noun", "tags": ["time"]},
-      {"ar": "الجمعة", "tr": "il-jumʿa", "trv": ["el jum3a", "al jumaa", "il jim3a"], "en": "Friday", "pos": "noun", "tags": ["time", "days"]},
-      {"ar": "السبت", "tr": "is-sabt", "trv": ["el sabt", "alsabt", "essabt"], "en": "Saturday", "pos": "noun", "tags": ["time", "days"]},
-      {"ar": "الأحد", "tr": "il-aḥad", "trv": ["el a7ad", "alahad"], "en": "Sunday", "pos": "noun", "tags": ["time", "days"]},
-      {"ar": "الخميس", "tr": "il-khamīs", "trv": ["el khamees", "al5amees"], "en": "Thursday", "pos": "noun", "tags": ["time", "days"]}
+      {
+        "ar": "اليوم",
+        "tr": "il-yōm",
+        "trv": [
+          "el yom",
+          "alyoum",
+          "il youm"
+        ],
+        "en": "today",
+        "pos": "adverb",
+        "tags": [
+          "time"
+        ]
+      },
+      {
+        "ar": "باچر",
+        "tr": "bāchir",
+        "trv": [
+          "bachir",
+          "bacher",
+          "baachir"
+        ],
+        "arv": [
+          "باكر"
+        ],
+        "en": "tomorrow",
+        "pos": "adverb",
+        "msa": "غدا",
+        "tags": [
+          "time"
+        ]
+      },
+      {
+        "ar": "أمس",
+        "tr": "ams",
+        "trv": [
+          "ems",
+          "amis"
+        ],
+        "en": "yesterday",
+        "pos": "adverb",
+        "tags": [
+          "time"
+        ]
+      },
+      {
+        "ar": "الحين",
+        "tr": "il-ḥīn",
+        "trv": [
+          "el7in",
+          "alheen",
+          "il heen",
+          "el 7een"
+        ],
+        "en": "now",
+        "pos": "adverb",
+        "msa": "الآن",
+        "tags": [
+          "time"
+        ]
+      },
+      {
+        "ar": "كم الساعة",
+        "tr": "kam is-sāʿa",
+        "trv": [
+          "kam el sa3a",
+          "kam alsaa",
+          "kam essa3a"
+        ],
+        "en": "what time is it?",
+        "pos": "phrase",
+        "tags": [
+          "time"
+        ]
+      },
+      {
+        "ar": "الساعة",
+        "tr": "is-sāʿa",
+        "trv": [
+          "el sa3a",
+          "alsa3a",
+          "essa3a"
+        ],
+        "en": "the hour / o'clock / the clock",
+        "pos": "noun",
+        "tags": [
+          "time"
+        ]
+      },
+      {
+        "ar": "الجمعة",
+        "tr": "il-jumʿa",
+        "trv": [
+          "el jum3a",
+          "al jumaa",
+          "il jim3a"
+        ],
+        "en": "Friday",
+        "pos": "noun",
+        "tags": [
+          "time",
+          "days"
+        ]
+      },
+      {
+        "ar": "السبت",
+        "tr": "is-sabt",
+        "trv": [
+          "el sabt",
+          "alsabt",
+          "essabt"
+        ],
+        "en": "Saturday",
+        "pos": "noun",
+        "tags": [
+          "time",
+          "days"
+        ]
+      },
+      {
+        "ar": "الأحد",
+        "tr": "il-aḥad",
+        "trv": [
+          "el a7ad",
+          "alahad"
+        ],
+        "en": "Sunday",
+        "pos": "noun",
+        "tags": [
+          "time",
+          "days"
+        ]
+      },
+      {
+        "ar": "الخميس",
+        "tr": "il-khamīs",
+        "trv": [
+          "el khamees",
+          "al5amees"
+        ],
+        "en": "Thursday",
+        "pos": "noun",
+        "tags": [
+          "time",
+          "days"
+        ]
+      }
     ],
     "examples": [
-      {"ar": "باچر الجمعة.", "tr": "bāchir il-jumʿa.", "en": "Tomorrow is Friday."},
-      {"ar": "كم الساعة الحين؟", "tr": "kam is-sāʿa il-ḥīn?", "en": "What time is it now?", "sp": "A"},
-      {"ar": "الساعة ثلاثة.", "tr": "is-sāʿa thalātha.", "en": "It's three o'clock.", "sp": "B"},
-      {"ar": "اليوم السبت.", "tr": "il-yōm is-sabt.", "en": "Today is Saturday."}
+      {
+        "ar": "باچر الجمعة.",
+        "tr": "bāchir il-jumʿa.",
+        "en": "Tomorrow is Friday."
+      },
+      {
+        "ar": "كم الساعة الحين؟",
+        "tr": "kam is-sāʿa il-ḥīn?",
+        "en": "What time is it now?",
+        "sp": "A"
+      },
+      {
+        "ar": "الساعة ثلاثة.",
+        "tr": "is-sāʿa thalātha.",
+        "en": "It's three o'clock.",
+        "sp": "B"
+      },
+      {
+        "ar": "اليوم السبت.",
+        "tr": "il-yōm is-sabt.",
+        "en": "Today is Saturday."
+      }
     ],
     "exercises": [
-      {"type": "translation", "instruction": "Translate into English.", "skills": ["time", "translation"],
-       "payload": {"source": {"text": "باچر الجمعة", "latn": "bāchir il-jumʿa", "script": "ar"}, "target": "en"},
-       "answers": [{"text": "Tomorrow is Friday", "script": "en"}, {"kind": "accepted", "text": "It's Friday tomorrow", "script": "en"}, {"kind": "accepted", "text": "Friday is tomorrow", "script": "en"}],
-       "hints": ["باچر = tomorrow."],
-       "explanation": "باچر (tomorrow) + الجمعة (Friday). There's no word for 'is'."},
-      {"type": "word_order", "instruction": "Build the question.", "skills": ["time", "word_order", "questions"],
-       "payload": {"tiles": ["الحين", "الساعة", "كم"], "translation": "What time is it now?", "script": "ar"},
-       "answers": [{"text": "كم الساعة الحين", "script": "ar"}, {"kind": "accepted", "text": "الساعة كم الحين", "script": "ar"}],
-       "hints": ["Start with the question word كم (how much)."],
-       "explanation": "كم الساعة الحين؟ literally 'how much the hour now?'."},
-      {"type": "fill_blank", "instruction": "Fill in the missing word.", "skills": ["time", "vocab"],
-       "payload": {"sentence": {"ar": "___ السبت.", "latn": "___ is-sabt."}, "translation": "Today is Saturday."},
-       "answers": [{"text": "اليوم", "script": "ar"}, {"text": "il-yōm", "script": "latn"}],
-       "hints": ["The word for 'today' contains يوم (day)."],
-       "explanation": "اليوم (il-yōm) = today, literally 'the day'."}
+      {
+        "type": "translation",
+        "instruction": "Translate into English.",
+        "skills": [
+          "time",
+          "translation"
+        ],
+        "payload": {
+          "source": {
+            "text": "باچر الجمعة",
+            "latn": "bāchir il-jumʿa",
+            "script": "ar"
+          },
+          "target": "en"
+        },
+        "answers": [
+          {
+            "text": "Tomorrow is Friday",
+            "script": "en"
+          },
+          {
+            "kind": "accepted",
+            "text": "It's Friday tomorrow",
+            "script": "en"
+          },
+          {
+            "kind": "accepted",
+            "text": "Friday is tomorrow",
+            "script": "en"
+          }
+        ],
+        "hints": [
+          "باچر = tomorrow."
+        ],
+        "explanation": "باچر (tomorrow) + الجمعة (Friday). There's no word for 'is'."
+      },
+      {
+        "type": "word_order",
+        "instruction": "Build the question.",
+        "skills": [
+          "time",
+          "word_order",
+          "questions"
+        ],
+        "payload": {
+          "tiles": [
+            "الحين",
+            "الساعة",
+            "كم"
+          ],
+          "translation": "What time is it now?",
+          "script": "ar"
+        },
+        "answers": [
+          {
+            "text": "كم الساعة الحين",
+            "script": "ar"
+          },
+          {
+            "kind": "accepted",
+            "text": "الساعة كم الحين",
+            "script": "ar"
+          }
+        ],
+        "hints": [
+          "Start with the question word كم (how much)."
+        ],
+        "explanation": "كم الساعة الحين؟ literally 'how much the hour now?'."
+      },
+      {
+        "type": "fill_blank",
+        "instruction": "Fill in the missing word.",
+        "skills": [
+          "time",
+          "vocab"
+        ],
+        "payload": {
+          "sentence": {
+            "ar": "___ السبت.",
+            "latn": "___ is-sabt."
+          },
+          "translation": "Today is Saturday."
+        },
+        "answers": [
+          {
+            "text": "اليوم",
+            "script": "ar"
+          },
+          {
+            "text": "il-yōm",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "The word for 'today' contains يوم (day)."
+        ],
+        "explanation": "اليوم (il-yōm) = today, literally 'the day'."
+      }
     ],
-    "generate": ["matching", "meaning_choice", "transliteration_spelling", "listening"]
+    "generate": [
+      "matching",
+      "meaning_choice",
+      "transliteration_spelling",
+      "listening"
+    ]
   },
   {
     "slug": "family",
     "title": "Family",
     "description": "Talk about your family members.",
-    "objectives": ["Say my father, my mother, my brother, my sister", "Say 'I have …'", "Understand the possessive ending -ī (my)"],
+    "objectives": [
+      "Say my father, my mother, my brother, my sister",
+      "Say 'I have …'",
+      "Understand the possessive ending -ī (my)"
+    ],
     "notes": "Adding **-ī** (ي) to a noun means *my*: أم (mother) → أمي (ummī, my mother).\n\nEmirati Arabic often pronounces **ج as y**. So جدي (grandfather) is commonly said and written يدي (yaddī). You will meet this sound change in many words.",
-    "difficulty": 2, "minutes": 8, "xp": 25, "free": true,
-    "grammar": ["possessive-suffixes"],
+    "difficulty": 2,
+    "minutes": 8,
+    "xp": 25,
+    "free": true,
+    "grammar": [
+      "possessive-suffixes"
+    ],
     "vocabulary": [
-      {"ar": "أبوي", "tr": "ubūy", "trv": ["ubuy", "aboy", "abooy", "ubooy"], "en": "my father", "pos": "noun", "tags": ["family"]},
-      {"ar": "أمي", "tr": "ummī", "trv": ["ummi", "omi", "umi", "ommi"], "en": "my mother", "pos": "noun", "tags": ["family"]},
-      {"ar": "أخوي", "tr": "ukhūy", "trv": ["ukhuy", "akhoy", "5oy", "ukhooy"], "en": "my brother", "pos": "noun", "tags": ["family"]},
-      {"ar": "أختي", "tr": "ukhtī", "trv": ["ukhti", "okhti", "5ti", "ikhti"], "en": "my sister", "pos": "noun", "tags": ["family"]},
-      {"ar": "يدي", "tr": "yaddī", "trv": ["yaddi", "yadi"], "arv": ["جدي"], "en": "my grandfather", "pos": "noun", "note": "Emirati pronunciation of جدي, with ج pronounced y.", "tags": ["family", "sound:y"]},
-      {"ar": "عيال", "tr": "ʿiyāl", "trv": ["3yal", "eyal", "3iyal", "iyal"], "en": "children, kids", "pos": "noun", "gender": "pl", "tags": ["family"]},
-      {"ar": "أهل", "tr": "ahl", "trv": ["ahel"], "en": "family", "pos": "noun", "tags": ["family"]},
-      {"ar": "عندي", "tr": "ʿindī", "trv": ["3indi", "endi", "indi", "3endi"], "en": "I have (lit. at me)", "pos": "preposition", "tags": ["family", "grammar:possession"]},
-      {"ar": "هذا", "tr": "hādha", "trv": ["hatha", "hadha", "hatha"], "en": "this (masculine)", "pos": "pronoun", "tags": ["demonstratives"]}
+      {
+        "ar": "أبوي",
+        "tr": "ubūy",
+        "trv": [
+          "ubuy",
+          "aboy",
+          "abooy",
+          "ubooy"
+        ],
+        "en": "my father",
+        "pos": "noun",
+        "tags": [
+          "family"
+        ]
+      },
+      {
+        "ar": "أمي",
+        "tr": "ummī",
+        "trv": [
+          "ummi",
+          "omi",
+          "umi",
+          "ommi"
+        ],
+        "en": "my mother",
+        "pos": "noun",
+        "tags": [
+          "family"
+        ]
+      },
+      {
+        "ar": "أخوي",
+        "tr": "ukhūy",
+        "trv": [
+          "ukhuy",
+          "akhoy",
+          "5oy",
+          "ukhooy"
+        ],
+        "en": "my brother",
+        "pos": "noun",
+        "tags": [
+          "family"
+        ]
+      },
+      {
+        "ar": "أختي",
+        "tr": "ukhtī",
+        "trv": [
+          "ukhti",
+          "okhti",
+          "5ti",
+          "ikhti"
+        ],
+        "en": "my sister",
+        "pos": "noun",
+        "tags": [
+          "family"
+        ]
+      },
+      {
+        "ar": "يدي",
+        "tr": "yaddī",
+        "trv": [
+          "yaddi",
+          "yadi"
+        ],
+        "arv": [
+          "جدي"
+        ],
+        "en": "my grandfather",
+        "pos": "noun",
+        "note": "Emirati pronunciation of جدي, with ج pronounced y.",
+        "tags": [
+          "family",
+          "sound:y"
+        ]
+      },
+      {
+        "ar": "عيال",
+        "tr": "ʿiyāl",
+        "trv": [
+          "3yal",
+          "eyal",
+          "3iyal",
+          "iyal"
+        ],
+        "en": "children, kids",
+        "pos": "noun",
+        "gender": "pl",
+        "tags": [
+          "family"
+        ]
+      },
+      {
+        "ar": "أهل",
+        "tr": "ahl",
+        "trv": [
+          "ahel"
+        ],
+        "en": "family",
+        "pos": "noun",
+        "tags": [
+          "family"
+        ]
+      },
+      {
+        "ar": "عندي",
+        "tr": "ʿindī",
+        "trv": [
+          "3indi",
+          "endi",
+          "indi",
+          "3endi"
+        ],
+        "en": "I have (lit. at me)",
+        "pos": "preposition",
+        "tags": [
+          "family",
+          "grammar:possession"
+        ]
+      },
+      {
+        "ar": "هذا",
+        "tr": "hādha",
+        "trv": [
+          "hatha",
+          "hadha",
+          "hatha"
+        ],
+        "en": "this (masculine)",
+        "pos": "pronoun",
+        "tags": [
+          "demonstratives"
+        ]
+      },
+      {
+        "ar": "أخت",
+        "tr": "ukht",
+        "trv": [
+          "okht",
+          "5t",
+          "ikht"
+        ],
+        "arv": [
+          "اخت"
+        ],
+        "en": "sister",
+        "pos": "noun",
+        "tags": [
+          "family"
+        ]
+      },
+      {
+        "ar": "أخو",
+        "tr": "ukhu",
+        "trv": [
+          "akhu",
+          "5u",
+          "okho"
+        ],
+        "arv": [
+          "اخو"
+        ],
+        "en": "brother",
+        "pos": "noun",
+        "tags": [
+          "family"
+        ]
+      },
+      {
+        "ar": "أخوين",
+        "tr": "ukhwēn",
+        "trv": [
+          "ukhwain",
+          "akhwain",
+          "5wain"
+        ],
+        "arv": [
+          "اخوين"
+        ],
+        "en": "two brothers",
+        "pos": "noun",
+        "tags": [
+          "family",
+          "grammar:dual"
+        ]
+      }
     ],
     "examples": [
-      {"ar": "هذا أبوي.", "tr": "hādha ubūy.", "en": "This is my father."},
-      {"ar": "عندي أخو واحد وأختين.", "tr": "ʿindī ukhu wāḥid w-ukhtēn.", "en": "I have one brother and two sisters."},
-      {"ar": "أهلي في دبي.", "tr": "ahlī fi Dubay.", "en": "My family is in Dubai."}
+      {
+        "ar": "هذا أبوي.",
+        "tr": "hādha ubūy.",
+        "en": "This is my father."
+      },
+      {
+        "ar": "عندي أخو واحد وأختين.",
+        "tr": "ʿindī ukhu wāḥid w-ukhtēn.",
+        "en": "I have one brother and two sisters."
+      },
+      {
+        "ar": "أهلي في دبي.",
+        "tr": "ahlī fi Dubay.",
+        "en": "My family is in Dubai."
+      }
     ],
     "exercises": [
-      {"type": "translation", "instruction": "Translate into Emirati Arabic.", "skills": ["family", "translation"],
-       "payload": {"source": {"text": "my sister", "script": "en"}, "target": "emirati"},
-       "answers": [{"text": "أختي", "script": "ar"}, {"text": "ukhtī", "script": "latn"}],
-       "hints": ["Sister is أخت; add the ending for 'my'."],
-       "explanation": "أخت (sister) + ي (my) = أختي (ukhtī)."},
-      {"type": "grammar", "instruction": "Choose the ending.", "skills": ["grammar:possessive"],
-       "payload": {"answer_format": "choice", "question": "أمي means 'my mother'. Which ending means 'my'?",
-                   "options": [{"id": "a", "text": "ـي (-ī)"}, {"id": "b", "text": "ـك (-ak)"}, {"id": "c", "text": "ـج (-ich)"}]},
-       "answers": [{"text": "a", "script": "id"}, {"kind": "known_error", "text": "b", "script": "id", "feedback": "-ak means 'your' (to a man)."}, {"kind": "known_error", "text": "c", "script": "id", "feedback": "-ich means 'your' (to a woman)."}],
-       "hints": ["You saw it in اسمي (my name)."],
-       "explanation": "-ī = my, -ak = your (m), -ich = your (f)."},
-      {"type": "fill_blank", "instruction": "Fill in the missing word.", "skills": ["family", "vocab"],
-       "payload": {"sentence": {"ar": "هذا ___.", "latn": "hādha ___."}, "translation": "This is my brother."},
-       "answers": [{"text": "أخوي", "script": "ar"}, {"text": "ukhūy", "script": "latn"}],
-       "hints": ["Brother is أخو; 'my brother' ends in ي."],
-       "explanation": "أخوي (ukhūy) = my brother."},
-      {"type": "writing", "instruction": "Write about your family.", "skills": ["family", "writing"],
-       "payload": {"task": "Write one or two sentences about your family using عندي (I have) or هذا (this is). Arabic script or Latin letters.", "suggested_words": ["عندي", "أخوي", "أختي", "عيال", "أهلي"]},
-       "grading": {"rubric": [
-         {"id": "have", "description": "Use عندي (I have) or هذا (this is)", "patterns": ["عندي", "ʿindī", "هذا", "hādha"]},
-         {"id": "family_word", "description": "Mention a family member", "patterns": ["أبوي", "أمي", "أخوي", "أختي", "يدي", "عيال", "أهل", "أهلي", "أخت", "أخو", "ubūy", "ummī", "ukhūy", "ukhtī", "ʿiyāl", "ahl", "ahlī"]}
-       ], "min_words": 3},
-       "answers": [{"text": "عندي أخوين وأخت.", "script": "ar"}, {"text": "ʿindī ukhwēn w-ukht.", "script": "latn"}],
-       "hints": ["Start with عندي (ʿindī)."],
-       "explanation": "For example: عندي أخو واحد وأختين."}
+      {
+        "type": "translation",
+        "instruction": "Translate into Emirati Arabic.",
+        "skills": [
+          "family",
+          "translation"
+        ],
+        "payload": {
+          "source": {
+            "text": "my sister",
+            "script": "en"
+          },
+          "target": "emirati"
+        },
+        "answers": [
+          {
+            "text": "أختي",
+            "script": "ar"
+          },
+          {
+            "text": "ukhtī",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "Sister is أخت; add the ending for 'my'."
+        ],
+        "explanation": "أخت (sister) + ي (my) = أختي (ukhtī)."
+      },
+      {
+        "type": "grammar",
+        "instruction": "Choose the ending.",
+        "skills": [
+          "grammar:possessive"
+        ],
+        "payload": {
+          "answer_format": "choice",
+          "question": "أمي means 'my mother'. Which ending means 'my'?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ـي (-ī)"
+            },
+            {
+              "id": "b",
+              "text": "ـك (-ak)"
+            },
+            {
+              "id": "c",
+              "text": "ـج (-ich)"
+            }
+          ]
+        },
+        "answers": [
+          {
+            "text": "a",
+            "script": "id"
+          },
+          {
+            "kind": "known_error",
+            "text": "b",
+            "script": "id",
+            "feedback": "-ak means 'your' (to a man)."
+          },
+          {
+            "kind": "known_error",
+            "text": "c",
+            "script": "id",
+            "feedback": "-ich means 'your' (to a woman)."
+          }
+        ],
+        "hints": [
+          "You saw it in اسمي (my name)."
+        ],
+        "explanation": "-ī = my, -ak = your (m), -ich = your (f)."
+      },
+      {
+        "type": "fill_blank",
+        "instruction": "Fill in the missing word.",
+        "skills": [
+          "family",
+          "vocab"
+        ],
+        "payload": {
+          "sentence": {
+            "ar": "هذا ___.",
+            "latn": "hādha ___."
+          },
+          "translation": "This is my brother."
+        },
+        "answers": [
+          {
+            "text": "أخوي",
+            "script": "ar"
+          },
+          {
+            "text": "ukhūy",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "Brother is أخو; 'my brother' ends in ي."
+        ],
+        "explanation": "أخوي (ukhūy) = my brother."
+      },
+      {
+        "type": "writing",
+        "instruction": "Write about your family.",
+        "skills": [
+          "family",
+          "writing"
+        ],
+        "payload": {
+          "task": "Write one or two sentences about your family using عندي (I have) or هذا (this is). Arabic script or Latin letters.",
+          "suggested_words": [
+            "عندي",
+            "أخوي",
+            "أختي",
+            "عيال",
+            "أهلي"
+          ]
+        },
+        "grading": {
+          "rubric": [
+            {
+              "id": "have",
+              "description": "Use عندي (I have) or هذا (this is)",
+              "patterns": [
+                "عندي",
+                "ʿindī",
+                "هذا",
+                "hādha"
+              ]
+            },
+            {
+              "id": "family_word",
+              "description": "Mention a family member",
+              "patterns": [
+                "أبوي",
+                "أمي",
+                "أخوي",
+                "أختي",
+                "يدي",
+                "عيال",
+                "أهل",
+                "أهلي",
+                "أخت",
+                "أخو",
+                "ubūy",
+                "ummī",
+                "ukhūy",
+                "ukhtī",
+                "ʿiyāl",
+                "ahl",
+                "ahlī",
+                "ukht",
+                "ukhu",
+                "ukhwēn"
+              ]
+            }
+          ],
+          "min_words": 3
+        },
+        "answers": [
+          {
+            "text": "عندي أخوين وأخت.",
+            "script": "ar"
+          },
+          {
+            "text": "ʿindī ukhwēn w-ukht.",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "Start with عندي (ʿindī)."
+        ],
+        "explanation": "For example: عندي أخو واحد وأختين."
+      }
     ],
-    "generate": ["matching", "meaning_choice", "arabic_spelling", "listening"]
+    "generate": [
+      "matching",
+      "meaning_choice",
+      "arabic_spelling",
+      "listening"
+    ]
   },
   {
     "slug": "food-and-drink",
     "title": "Food & drink",
     "description": "Order at a café or restaurant.",
-    "objectives": ["Say 'I want …' the Emirati way", "Ask politely with law samaḥt", "Name common foods and drinks", "Say thank you"],
+    "objectives": [
+      "Say 'I want …' the Emirati way",
+      "Ask politely with law samaḥt",
+      "Name common foods and drinks",
+      "Say thank you"
+    ],
     "notes": "To say *I want*, Emiratis commonly use **أبا (abā)** or **أبغي (abghī)**. The Modern Standard Arabic أريد (urīd) is understood but sounds formal.\n\nIn the Gulf, **عيش (ʿēsh) means rice**. (In Egypt the same word means bread!)",
-    "difficulty": 2, "minutes": 9, "xp": 25, "free": true,
-    "grammar": ["msa-vs-emirati"],
+    "difficulty": 2,
+    "minutes": 9,
+    "xp": 25,
+    "free": true,
+    "grammar": [
+      "msa-vs-emirati"
+    ],
     "vocabulary": [
-      {"ar": "أبا", "tr": "abā", "trv": ["aba", "abba"], "en": "I want", "pos": "verb", "msa": "أريد", "tags": ["food", "verbs"]},
-      {"ar": "أبغي", "tr": "abghī", "trv": ["abghi", "ab8i", "abgy"], "en": "I want", "pos": "verb", "tags": ["food", "verbs"]},
-      {"ar": "لو سمحت", "tr": "law samaḥt", "trv": ["law sama7t", "lo sama7t", "low samaht"], "en": "please (to a man)", "pos": "phrase", "gender": "m", "msa": "من فضلك", "tags": ["food", "politeness"]},
-      {"ar": "عطني", "tr": "ʿaṭnī", "trv": ["3atni", "atni", "3a6ni"], "en": "give me", "pos": "verb", "msa": "أعطني", "tags": ["food", "verbs"]},
-      {"ar": "عيش", "tr": "ʿēsh", "trv": ["3aish", "aish", "eish", "3eesh"], "en": "rice", "pos": "noun", "note": "In the Gulf عيش means rice.", "tags": ["food"]},
-      {"ar": "دياي", "tr": "diyāy", "trv": ["diyay", "dyay", "dyaay"], "en": "chicken", "pos": "noun", "msa": "دجاج", "note": "Emirati pronunciation of دجاج, with ج pronounced y.", "tags": ["food", "sound:y"]},
-      {"ar": "سمچ", "tr": "simach", "trv": ["simach", "semach", "smach"], "arv": ["سمك"], "en": "fish", "pos": "noun", "note": "سمك pronounced with ch.", "tags": ["food", "sound:ch"]},
-      {"ar": "مشكور", "tr": "mashkūr", "trv": ["mashkoor", "mashkur"], "en": "thank you (to a man)", "pos": "phrase", "gender": "m", "tags": ["politeness"]},
-      {"ar": "شكرا", "tr": "shukran", "trv": ["shokran", "shukran"], "arv": ["شكراً"], "en": "thank you", "pos": "phrase", "tags": ["politeness"]}
+      {
+        "ar": "أبا",
+        "tr": "abā",
+        "trv": [
+          "aba",
+          "abba"
+        ],
+        "en": "I want",
+        "pos": "verb",
+        "msa": "أريد",
+        "tags": [
+          "food",
+          "verbs"
+        ]
+      },
+      {
+        "ar": "أبغي",
+        "tr": "abghī",
+        "trv": [
+          "abghi",
+          "ab8i",
+          "abgy"
+        ],
+        "en": "I want",
+        "pos": "verb",
+        "tags": [
+          "food",
+          "verbs"
+        ]
+      },
+      {
+        "ar": "لو سمحت",
+        "tr": "law samaḥt",
+        "trv": [
+          "law sama7t",
+          "lo sama7t",
+          "low samaht"
+        ],
+        "en": "please (to a man)",
+        "pos": "phrase",
+        "gender": "m",
+        "msa": "من فضلك",
+        "tags": [
+          "food",
+          "politeness"
+        ]
+      },
+      {
+        "ar": "عطني",
+        "tr": "ʿaṭnī",
+        "trv": [
+          "3atni",
+          "atni",
+          "3a6ni"
+        ],
+        "en": "give me",
+        "pos": "verb",
+        "msa": "أعطني",
+        "tags": [
+          "food",
+          "verbs"
+        ]
+      },
+      {
+        "ar": "عيش",
+        "tr": "ʿēsh",
+        "trv": [
+          "3aish",
+          "aish",
+          "eish",
+          "3eesh"
+        ],
+        "en": "rice",
+        "pos": "noun",
+        "note": "In the Gulf عيش means rice.",
+        "tags": [
+          "food"
+        ]
+      },
+      {
+        "ar": "دياي",
+        "tr": "diyāy",
+        "trv": [
+          "diyay",
+          "dyay",
+          "dyaay"
+        ],
+        "en": "chicken",
+        "pos": "noun",
+        "msa": "دجاج",
+        "note": "Emirati pronunciation of دجاج, with ج pronounced y.",
+        "tags": [
+          "food",
+          "sound:y"
+        ]
+      },
+      {
+        "ar": "سمچ",
+        "tr": "simach",
+        "trv": [
+          "simach",
+          "semach",
+          "smach"
+        ],
+        "arv": [
+          "سمك"
+        ],
+        "en": "fish",
+        "pos": "noun",
+        "note": "سمك pronounced with ch.",
+        "tags": [
+          "food",
+          "sound:ch"
+        ]
+      },
+      {
+        "ar": "مشكور",
+        "tr": "mashkūr",
+        "trv": [
+          "mashkoor",
+          "mashkur"
+        ],
+        "en": "thank you (to a man)",
+        "pos": "phrase",
+        "gender": "m",
+        "tags": [
+          "politeness"
+        ]
+      },
+      {
+        "ar": "شكرا",
+        "tr": "shukran",
+        "trv": [
+          "shokran",
+          "shukran"
+        ],
+        "arv": [
+          "شكراً"
+        ],
+        "en": "thank you",
+        "pos": "phrase",
+        "tags": [
+          "politeness"
+        ]
+      }
     ],
     "examples": [
-      {"ar": "أبا قهوة لو سمحت.", "tr": "abā gahwa law samaḥt.", "en": "I'd like a coffee, please."},
-      {"ar": "عطني ماي لو سمحت.", "tr": "ʿaṭnī māy law samaḥt.", "en": "Give me some water, please."},
-      {"ar": "أبغي عيش ودياي.", "tr": "abghī ʿēsh w-diyāy.", "en": "I want rice and chicken."},
-      {"ar": "هلا! شو تبا؟", "tr": "halā! shū tabā?", "en": "Hi! What would you like?", "sp": "A"},
-      {"ar": "مشكور!", "tr": "mashkūr!", "en": "Thank you!", "sp": "B"}
+      {
+        "ar": "أبا قهوة لو سمحت.",
+        "tr": "abā gahwa law samaḥt.",
+        "en": "I'd like a coffee, please."
+      },
+      {
+        "ar": "عطني ماي لو سمحت.",
+        "tr": "ʿaṭnī māy law samaḥt.",
+        "en": "Give me some water, please."
+      },
+      {
+        "ar": "أبغي عيش ودياي.",
+        "tr": "abghī ʿēsh w-diyāy.",
+        "en": "I want rice and chicken."
+      },
+      {
+        "ar": "هلا! شو تبا؟",
+        "tr": "halā! shū tabā?",
+        "en": "Hi! What would you like?",
+        "sp": "A"
+      },
+      {
+        "ar": "مشكور!",
+        "tr": "mashkūr!",
+        "en": "Thank you!",
+        "sp": "B"
+      }
     ],
     "exercises": [
-      {"type": "translation", "instruction": "Translate into Emirati Arabic.", "skills": ["food", "translation", "msa_vs_dialect"],
-       "payload": {"source": {"text": "I want coffee, please.", "script": "en"}, "target": "emirati"},
-       "answers": [
-         {"text": "أبا قهوة لو سمحت", "script": "ar"}, {"text": "abā gahwa law samaḥt", "script": "latn"},
-         {"kind": "accepted", "text": "أبغي قهوة لو سمحت", "script": "ar"}, {"kind": "accepted", "text": "abghī gahwa law samaḥt", "script": "latn"},
-         {"kind": "accepted", "text": "لو سمحت أبا قهوة", "script": "ar"}, {"kind": "accepted", "text": "لو سمحت أبغي قهوة", "script": "ar"},
-         {"kind": "known_error", "text": "أريد قهوة من فضلك", "script": "ar", "feedback": "That's Modern Standard Arabic. In Emirati say أبا قهوة لو سمحت."},
-         {"kind": "known_error", "text": "أريد قهوة لو سمحت", "script": "ar", "feedback": "أريد is MSA. In Emirati use أبا or أبغي."}
-       ],
-       "hints": ["'I want' is أبا (abā) or أبغي (abghī).", "'Please' is لو سمحت."],
-       "explanation": "أبا قهوة لو سمحت. Remember: in Emirati speech ق in قهوة sounds like g."},
-      {"type": "sentence_construction", "instruction": "Build the sentence. One tile is extra.", "skills": ["food", "word_order"],
-       "payload": {"tiles": ["ماي", "لو", "عطني", "قهوة", "سمحت"], "translation": "Give me water, please.", "script": "ar"},
-       "answers": [{"text": "عطني ماي لو سمحت", "script": "ar"}, {"kind": "accepted", "text": "لو سمحت عطني ماي", "script": "ar"}],
-       "hints": ["Start with 'give me'.", "قهوة (coffee) is the extra tile."],
-       "explanation": "عطني ماي لو سمحت: give me + water + please."},
-      {"type": "conversation_response", "instruction": "Order your food.", "skills": ["food", "conversation"],
-       "payload": {"context": [{"speaker": "A", "ar": "هلا! شو تبا؟", "latn": "halā! shū tabā?", "en": "Hi! What would you like?"}], "task": "Order rice and chicken."},
-       "grading": {"rubric": [
-         {"id": "want", "description": "Say what you want (أبا / أبغي / عطني)", "patterns": ["أبا", "أبغي", "عطني", "abā", "abghī", "ʿaṭnī"]},
-         {"id": "rice", "description": "Ask for rice (عيش)", "patterns": ["عيش", "ʿēsh"]},
-         {"id": "chicken", "description": "Ask for chicken (دياي)", "patterns": ["دياي", "دجاج", "diyāy", "dijāj"]}
-       ], "min_words": 3},
-       "answers": [{"text": "أبا عيش ودياي لو سمحت", "script": "ar"}, {"text": "abā ʿēsh w-diyāy law samaḥt", "script": "latn"}],
-       "hints": ["أبا … (abā …)", "Rice is عيش, chicken is دياي."],
-       "explanation": "أبا عيش ودياي لو سمحت."}
+      {
+        "type": "translation",
+        "instruction": "Translate into Emirati Arabic.",
+        "skills": [
+          "food",
+          "translation",
+          "msa_vs_dialect"
+        ],
+        "payload": {
+          "source": {
+            "text": "I want coffee, please.",
+            "script": "en"
+          },
+          "target": "emirati"
+        },
+        "answers": [
+          {
+            "text": "أبا قهوة لو سمحت",
+            "script": "ar"
+          },
+          {
+            "text": "abā gahwa law samaḥt",
+            "script": "latn"
+          },
+          {
+            "kind": "accepted",
+            "text": "أبغي قهوة لو سمحت",
+            "script": "ar"
+          },
+          {
+            "kind": "accepted",
+            "text": "abghī gahwa law samaḥt",
+            "script": "latn"
+          },
+          {
+            "kind": "accepted",
+            "text": "لو سمحت أبا قهوة",
+            "script": "ar"
+          },
+          {
+            "kind": "accepted",
+            "text": "لو سمحت أبغي قهوة",
+            "script": "ar"
+          },
+          {
+            "kind": "known_error",
+            "text": "أريد قهوة من فضلك",
+            "script": "ar",
+            "feedback": "That's Modern Standard Arabic. In Emirati say أبا قهوة لو سمحت."
+          },
+          {
+            "kind": "known_error",
+            "text": "أريد قهوة لو سمحت",
+            "script": "ar",
+            "feedback": "أريد is MSA. In Emirati use أبا or أبغي."
+          }
+        ],
+        "hints": [
+          "'I want' is أبا (abā) or أبغي (abghī).",
+          "'Please' is لو سمحت."
+        ],
+        "explanation": "أبا قهوة لو سمحت. Remember: in Emirati speech ق in قهوة sounds like g."
+      },
+      {
+        "type": "sentence_construction",
+        "instruction": "Build the sentence. One tile is extra.",
+        "skills": [
+          "food",
+          "word_order"
+        ],
+        "payload": {
+          "tiles": [
+            "ماي",
+            "لو",
+            "عطني",
+            "قهوة",
+            "سمحت"
+          ],
+          "translation": "Give me water, please.",
+          "script": "ar"
+        },
+        "answers": [
+          {
+            "text": "عطني ماي لو سمحت",
+            "script": "ar"
+          },
+          {
+            "kind": "accepted",
+            "text": "لو سمحت عطني ماي",
+            "script": "ar"
+          }
+        ],
+        "hints": [
+          "Start with 'give me'.",
+          "قهوة (coffee) is the extra tile."
+        ],
+        "explanation": "عطني ماي لو سمحت: give me + water + please."
+      },
+      {
+        "type": "conversation_response",
+        "instruction": "Order your food.",
+        "skills": [
+          "food",
+          "conversation"
+        ],
+        "payload": {
+          "context": [
+            {
+              "speaker": "A",
+              "ar": "هلا! شو تبا؟",
+              "latn": "halā! shū tabā?",
+              "en": "Hi! What would you like?"
+            }
+          ],
+          "task": "Order rice and chicken."
+        },
+        "grading": {
+          "rubric": [
+            {
+              "id": "want",
+              "description": "Say what you want (أبا / أبغي / عطني)",
+              "patterns": [
+                "أبا",
+                "أبغي",
+                "عطني",
+                "abā",
+                "abghī",
+                "ʿaṭnī"
+              ]
+            },
+            {
+              "id": "rice",
+              "description": "Ask for rice (عيش)",
+              "patterns": [
+                "عيش",
+                "ʿēsh"
+              ]
+            },
+            {
+              "id": "chicken",
+              "description": "Ask for chicken (دياي)",
+              "patterns": [
+                "دياي",
+                "دجاج",
+                "diyāy",
+                "dijāj"
+              ]
+            }
+          ],
+          "min_words": 3
+        },
+        "answers": [
+          {
+            "text": "أبا عيش ودياي لو سمحت",
+            "script": "ar"
+          },
+          {
+            "text": "abā ʿēsh w-diyāy law samaḥt",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "أبا … (abā …)",
+          "Rice is عيش, chicken is دياي."
+        ],
+        "explanation": "أبا عيش ودياي لو سمحت."
+      }
     ],
-    "generate": ["matching", "meaning_choice", "transliteration_spelling", "listening"]
+    "generate": [
+      "matching",
+      "meaning_choice",
+      "transliteration_spelling",
+      "listening"
+    ]
   },
   {
     "slug": "shopping",
     "title": "Shopping",
     "description": "Ask prices, react, and bargain politely.",
-    "objectives": ["Ask how much something costs", "Say something is expensive or cheap", "Use the Emirati intensifier wāyid (very)"],
+    "objectives": [
+      "Ask how much something costs",
+      "Say something is expensive or cheap",
+      "Use the Emirati intensifier wāyid (very)"
+    ],
     "notes": "**وايد (wāyid)** is one of the most characteristically Emirati words. It means *very* or *a lot*, and comes **after** the adjective: غالي وايد (ghālī wāyid, very expensive).",
-    "difficulty": 2, "minutes": 8, "xp": 25, "free": true,
+    "difficulty": 2,
+    "minutes": 8,
+    "xp": 25,
+    "free": true,
     "grammar": [],
     "vocabulary": [
-      {"ar": "بكم", "tr": "b-kam", "trv": ["bkam", "bikam", "b kam", "bekam"], "en": "how much (price)?", "pos": "question", "tags": ["shopping", "questions"]},
-      {"ar": "وايد", "tr": "wāyid", "trv": ["wayed", "wayid", "waayed"], "en": "very / a lot", "pos": "adverb", "msa": "جدا", "note": "Typically Emirati. Comes after the adjective.", "tags": ["shopping"]},
-      {"ar": "غالي", "tr": "ghālī", "trv": ["ghali", "8ali", "ghaly"], "en": "expensive", "pos": "adjective", "tags": ["shopping"]},
-      {"ar": "رخيص", "tr": "rakhīṣ", "trv": ["rakhees", "ra5ees", "rkhees"], "en": "cheap", "pos": "adjective", "tags": ["shopping"]},
-      {"ar": "درهم", "tr": "dirham", "trv": ["derham"], "en": "dirham (UAE currency)", "pos": "noun", "tags": ["shopping"]},
-      {"ar": "فلوس", "tr": "flūs", "trv": ["floos", "flous"], "en": "money", "pos": "noun", "tags": ["shopping"]},
-      {"ar": "ممكن", "tr": "mumkin", "trv": ["momken", "mumken"], "en": "possible / could I …?", "pos": "adverb", "tags": ["shopping", "politeness"]},
-      {"ar": "تفضل", "tr": "tfaḍḍal", "trv": ["tfaddal", "tfadal", "tfa6al"], "en": "go ahead / here you are / welcome (to a man)", "pos": "phrase", "gender": "m", "tags": ["politeness"]}
+      {
+        "ar": "بكم",
+        "tr": "b-kam",
+        "trv": [
+          "bkam",
+          "bikam",
+          "b kam",
+          "bekam"
+        ],
+        "en": "how much (price)?",
+        "pos": "question",
+        "tags": [
+          "shopping",
+          "questions"
+        ]
+      },
+      {
+        "ar": "وايد",
+        "tr": "wāyid",
+        "trv": [
+          "wayed",
+          "wayid",
+          "waayed"
+        ],
+        "en": "very / a lot",
+        "pos": "adverb",
+        "msa": "جدا",
+        "note": "Typically Emirati. Comes after the adjective.",
+        "tags": [
+          "shopping"
+        ]
+      },
+      {
+        "ar": "غالي",
+        "tr": "ghālī",
+        "trv": [
+          "ghali",
+          "8ali",
+          "ghaly"
+        ],
+        "en": "expensive",
+        "pos": "adjective",
+        "tags": [
+          "shopping"
+        ]
+      },
+      {
+        "ar": "رخيص",
+        "tr": "rakhīṣ",
+        "trv": [
+          "rakhees",
+          "ra5ees",
+          "rkhees"
+        ],
+        "en": "cheap",
+        "pos": "adjective",
+        "tags": [
+          "shopping"
+        ]
+      },
+      {
+        "ar": "درهم",
+        "tr": "dirham",
+        "trv": [
+          "derham"
+        ],
+        "en": "dirham (UAE currency)",
+        "pos": "noun",
+        "tags": [
+          "shopping"
+        ]
+      },
+      {
+        "ar": "فلوس",
+        "tr": "flūs",
+        "trv": [
+          "floos",
+          "flous"
+        ],
+        "en": "money",
+        "pos": "noun",
+        "tags": [
+          "shopping"
+        ]
+      },
+      {
+        "ar": "ممكن",
+        "tr": "mumkin",
+        "trv": [
+          "momken",
+          "mumken"
+        ],
+        "en": "possible / could I …?",
+        "pos": "adverb",
+        "tags": [
+          "shopping",
+          "politeness"
+        ]
+      },
+      {
+        "ar": "تفضل",
+        "tr": "tfaḍḍal",
+        "trv": [
+          "tfaddal",
+          "tfadal",
+          "tfa6al"
+        ],
+        "en": "go ahead / here you are / welcome (to a man)",
+        "pos": "phrase",
+        "gender": "m",
+        "tags": [
+          "politeness"
+        ]
+      }
     ],
     "examples": [
-      {"ar": "بكم هذا؟", "tr": "b-kam hādha?", "en": "How much is this?", "sp": "A"},
-      {"ar": "خمسين درهم.", "tr": "khamsīn dirham.", "en": "Fifty dirhams.", "sp": "B"},
-      {"ar": "غالي وايد!", "tr": "ghālī wāyid!", "en": "That's very expensive!", "sp": "A"},
-      {"ar": "ممكن أقل؟", "tr": "mumkin agall?", "en": "Could you go lower?", "sp": "A"}
+      {
+        "ar": "بكم هذا؟",
+        "tr": "b-kam hādha?",
+        "en": "How much is this?",
+        "sp": "A"
+      },
+      {
+        "ar": "خمسين درهم.",
+        "tr": "khamsīn dirham.",
+        "en": "Fifty dirhams.",
+        "sp": "B"
+      },
+      {
+        "ar": "غالي وايد!",
+        "tr": "ghālī wāyid!",
+        "en": "That's very expensive!",
+        "sp": "A"
+      },
+      {
+        "ar": "ممكن أقل؟",
+        "tr": "mumkin agall?",
+        "en": "Could you go lower?",
+        "sp": "A"
+      }
     ],
     "exercises": [
-      {"type": "word_order", "instruction": "Build the question.", "skills": ["shopping", "word_order", "questions"],
-       "payload": {"tiles": ["هذا", "بكم"], "translation": "How much is this?", "script": "ar"},
-       "answers": [{"text": "بكم هذا", "script": "ar"}, {"kind": "accepted", "text": "هذا بكم", "script": "ar"}],
-       "hints": ["Start with the question word."],
-       "explanation": "بكم هذا؟ literally 'for how much this?'."},
-      {"type": "translation", "instruction": "Translate into English.", "skills": ["shopping", "translation"],
-       "payload": {"source": {"text": "غالي وايد", "latn": "ghālī wāyid", "script": "ar"}, "target": "en"},
-       "answers": [{"text": "very expensive", "script": "en"}, {"kind": "accepted", "text": "it's very expensive", "script": "en"}, {"kind": "accepted", "text": "too expensive", "script": "en"}, {"kind": "accepted", "text": "that's very expensive", "script": "en"}, {"kind": "accepted", "text": "really expensive", "script": "en"}],
-       "hints": ["وايد intensifies the adjective."],
-       "explanation": "غالي (expensive) + وايد (very)."},
-      {"type": "conversation_response", "instruction": "Respond to the shopkeeper.", "skills": ["shopping", "conversation"],
-       "payload": {"context": [{"speaker": "A", "ar": "هلا، تفضل.", "latn": "halā, tfaḍḍal.", "en": "Hi, welcome. Go ahead."}], "task": "Ask how much this is."},
-       "answers": [{"text": "بكم هذا", "script": "ar"}, {"text": "b-kam hādha", "script": "latn"}, {"kind": "accepted", "text": "هذا بكم", "script": "ar"}, {"kind": "accepted", "text": "hādha b-kam", "script": "latn"}],
-       "hints": ["You need بكم (how much) and هذا (this)."],
-       "explanation": "بكم هذا؟ (b-kam hādha?)"}
+      {
+        "type": "word_order",
+        "instruction": "Build the question.",
+        "skills": [
+          "shopping",
+          "word_order",
+          "questions"
+        ],
+        "payload": {
+          "tiles": [
+            "هذا",
+            "بكم"
+          ],
+          "translation": "How much is this?",
+          "script": "ar"
+        },
+        "answers": [
+          {
+            "text": "بكم هذا",
+            "script": "ar"
+          },
+          {
+            "kind": "accepted",
+            "text": "هذا بكم",
+            "script": "ar"
+          }
+        ],
+        "hints": [
+          "Start with the question word."
+        ],
+        "explanation": "بكم هذا؟ literally 'for how much this?'."
+      },
+      {
+        "type": "translation",
+        "instruction": "Translate into English.",
+        "skills": [
+          "shopping",
+          "translation"
+        ],
+        "payload": {
+          "source": {
+            "text": "غالي وايد",
+            "latn": "ghālī wāyid",
+            "script": "ar"
+          },
+          "target": "en"
+        },
+        "answers": [
+          {
+            "text": "very expensive",
+            "script": "en"
+          },
+          {
+            "kind": "accepted",
+            "text": "it's very expensive",
+            "script": "en"
+          },
+          {
+            "kind": "accepted",
+            "text": "too expensive",
+            "script": "en"
+          },
+          {
+            "kind": "accepted",
+            "text": "that's very expensive",
+            "script": "en"
+          },
+          {
+            "kind": "accepted",
+            "text": "really expensive",
+            "script": "en"
+          }
+        ],
+        "hints": [
+          "وايد intensifies the adjective."
+        ],
+        "explanation": "غالي (expensive) + وايد (very)."
+      },
+      {
+        "type": "conversation_response",
+        "instruction": "Respond to the shopkeeper.",
+        "skills": [
+          "shopping",
+          "conversation"
+        ],
+        "payload": {
+          "context": [
+            {
+              "speaker": "A",
+              "ar": "هلا، تفضل.",
+              "latn": "halā, tfaḍḍal.",
+              "en": "Hi, welcome. Go ahead."
+            }
+          ],
+          "task": "Ask how much this is."
+        },
+        "answers": [
+          {
+            "text": "بكم هذا",
+            "script": "ar"
+          },
+          {
+            "text": "b-kam hādha",
+            "script": "latn"
+          },
+          {
+            "kind": "accepted",
+            "text": "هذا بكم",
+            "script": "ar"
+          },
+          {
+            "kind": "accepted",
+            "text": "hādha b-kam",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "You need بكم (how much) and هذا (this)."
+        ],
+        "explanation": "بكم هذا؟ (b-kam hādha?)"
+      }
     ],
-    "generate": ["matching", "meaning_choice", "transliteration_spelling", "arabic_spelling", "listening"]
+    "generate": [
+      "matching",
+      "meaning_choice",
+      "transliteration_spelling",
+      "arabic_spelling",
+      "listening"
+    ]
   },
   {
     "slug": "common-expressions",
     "title": "Everyday expressions",
     "description": "The expressions you'll hear every day, and when to use them.",
-    "objectives": ["Use in shāʾ allāh and mā shāʾ allāh appropriately", "Thank someone warmly", "Reply to allāh yaʿṭīk il-ʿāfya"],
+    "objectives": [
+      "Use in shāʾ allāh and mā shāʾ allāh appropriately",
+      "Thank someone warmly",
+      "Reply to allāh yaʿṭīk il-ʿāfya"
+    ],
     "notes": "Expressions mentioning God (الله) are used by everyone in daily life, not only in religious contexts.\n\n- **إن شاء الله** (God willing): about the future.\n- **ما شاء الله** (what God has willed): admiration or praise, e.g. for a child, a new house, or success.\n- **الله يعطيك العافية** (God give you strength): said to someone working or after effort; the reply is **الله يعافيك**.",
-    "difficulty": 2, "minutes": 8, "xp": 25, "free": true,
+    "difficulty": 2,
+    "minutes": 8,
+    "xp": 25,
+    "free": true,
     "grammar": [],
     "vocabulary": [
-      {"ar": "إن شاء الله", "tr": "in shāʾ allāh", "trv": ["inshallah", "insha2allah", "in sha allah", "inshalla"], "arv": ["ان شاء الله", "انشالله"], "en": "God willing (about the future)", "pos": "phrase", "register": "neutral", "tags": ["expressions"]},
-      {"ar": "ما شاء الله", "tr": "mā shāʾ allāh", "trv": ["mashallah", "masha2allah", "ma sha allah", "mashalla"], "arv": ["ماشاء الله", "ماشالله"], "en": "wonderful! (admiration; lit. what God has willed)", "pos": "phrase", "tags": ["expressions"]},
-      {"ar": "يزاك الله خير", "tr": "yazāk allāh khēr", "trv": ["yazak allah khair", "yezak allah 5air"], "en": "thank you (lit. may God reward you)", "pos": "phrase", "msa": "جزاك الله خيرا", "note": "Emirati pronunciation of جزاك, with ج pronounced y.", "tags": ["expressions", "politeness"]},
-      {"ar": "خلاص", "tr": "khalāṣ", "trv": ["khalas", "5ala9", "khalaas", "5alas"], "en": "enough / done / that's it", "pos": "interjection", "tags": ["expressions"]},
-      {"ar": "يلا", "tr": "yallā", "trv": ["yalla", "yallah", "yala"], "en": "come on / let's go", "pos": "interjection", "tags": ["expressions"]},
-      {"ar": "ما عليه", "tr": "mā ʿalēh", "trv": ["ma alaih", "ma 3alaih", "ma 3aleh"], "en": "never mind / no problem", "pos": "phrase", "tags": ["expressions"]},
-      {"ar": "الله يعطيك العافية", "tr": "allāh yaʿṭīk il-ʿāfya", "trv": ["allah ya3teek el 3afya", "allah yatik el afia"], "en": "God give you strength (to someone working)", "pos": "phrase", "tags": ["expressions", "politeness"]},
-      {"ar": "الله يعافيك", "tr": "allāh yʿāfīk", "trv": ["allah y3afeek", "allah yafik"], "en": "reply to 'God give you strength' (to a man)", "pos": "phrase", "gender": "m", "tags": ["expressions", "politeness"]}
+      {
+        "ar": "إن شاء الله",
+        "tr": "in shāʾ allāh",
+        "trv": [
+          "inshallah",
+          "insha2allah",
+          "in sha allah",
+          "inshalla"
+        ],
+        "arv": [
+          "ان شاء الله",
+          "انشالله"
+        ],
+        "en": "God willing (about the future)",
+        "pos": "phrase",
+        "register": "neutral",
+        "tags": [
+          "expressions"
+        ]
+      },
+      {
+        "ar": "ما شاء الله",
+        "tr": "mā shāʾ allāh",
+        "trv": [
+          "mashallah",
+          "masha2allah",
+          "ma sha allah",
+          "mashalla"
+        ],
+        "arv": [
+          "ماشاء الله",
+          "ماشالله"
+        ],
+        "en": "wonderful! (admiration; lit. what God has willed)",
+        "pos": "phrase",
+        "tags": [
+          "expressions"
+        ]
+      },
+      {
+        "ar": "يزاك الله خير",
+        "tr": "yazāk allāh khēr",
+        "trv": [
+          "yazak allah khair",
+          "yezak allah 5air"
+        ],
+        "en": "thank you (lit. may God reward you)",
+        "pos": "phrase",
+        "msa": "جزاك الله خيرا",
+        "note": "Emirati pronunciation of جزاك, with ج pronounced y.",
+        "tags": [
+          "expressions",
+          "politeness"
+        ]
+      },
+      {
+        "ar": "خلاص",
+        "tr": "khalāṣ",
+        "trv": [
+          "khalas",
+          "5ala9",
+          "khalaas",
+          "5alas"
+        ],
+        "en": "enough / done / that's it",
+        "pos": "interjection",
+        "tags": [
+          "expressions"
+        ]
+      },
+      {
+        "ar": "يلا",
+        "tr": "yallā",
+        "trv": [
+          "yalla",
+          "yallah",
+          "yala"
+        ],
+        "en": "come on / let's go",
+        "pos": "interjection",
+        "tags": [
+          "expressions"
+        ]
+      },
+      {
+        "ar": "ما عليه",
+        "tr": "mā ʿalēh",
+        "trv": [
+          "ma alaih",
+          "ma 3alaih",
+          "ma 3aleh"
+        ],
+        "en": "never mind / no problem",
+        "pos": "phrase",
+        "tags": [
+          "expressions"
+        ]
+      },
+      {
+        "ar": "الله يعطيك العافية",
+        "tr": "allāh yaʿṭīk il-ʿāfya",
+        "trv": [
+          "allah ya3teek el 3afya",
+          "allah yatik el afia"
+        ],
+        "en": "God give you strength (to someone working)",
+        "pos": "phrase",
+        "tags": [
+          "expressions",
+          "politeness"
+        ]
+      },
+      {
+        "ar": "الله يعافيك",
+        "tr": "allāh yʿāfīk",
+        "trv": [
+          "allah y3afeek",
+          "allah yafik"
+        ],
+        "en": "reply to 'God give you strength' (to a man)",
+        "pos": "phrase",
+        "gender": "m",
+        "tags": [
+          "expressions",
+          "politeness"
+        ]
+      }
     ],
     "examples": [
-      {"ar": "نشوفك باچر إن شاء الله.", "tr": "nshūfak bāchir in shāʾ allāh.", "en": "See you tomorrow, God willing."},
-      {"ar": "الله يعطيك العافية.", "tr": "allāh yaʿṭīk il-ʿāfya.", "en": "God give you strength.", "sp": "A"},
-      {"ar": "الله يعافيك.", "tr": "allāh yʿāfīk.", "en": "And you. (reply)", "sp": "B"},
-      {"ar": "يلا، خلاص!", "tr": "yallā, khalāṣ!", "en": "Come on, that's it!"}
+      {
+        "ar": "نشوفك باچر إن شاء الله.",
+        "tr": "nshūfak bāchir in shāʾ allāh.",
+        "en": "See you tomorrow, God willing."
+      },
+      {
+        "ar": "الله يعطيك العافية.",
+        "tr": "allāh yaʿṭīk il-ʿāfya.",
+        "en": "God give you strength.",
+        "sp": "A"
+      },
+      {
+        "ar": "الله يعافيك.",
+        "tr": "allāh yʿāfīk.",
+        "en": "And you. (reply)",
+        "sp": "B"
+      },
+      {
+        "ar": "يلا، خلاص!",
+        "tr": "yallā, khalāṣ!",
+        "en": "Come on, that's it!"
+      }
     ],
     "exercises": [
-      {"type": "multiple_choice", "instruction": "Choose the right expression.", "skills": ["expressions", "culture"],
-       "payload": {"question": "A friend shows you a photo of their new baby. What do you say?",
-                   "options": [{"id": "a", "text": "ما شاء الله", "latn": "mā shāʾ allāh"}, {"id": "b", "text": "إن شاء الله", "latn": "in shāʾ allāh"}, {"id": "c", "text": "خلاص", "latn": "khalāṣ"}, {"id": "d", "text": "يلا", "latn": "yallā"}]},
-       "answers": [{"text": "a", "script": "id"}, {"kind": "known_error", "text": "b", "script": "id", "feedback": "إن شاء الله is about the future (God willing). For admiration, use ما شاء الله."}],
-       "hints": ["You want to express admiration, not talk about the future."],
-       "explanation": "ما شاء الله expresses admiration and is often said when praising someone's child or good fortune."},
-      {"type": "conversation_response", "instruction": "Reply.", "skills": ["expressions", "conversation", "politeness"],
-       "payload": {"context": [{"speaker": "A", "ar": "الله يعطيك العافية.", "latn": "allāh yaʿṭīk il-ʿāfya.", "en": "God give you strength."}], "task": "Give the usual reply (to a man)."},
-       "answers": [{"text": "الله يعافيك", "script": "ar"}, {"text": "allāh yʿāfīk", "script": "latn"}, {"kind": "accepted", "text": "الله يعافيج", "script": "ar"}, {"kind": "accepted", "text": "allāh yʿāfīch", "script": "latn"}],
-       "hints": ["The reply uses the same root as العافية."],
-       "explanation": "الله يعافيك (to a man) / الله يعافيج (to a woman)."},
-      {"type": "fill_blank", "instruction": "Fill in the missing expression.", "skills": ["expressions"],
-       "payload": {"sentence": {"ar": "نشوفك باچر ___.", "latn": "nshūfak bāchir ___."}, "translation": "See you tomorrow, God willing."},
-       "answers": [{"text": "إن شاء الله", "script": "ar"}, {"text": "in shāʾ allāh", "script": "latn"}],
-       "hints": ["It's about the future."],
-       "explanation": "إن شاء الله is used when talking about future plans."}
+      {
+        "type": "multiple_choice",
+        "instruction": "Choose the right expression.",
+        "skills": [
+          "expressions",
+          "culture"
+        ],
+        "payload": {
+          "question": "A friend shows you a photo of their new baby. What do you say?",
+          "options": [
+            {
+              "id": "a",
+              "text": "ما شاء الله",
+              "latn": "mā shāʾ allāh"
+            },
+            {
+              "id": "b",
+              "text": "إن شاء الله",
+              "latn": "in shāʾ allāh"
+            },
+            {
+              "id": "c",
+              "text": "خلاص",
+              "latn": "khalāṣ"
+            },
+            {
+              "id": "d",
+              "text": "يلا",
+              "latn": "yallā"
+            }
+          ]
+        },
+        "answers": [
+          {
+            "text": "a",
+            "script": "id"
+          },
+          {
+            "kind": "known_error",
+            "text": "b",
+            "script": "id",
+            "feedback": "إن شاء الله is about the future (God willing). For admiration, use ما شاء الله."
+          }
+        ],
+        "hints": [
+          "You want to express admiration, not talk about the future."
+        ],
+        "explanation": "ما شاء الله expresses admiration and is often said when praising someone's child or good fortune."
+      },
+      {
+        "type": "conversation_response",
+        "instruction": "Reply.",
+        "skills": [
+          "expressions",
+          "conversation",
+          "politeness"
+        ],
+        "payload": {
+          "context": [
+            {
+              "speaker": "A",
+              "ar": "الله يعطيك العافية.",
+              "latn": "allāh yaʿṭīk il-ʿāfya.",
+              "en": "God give you strength."
+            }
+          ],
+          "task": "Give the usual reply (to a man)."
+        },
+        "answers": [
+          {
+            "text": "الله يعافيك",
+            "script": "ar"
+          },
+          {
+            "text": "allāh yʿāfīk",
+            "script": "latn"
+          },
+          {
+            "kind": "accepted",
+            "text": "الله يعافيج",
+            "script": "ar"
+          },
+          {
+            "kind": "accepted",
+            "text": "allāh yʿāfīch",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "The reply uses the same root as العافية."
+        ],
+        "explanation": "الله يعافيك (to a man) / الله يعافيج (to a woman)."
+      },
+      {
+        "type": "fill_blank",
+        "instruction": "Fill in the missing expression.",
+        "skills": [
+          "expressions"
+        ],
+        "payload": {
+          "sentence": {
+            "ar": "نشوفك باچر ___.",
+            "latn": "nshūfak bāchir ___."
+          },
+          "translation": "See you tomorrow, God willing."
+        },
+        "answers": [
+          {
+            "text": "إن شاء الله",
+            "script": "ar"
+          },
+          {
+            "text": "in shāʾ allāh",
+            "script": "latn"
+          }
+        ],
+        "hints": [
+          "It's about the future."
+        ],
+        "explanation": "إن شاء الله is used when talking about future plans."
+      }
     ],
-    "generate": ["matching", "meaning_choice", "transliteration_spelling"]
+    "generate": [
+      "matching",
+      "meaning_choice",
+      "transliteration_spelling"
+    ]
   }
 ]

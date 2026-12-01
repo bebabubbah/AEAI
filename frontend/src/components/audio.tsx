@@ -81,7 +81,7 @@ export function AudioPlayer({ audio, text, compact, className }: { audio: Audio 
 
 /**
  * Record-and-compare: learners record themselves and listen back next to the reference.
- * Nothing is scored automatically; AEAI does not fabricate pronunciation assessments.
+ * Nothing is scored automatically; Al Ramsa does not fabricate pronunciation assessments.
  */
 export function RecordCompare({ reference, referenceText }: { reference: Audio | null; referenceText?: string }) {
   const [recording, setRecording] = useState(false);

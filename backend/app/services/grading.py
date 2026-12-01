@@ -22,9 +22,12 @@ from app.models import Exercise, ExerciseAnswer
 from app.models.enums import AnswerKind, ExerciseType, Verdict
 
 
-def tr(value: dict[str, str] | None, lang: str) -> str:
+def tr(value: dict[str, str] | str | None, lang: str) -> str:
+    """Pick the text for `lang` from a {lang: text} map; plain strings (seed shorthand) are English."""
     if not value:
         return ""
+    if isinstance(value, str):
+        return value
     return value.get(lang) or value.get("en") or next(iter(value.values()), "")
 
 

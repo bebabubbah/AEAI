@@ -34,7 +34,7 @@ export default function ForgotPasswordPage() {
       <p className="mt-2 mb-8 text-ink-600">Enter your account email and we&apos;ll send you a secure link.</p>
       {emailDisabled ? (
         <Alert tone="warning" title="Email reset isn't available in this preview">
-          Password-reset emails aren&apos;t switched on yet. Please contact the AEAI team and we&apos;ll reset your password for you.
+          Password-reset emails aren&apos;t switched on yet. Please contact the prototype team and we&apos;ll reset your password for you.
         </Alert>
       ) : sent ? (
         <Alert tone="success" title="Check your email">{sent}</Alert>

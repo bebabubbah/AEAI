@@ -1,4 +1,4 @@
-# Experiment 000: AEAI baseline engine + optional local LLM
+# Experiment 000: Al Ramsa baseline engine + optional local LLM
 
 - **Date:** 2026-11-30
 - **Engine:** `aeai-baseline` 0.1.0 (registry: origin `aeai-software`)
@@ -51,3 +51,15 @@ equivalent) rejects the whole LLM block. The learner still gets the deterministi
 
 The model is non-deterministic, so the counts vary between runs. The point is that invented or misspelt
 Arabic is now blocked rather than shown.
+
+## Update (2026-12-01): lexicon grows from 149 to 1,399 entries
+
+After importing 1,250 entries from Gahwa (CAMeL Lab, NYU Abu Dhabi, MIT licence):
+
+- كمبيوتر is now a known word (it is in Gahwa), so the "must not guess" benchmark item now uses a made-up word.
+  Two Gahwa items were added (cl-08, cl-09). Baseline score: see `run_eval.py` output, 100 % on all tasks.
+- **A trade-off to keep in mind:** a larger lexicon makes word-level LLM validation *more permissive*. Real words
+  combined into an unnatural phrase (e.g. "مستوى وايد" for "high level") now pass, because every word exists.
+  Phrase-level / claim-level checks remain on the roadmap.
+- Spelling suggestions ("did you mean …?") deliberately use only hand-written curriculum vocabulary, so learners
+  are not pointed to rare imported verbs.

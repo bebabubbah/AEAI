@@ -690,7 +690,7 @@ async def upload_audio(
 ) -> dict[str, Any]:
     if not consent_confirmed:
         raise HTTPException(
-            422, "Confirm that the speaker consented and AEAI has the right to use this recording."
+            422, "Confirm that the speaker consented and Al Ramsa has the right to use this recording."
         )
     max_bytes = get_settings().max_audio_upload_mb * 1024 * 1024
     data = await file.read(max_bytes + 1)
@@ -978,7 +978,7 @@ def add_member(org_id: int, body: MemberIn, db: DB, admin: AdminUser) -> dict[st
         raise HTTPException(404, "Organisation not found")
     user = get_user_by_email(db, body.email)
     if user is None:
-        raise HTTPException(404, "No AEAI account with that email. Ask them to register first.")
+        raise HTTPException(404, "No Al Ramsa account with that email. Ask them to register first.")
     count = (
         db.scalar(
             select(func.count(OrganizationMember.id)).where(OrganizationMember.organization_id == org.id)

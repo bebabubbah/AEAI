@@ -1,6 +1,6 @@
 """Model-independent inference interface.
 
-Any language-model backend (local Ollama, a future self-hosted AEAI model served
+Any language-model backend (local Ollama, a future self-hosted Al Ramsa model served
 via llama.cpp/vLLM, etc.) implements :class:`InferenceProvider`. The tutor never
 depends on a specific provider, and works with no provider at all.
 """
@@ -41,7 +41,7 @@ class InferenceProvider(Protocol):
 
 
 class NullProvider:
-    """No language model. The AEAI baseline tutor (deterministic, curriculum-grounded) is used alone."""
+    """No language model. The Al Ramsa baseline tutor (deterministic, curriculum-grounded) is used alone."""
 
     name = "none"
     model = ""

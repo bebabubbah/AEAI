@@ -28,7 +28,7 @@ def transliterate(body: TransliterateIn, db: DB, _user: CurrentUser) -> dict[str
     result["notice"] = (
         None
         if conv.fully_from_dictionary
-        else "Some words aren't in the AEAI lexicon, so they were converted with approximate rules. "
+        else "Some words aren't in the Al Ramsa lexicon, so they were converted with approximate rules. "
         "Arabic script doesn't write short vowels and Arabizi has no fixed standard, so treat those parts as a guess."
     )
     return result
@@ -46,7 +46,7 @@ def vocabulary(
 ) -> dict[str, Any]:
     lang = user.preferences.explanation_language
     lex = get_lexicon(db, get_settings().preview_unreviewed_content)
-    limit = max(1, min(limit, 200))
+    limit = max(1, min(limit, 2000))
     if q:
         ids = [e.id for e in lex.search(q, lang, limit=limit) if e.kind == "vocab"]
         items = [db.get(VocabularyItem, i) for i in ids]

@@ -30,7 +30,7 @@ const en = {
   "common.back": "Back",
   "review.unverified": "Awaiting native-speaker review",
   "review.unverified_long":
-    "This content was drafted by the AEAI team and hasn't been verified by native Emirati speakers yet.",
+    "This content was drafted by the prototype team and hasn't been verified by Al Ramsa's native Emirati teachers yet.",
   "script.arabic": "Arabic script",
   "script.latin": "Latin letters",
   "script.both": "Both",

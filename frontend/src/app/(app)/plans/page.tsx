@@ -49,7 +49,7 @@ export default function PlansPage() {
                 {p.features.map((f) => <li key={f} className="flex gap-2"><Check className="size-4 shrink-0 text-emerald-600" />{f}</li>)}
               </ul>
               {p.id === "institutional" ? (
-                <p className="mt-6 text-sm text-ink-600">For schools, universities and employers. Organisation accounts are set up by AEAI.</p>
+                <p className="mt-6 text-sm text-ink-600">For schools, universities and employers. Organisation accounts are set up by Al Ramsa.</p>
               ) : data.development_mode ? (
                 <Button className="mt-6" variant={current ? "secondary" : "primary"} disabled={current} loading={busy === p.id} onClick={() => choose(p.id)}>
                   {current ? "Your plan" : `Switch to ${p.name} (dev mode)`}

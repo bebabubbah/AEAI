@@ -7,7 +7,7 @@ import { Card, PageHeader } from "@/components/ui";
 const items = [
   { href: "/practice/writing", icon: PenLine, title: "Writing lab", body: "Write in Arabic script or Latin letters. Get word-by-word checks and convert between scripts." },
   { href: "/review", icon: Repeat, title: "Spaced review", body: "Revisit the exercises you found hardest, at the right time." },
-  { href: "/practice/vocabulary", icon: Library, title: "Vocabulary", body: "Browse and search every word and phrase you can learn in AEAI." },
+  { href: "/practice/vocabulary", icon: Library, title: "Vocabulary", body: "Browse and search every word and phrase you can learn in Al Ramsa." },
   { href: "/tutor", icon: Theater, title: "Roleplay with the tutor", body: "Practise real conversations: cafés, taxis, the souq, a majlis." },
 ];
 

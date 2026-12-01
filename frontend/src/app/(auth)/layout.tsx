@@ -1,11 +1,14 @@
 import Link from "next/link";
 import { Logo } from "@/components/logo";
+import { PrototypeBar } from "@/components/prototype-notice";
 
 export default function AuthLayout({ children }: { children: React.ReactNode }) {
   return (
+    <>
+    <PrototypeBar />
     <div className="grid min-h-dvh lg:grid-cols-[1fr_1.1fr]">
       <div className="flex flex-col px-5 py-6 sm:px-10">
-        <Link href="/" aria-label="AEAI home"><Logo /></Link>
+        <Link href="/" aria-label="Al Ramsa home"><Logo /></Link>
         <div className="mx-auto flex w-full max-w-md flex-1 flex-col justify-center py-12">{children}</div>
       </div>
       <div className="relative hidden overflow-hidden bg-emerald-900 lg:block">
@@ -19,5 +22,6 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
         </div>
       </div>
     </div>
+    </>
   );
 }
