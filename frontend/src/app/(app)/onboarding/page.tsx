@@ -59,7 +59,7 @@ export default function OnboardingPage() {
   const steps: { title: string; sub?: string; valid: boolean; body: React.ReactNode }[] = [
     {
       title: "What's your native language?",
-      sub: "It helps Al Ramsa anticipate sounds and structures that may be new to you.",
+      sub: "It helps AEAI anticipate sounds and structures that may be new to you.",
       valid: !!a.native_language,
       body: (
         <Select aria-label="Native language" value={a.native_language} onChange={(e) => set("native_language", e.target.value)}>

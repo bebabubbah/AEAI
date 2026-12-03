@@ -42,7 +42,7 @@
   "tags": [
    "pronunciation"
   ],
-  "explanation": "Compared with Modern Standard Arabic (MSA), Emirati speech commonly has these sound changes. They are **tendencies**, not absolute rules; speakers, regions and generations vary.\n\n- **ق → g**: قهوة *gahwa* (coffee), قريب *garīb* (near).\n- **ج → y** in many words: جدي → يدي *yaddī* (my grandfather), دجاج → دياي *diyāy* (chicken).\n- **ك → ch** in some words and in the feminine 'your' ending: باكر → باچر *bāchir* (tomorrow), شحالج *shḥālich*.\n\nWriters sometimes show these with extra letters (چ for ch, گ for g), and sometimes keep the MSA spelling. Al Ramsa accepts both.",
+  "explanation": "Compared with Modern Standard Arabic (MSA), Emirati speech commonly has these sound changes. They are **tendencies**, not absolute rules; speakers, regions and generations vary.\n\n- **ق → g**: قهوة *gahwa* (coffee), قريب *garīb* (near).\n- **ج → y** in many words: جدي → يدي *yaddī* (my grandfather), دجاج → دياي *diyāy* (chicken).\n- **ك → ch** in some words and in the feminine 'your' ending: باكر → باچر *bāchir* (tomorrow), شحالج *shḥālich*.\n\nWriters sometimes show these with extra letters (چ for ch, گ for g), and sometimes keep the MSA spelling. AEAI accepts both.",
   "examples": [
    {
     "arabic": "قهوة",
@@ -68,7 +68,7 @@
    "arabizi",
    "transliteration"
   ],
-  "explanation": "There is **no single standard** way to write Emirati Arabic in Latin letters. Al Ramsa shows a consistent learner transliteration, and accepts common alternatives.\n\n| Arabic | Al Ramsa | Arabizi / other spellings |\n|---|---|---|\n| ح | ḥ | 7, h |\n| ع | ʿ | 3, ' |\n| خ | kh | 5, kh |\n| غ | gh | gh, 8 |\n| ء | ʾ | 2, ' |\n| ط | ṭ | 6, t |\n| ص | ṣ | 9, s |\n| ق | g (Emirati) / q | g, q, 8 |\n| چ / ك | ch | ch |\n\nLong vowels are written ā ī ū ē ō; you may type aa, ee, oo or ai instead. Dots and macrons are optional: Al Ramsa accepts *shhalak*, *sh7alak* and *shḥālak*.",
+  "explanation": "There is **no single standard** way to write Emirati Arabic in Latin letters. AEAI shows a consistent learner transliteration, and accepts common alternatives.\n\n| Arabic | AEAI | Arabizi / other spellings |\n|---|---|---|\n| ح | ḥ | 7, h |\n| ع | ʿ | 3, ' |\n| خ | kh | 5, kh |\n| غ | gh | gh, 8 |\n| ء | ʾ | 2, ' |\n| ط | ṭ | 6, t |\n| ص | ṣ | 9, s |\n| ق | g (Emirati) / q | g, q, 8 |\n| چ / ك | ch | ch |\n\nLong vowels are written ā ī ū ē ō; you may type aa, ee, oo or ai instead. Dots and macrons are optional: AEAI accepts *shhalak*, *sh7alak* and *shḥālak*.",
   "examples": [
    {
     "arabic": "شحالك",
@@ -158,7 +158,7 @@
   "tags": [
    "msa_vs_dialect"
   ],
-  "explanation": "**Modern Standard Arabic (MSA)** is the shared formal language of news, books and official documents across the Arab world. **Emirati Arabic** is the everyday spoken dialect of the UAE. Emiratis use both, in different situations.\n\nSome everyday differences:\n\n| Meaning | MSA | Emirati |\n|---|---|---|\n| what | ماذا mādhā | شو shū |\n| where | أين ayna | وين wēn |\n| I want | أريد urīd | أبا abā / أبغي abghī |\n| water | ماء māʾ | ماي māy |\n| now | الآن al-ān | الحين il-ḥīn |\n| here | هنا hunā | هني hinī |\n| very | جدا jiddan | وايد wāyid |\n| not | ليس laysa | مب mub |\n\nMSA is always understood, but in conversation it can sound formal or distant. Al Ramsa teaches the spoken dialect and points out MSA forms when you use them.",
+  "explanation": "**Modern Standard Arabic (MSA)** is the shared formal language of news, books and official documents across the Arab world. **Emirati Arabic** is the everyday spoken dialect of the UAE. Emiratis use both, in different situations.\n\nSome everyday differences:\n\n| Meaning | MSA | Emirati |\n|---|---|---|\n| what | ماذا mādhā | شو shū |\n| where | أين ayna | وين wēn |\n| I want | أريد urīd | أبا abā / أبغي abghī |\n| water | ماء māʾ | ماي māy |\n| now | الآن al-ān | الحين il-ḥīn |\n| here | هنا hunā | هني hinī |\n| very | جدا jiddan | وايد wāyid |\n| not | ليس laysa | مب mub |\n\nMSA is always understood, but in conversation it can sound formal or distant. AEAI teaches the spoken dialect and points out MSA forms when you use them.",
   "examples": [
    {
     "arabic": "شو تبا؟",
@@ -177,7 +177,7 @@
    "grammar:doer-form",
    "topic:alramsa-video"
   ],
-  "explanation": "Al Ramsa Institute's public videos highlight the **doer form** (active participle) as a big shortcut in Emirati Arabic. *This explanation was drafted by the prototype team and awaits review by Al Ramsa's teachers.*\n\nInstead of conjugating a verb, Emirati speakers often use one word that agrees with the person:\n\n| Meaning | Man | Woman | Group |\n|---|---|---|---|\n| going | رايح rāyiḥ | رايحة rāyḥa | رايحين rāyḥīn |\n\nIt describes what someone is doing **now** or is **about to do**: أنا رايح البيت = I'm going home.",
+  "explanation": "Al Ramsa Institute's public videos highlight the **doer form** (active participle) as a big shortcut in Emirati Arabic. *This explanation was drafted by the prototype team and awaits review by AEAI's teachers.*\n\nInstead of conjugating a verb, Emirati speakers often use one word that agrees with the person:\n\n| Meaning | Man | Woman | Group |\n|---|---|---|---|\n| going | رايح rāyiḥ | رايحة rāyḥa | رايحين rāyḥīn |\n\nIt describes what someone is doing **now** or is **about to do**: أنا رايح البيت = I'm going home.",
   "examples": [
    {
     "arabic": "أنا رايح البيت",

@@ -29,7 +29,7 @@ function LessonNode({ lesson, isNext }: { lesson: PathLesson; isNext: boolean })
       </div>
     </div>
   );
-  if (premium) return <Link href="/plans" title="Part of Al Ramsa Premium">{content}</Link>;
+  if (premium) return <Link href="/plans" title="Part of AEAI Premium">{content}</Link>;
   if (locked) return <div title="Complete the previous lesson to unlock" aria-disabled>{content}</div>;
   return <Link href={`/learn/${lesson.id}`}>{content}</Link>;
 }
@@ -45,7 +45,7 @@ export default function LearnPage() {
       {data.preview_unreviewed_content && (
         <div className="mb-8 rounded-2xl bg-saffron-50 px-4 py-3 text-sm text-saffron-700 ring-1 ring-saffron-100">
           <strong>Early-access curriculum.</strong> Lessons marked “awaiting native-speaker review” were drafted by the prototype team and are
-          waiting to be checked by Al Ramsa&apos;s native Emirati teachers. Expressions may be refined as reviews come in.
+          waiting to be checked by AEAI&apos;s native Emirati teachers. Expressions may be refined as reviews come in.
         </div>
       )}
       <div className="space-y-10">

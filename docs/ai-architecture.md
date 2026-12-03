@@ -1,8 +1,8 @@
-# Al Ramsa AI architecture
+# AEAI AI architecture
 
 ## Principle
 
-The tutor is a **language teacher built from Al Ramsa's own data and rules**. An LLM is an optional addition for prose. It is never the source of language facts and never grades structured answers.
+The tutor is a **language teacher built from AEAI's own data and rules**. An LLM is an optional addition for prose. It is never the source of language facts and never grades structured answers.
 
 ## Pipeline (per learner turn)
 
@@ -39,7 +39,7 @@ learner text / exercise response
 - Unknown phrases get "I won't guess", not an invented translation.
 - Words not in the lexicon are labelled **unverified**, never "wrong".
 - Content awaiting native-speaker review carries a notice.
-- LLM text appears in a separate block naming the model, marked not Al Ramsa-verified.
+- LLM text appears in a separate block naming the model, marked not AEAI-verified.
 - If the LLM is offline or its output fails validation, the deterministic answer is still delivered.
 - Internal provider details are shown only to staff.
 
@@ -59,17 +59,17 @@ Distinctions that carry meaning, such as gender (`-ak`/`-ich`) and g/k, are deli
 
 ## Swapping providers
 
-Implement `InferenceProvider` (`is_available()`, `generate(messages)`) and register it in `app/ai/providers/__init__.py`. A future Al Ramsa fine-tuned model served by llama.cpp, MLX or vLLM plugs in here without changes elsewhere.
+Implement `InferenceProvider` (`is_available()`, `generate(messages)`) and register it in `app/ai/providers/__init__.py`. A future AEAI fine-tuned model served by llama.cpp, MLX or vLLM plugs in here without changes elsewhere.
 
 ## Speech
 
-`app/ai/speech/base.py` defines `SpeechRecognizer` and `PronunciationAssessor` interfaces. **Neither is implemented.** Al Ramsa does not fabricate recognition or pronunciation scores. Today the frontend offers record-and-compare self-assessment: the recording stays in the browser and nothing is scored. The planned engine is self-hosted whisper.cpp fine-tuned on consented Emirati recordings.
+`app/ai/speech/base.py` defines `SpeechRecognizer` and `PronunciationAssessor` interfaces. **Neither is implemented.** AEAI does not fabricate recognition or pronunciation scores. Today the frontend offers record-and-compare self-assessment: the recording stays in the browser and nothing is scored. The planned engine is self-hosted whisper.cpp fine-tuned on consented Emirati recordings.
 
 ## Model provenance
 
 See `ml/registry/models.json` and `ml/README.md`. Four categories are kept distinct:
 
-1. Al Ramsa software (built).
+1. AEAI software (built).
 2. Third-party open weights used for inference (optional).
-3. Al Ramsa fine-tuned models (none yet).
+3. AEAI fine-tuned models (none yet).
 4. A model trained from scratch (none, not claimed).

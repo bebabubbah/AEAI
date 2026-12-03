@@ -25,7 +25,7 @@ const nextConfig: NextConfig = {
   output: onVercel ? undefined : "standalone",
   env: {
     AEAI_ALLOW_INDEXING: allowIndexing ? "true" : "false",
-    // Prototype notice for Al Ramsa Institute; set AEAI_PROTOTYPE_NOTICE=false once they approve.
+    // Prototype notice; set AEAI_PROTOTYPE_NOTICE=false for a final release.
     AEAI_PROTOTYPE_NOTICE: process.env.AEAI_PROTOTYPE_NOTICE === "false" ? "false" : "true",
   },
   turbopack: {

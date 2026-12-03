@@ -1,4 +1,4 @@
-"""Validation of model-generated text against the Al Ramsa lexicon.
+"""Validation of model-generated text against the AEAI lexicon.
 
 A language model can produce fluent but wrong or non-Emirati Arabic. Before any
 model output reaches a learner we:
@@ -88,7 +88,7 @@ def validate_generated(text: str, lex: Lexicon) -> ValidationReport:
             report.verified_words += 1
         elif w not in report.unverified:
             report.unverified.append(w)
-    # Strict policy: the model may only use Arabic that exists in the Al Ramsa lexicon.
+    # Strict policy: the model may only use Arabic that exists in the AEAI lexicon.
     # Any unverifiable word (beyond single letters cited in explanations) rejects the output,
     # so invented "examples" never reach learners.
     substantive = [w for w in report.unverified if len(ar.strip_diacritics(w)) >= 2]

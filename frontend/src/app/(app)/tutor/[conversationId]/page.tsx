@@ -80,7 +80,7 @@ function Block({ b, onAnswer, answered, onScenario }: { b: TutorBlock; onAnswer:
     case "llm":
       return (
         <div className="rounded-2xl border border-dashed border-sky-600/30 bg-sky-50/60 p-4">
-          <p className="mb-1 flex items-center gap-1.5 text-xs font-semibold text-sky-700"><Cpu className="size-3.5" /> Extra explanation from a local language model ({b.model}). Not Al Ramsa-verified.</p>
+          <p className="mb-1 flex items-center gap-1.5 text-xs font-semibold text-sky-700"><Cpu className="size-3.5" /> Extra explanation from a local language model ({b.model}). Not AEAI-verified.</p>
           <p className="whitespace-pre-line text-sm leading-relaxed text-ink-800"><MixedText>{b.text}</MixedText></p>
           {b.unverified_arabic.length > 0 && <p className="mt-2 text-xs text-saffron-700">Unverified Arabic in this explanation: <bdi lang="ar" className="font-arabic">{b.unverified_arabic.join("، ")}</bdi></p>}
         </div>
@@ -138,7 +138,7 @@ export default function ConversationPage() {
         <Link href="/tutor" aria-label="Back to tutor" className="grid size-10 place-items-center rounded-full hover:bg-ink-100"><ArrowLeft className="size-5" /></Link>
         <div className="min-w-0 flex-1">
           <h1 className="truncate text-2xl">{data.title}</h1>
-          <p className="text-xs text-ink-500">Al Ramsa Tutor{data.completed ? " · completed" : ""}{usage ? ` · ${usage.used_today}/${usage.daily_limit} messages today` : ""}</p>
+          <p className="text-xs text-ink-500">AEAI Tutor{data.completed ? " · completed" : ""}{usage ? ` · ${usage.used_today}/${usage.daily_limit} messages today` : ""}</p>
         </div>
       </div>
 
@@ -158,7 +158,7 @@ export default function ConversationPage() {
                   answered={idx !== messages.length - 1 || !!data.completed}
                   onAnswer={(r) => send({ response: r })} />
               ))}
-              {m.data.provider && <p className="text-[0.7rem] text-ink-400">{m.data.provider === "aeai-baseline" ? "Al Ramsa curriculum-grounded tutor" : m.data.provider}</p>}
+              {m.data.provider && <p className="text-[0.7rem] text-ink-400">{m.data.provider === "aeai-baseline" ? "AEAI curriculum-grounded tutor" : m.data.provider}</p>}
             </Card>
           </div>
         ))}

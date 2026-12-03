@@ -1,5 +1,5 @@
 """Every seeded exercise must accept its own model answer and reject its known errors,
-and Al Ramsa-sourced content must carry provenance and stay unverified until reviewed."""
+and AEAI-sourced content must carry provenance and stay unverified until reviewed."""
 
 from typing import Any
 
@@ -62,7 +62,7 @@ def test_alramsa_sourced_words_carry_provenance(db: Session):
     attested = [v for v in tagged if "source:alramsa-public" in v.tags]
     assert {"أقولك", "أقولج", "عشان", "دايما", "هذي", "نشتغل"} <= {v.arabic for v in attested}
     for v in attested:
-        assert "Al Ramsa" in v.usage_notes.get("en", ""), v.arabic
+        assert "AEAI" in v.usage_notes.get("en", ""), v.arabic
         assert "meaning added by the prototype team" in v.usage_notes["en"].lower(), v.arabic
     for v in tagged:
         assert v.status == "awaiting_review", v.arabic

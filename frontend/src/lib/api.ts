@@ -1,5 +1,5 @@
 /**
- * Thin client for the Al Ramsa API. Requests go to same-origin `/api/*`, which Next.js
+ * Thin client for the AEAI API. Requests go to same-origin `/api/*`, which Next.js
  * rewrites to the FastAPI backend. Auth uses an httpOnly session cookie; mutating
  * requests echo the CSRF cookie in the `X-CSRF-Token` header (double-submit).
  */
@@ -56,7 +56,7 @@ async function request<T>(method: string, path: string, body?: unknown, isForm =
       body: body === undefined ? undefined : isForm ? (body as FormData) : JSON.stringify(body),
     });
   } catch {
-    throw new ApiError(0, "Can't reach Al Ramsa right now. Check your connection and try again.");
+    throw new ApiError(0, "Can't reach AEAI right now. Check your connection and try again.");
   }
   if (res.status === 204) return undefined as T;
   const text = await res.text();

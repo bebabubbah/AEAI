@@ -107,7 +107,7 @@ ACHIEVEMENTS = [
     (
         "first_conversation",
         "First conversation",
-        "Send your first message to the Al Ramsa tutor.",
+        "Send your first message to the AEAI tutor.",
         "message-circle",
         {"metric": "tutor_messages", "threshold": 1},
     ),
@@ -481,7 +481,7 @@ def generate_exercises(spec: dict[str, Any], vocab: list[VocabularyItem]) -> lis
                             "Arabizi numbers are fine: 7 = ḥ, 3 = ʿ, 5 = kh.",
                             f"It starts with “{target.transliteration[:2]}”.",
                         ],
-                        "explanation": f"Al Ramsa writes it {target.transliteration}. Other accepted spellings: "
+                        "explanation": f"AEAI writes it {target.transliteration}. Other accepted spellings: "
                         + (", ".join(target.transliteration_variants[:3]) or "none recorded yet")
                         + ".",
                     },

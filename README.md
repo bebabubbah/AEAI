@@ -1,9 +1,9 @@
-# Al Ramsa: Emirati Arabic, made accessible
+# AEAI: Emirati Arabic, made accessible
 
-Al Ramsa is a **prototype concept** of an Emirati Arabic learning app, prepared to present to Al Ramsa Institute (معهد الرمسة). It is not an official Al Ramsa product until the institute approves it. It has two core experiences:
+AEAI is a **prototype** of an Emirati Arabic learning app for international learners. It has two core experiences:
 
 1. **A structured course.** It has levels, units and lessons with 12 exercise types, all graded deterministically. Progress, XP, streaks, achievements and spaced review are tracked from real activity.
-2. **The Al Ramsa Tutor.** It has five modes: Conversation, Teacher, Writing Examiner, Roleplay and Revision Coach. It runs on Al Ramsa's own curriculum-grounded engine and needs **no paid AI API and no API key**. A local LLM through Ollama is optional.
+2. **The AEAI Tutor.** It has five modes: Conversation, Teacher, Writing Examiner, Roleplay and Revision Coach. It runs on AEAI's own curriculum-grounded engine and needs **no paid AI API and no API key**. A local LLM through Ollama is optional.
 
 Learners can work in **Arabic script, Latin transliteration, or both**. The engine accepts real-world spellings: `شحالك`, `shḥālak`, `shhalak` and `sh7alak` are all recognised. It distinguishes spelling variants from genuine mistakes.
 
@@ -121,7 +121,7 @@ AEAI_AI_PROVIDER=ollama
 AEAI_OLLAMA_MODEL=qwen3.5:2b-q4_K_M
 ```
 
-Restart the backend. The tutor then adds a short explanation from the local model in the Teacher, Writing Examiner and Conversation modes. The prompt is grounded in Al Ramsa curriculum data, and the output is validated against the lexicon. It is shown in a separately labelled "not Al Ramsa-verified" block, and rejected entirely if it uses any Arabic word that isn't in the Al Ramsa lexicon. **The model is third-party open weights; Al Ramsa has not trained it.** If Ollama is stopped, the tutor keeps working on the baseline engine. See [docs/ai-architecture.md](docs/ai-architecture.md).
+Restart the backend. The tutor then adds a short explanation from the local model in the Teacher, Writing Examiner and Conversation modes. The prompt is grounded in AEAI curriculum data, and the output is validated against the lexicon. It is shown in a separately labelled "not AEAI-verified" block, and rejected entirely if it uses any Arabic word that isn't in the AEAI lexicon. **The model is third-party open weights; AEAI has not trained it.** If Ollama is stopped, the tutor keeps working on the baseline engine. See [docs/ai-architecture.md](docs/ai-architecture.md).
 
 ## 8. Run tests and checks
 

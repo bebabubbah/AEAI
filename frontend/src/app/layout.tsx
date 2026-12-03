@@ -8,10 +8,10 @@ import type { Metadata, Viewport } from "next";
 import { AuthProvider } from "@/lib/auth";
 
 export const metadata: Metadata = {
-  title: { default: "Al Ramsa · Learn Emirati Arabic", template: "%s · Al Ramsa" },
+  title: { default: "AEAI · Learn Emirati Arabic", template: "%s · AEAI" },
   description:
-    "Al Ramsa (prototype concept): learn to understand, read, write and speak Emirati Arabic, with structured lessons and a curriculum-grounded tutor.",
-  applicationName: "Al Ramsa",
+    "AEAI (prototype concept): learn to understand, read, write and speak Emirati Arabic, with structured lessons and a curriculum-grounded tutor.",
+  applicationName: "AEAI",
   robots: process.env.AEAI_ALLOW_INDEXING === "true" ? undefined : { index: false, follow: false },
 };
 

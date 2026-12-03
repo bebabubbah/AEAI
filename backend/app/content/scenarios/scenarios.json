@@ -138,7 +138,7 @@
       "hint": "أنا + your job, e.g. أنا مهندس (I'm an engineer).", "model": {"ar": "أنا مهندس.", "tr": "ana muhandis.", "en": "I'm an engineer."}}
    ]},
   {"slug": "getting-to-know-you", "mode": "conversation", "level": "beginner", "title": "Getting to know you",
-   "setting": "A relaxed chat with your Al Ramsa tutor.", "tutor_role": "Your Al Ramsa tutor",
+   "setting": "A relaxed chat with your AEAI tutor.", "tutor_role": "Your AEAI tutor",
    "learner_goal": "Practise greetings and simple personal questions.",
    "cultural_notes": "",
    "steps": [
@@ -156,7 +156,7 @@
       "hint": "عندي أخو / عندي أخت / لا.", "model": {"ar": "إي، عندي أخت.", "tr": "ī, ʿindī ukht.", "en": "Yes, I have a sister."}}
    ]},
   {"slug": "daily-routine-chat", "mode": "conversation", "level": "elementary", "title": "Your day",
-   "setting": "A chat about your plans and preferences.", "tutor_role": "Your Al Ramsa tutor",
+   "setting": "A chat about your plans and preferences.", "tutor_role": "Your AEAI tutor",
    "learner_goal": "Talk about what you want, what you don't want, and your plans.",
    "cultural_notes": "",
    "steps": [

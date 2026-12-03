@@ -175,7 +175,7 @@ def create_conversation(body: NewConversationIn, db: DB, user: CurrentUser) -> d
     plan = entitlements.current_plan(db, user)
     if mode == TutorMode.REVISION_COACH.value and plan == Plan.FREE.value and not entitlements.is_staff(user):
         raise HTTPException(
-            status.HTTP_402_PAYMENT_REQUIRED, "The revision coach is part of Al Ramsa Premium."
+            status.HTTP_402_PAYMENT_REQUIRED, "The revision coach is part of AEAI Premium."
         )
     scenario = None
     if mode in (TutorMode.ROLEPLAY.value, TutorMode.CONVERSATION.value) and body.scenario_id is not None:

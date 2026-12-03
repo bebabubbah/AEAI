@@ -58,7 +58,7 @@ export default function LoginPage() {
       <p className="mt-2 mb-8 text-ink-600">Sign in to continue learning.</p>
       <Suspense fallback={null}><LoginForm /></Suspense>
       <p className="mt-8 text-center text-sm text-ink-600">
-        New to Al Ramsa? <Link href="/register" className="font-semibold text-emerald-700 hover:underline">Create an account</Link>
+        New to AEAI? <Link href="/register" className="font-semibold text-emerald-700 hover:underline">Create an account</Link>
       </p>
     </div>
   );

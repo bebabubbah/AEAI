@@ -60,4 +60,4 @@
 
 - Experiment 001: LoRA on an approved dataset (`ml/configs/lora-small.yaml`).
 - Self-hosted whisper.cpp ASR fine-tuned on consented Emirati speech, then pronunciation feedback.
-- Long-term: evaluate whether an Al Ramsa-trained model is justified by data volume and quality.
+- Long-term: evaluate whether an AEAI-trained model is justified by data volume and quality.

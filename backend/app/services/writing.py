@@ -2,11 +2,11 @@
 
 For each word or phrase in a learner's text the analyser decides one of:
 
-* ``ok``: matches the Al Ramsa lexicon exactly.
+* ``ok``: matches the AEAI lexicon exactly.
 * ``spelling_variant``: an accepted alternative spelling (not an error).
 * ``msa``: Modern Standard Arabic where Emirati speakers usually use a dialect form (suggestion).
 * ``misspelled``: close to a known word; probably a typo (error).
-* ``unverified``: not in the lexicon. Al Ramsa cannot confirm it either way and says so,
+* ``unverified``: not in the lexicon. AEAI cannot confirm it either way and says so,
   rather than guessing.
 """
 
@@ -171,7 +171,7 @@ def _analyse_at(words: list[str], i: int, script: str, lex: Lexicon, lang: str) 
             "severity": "unverified",
             "text": word,
             "suggestion": None,
-            "message": f"“{word}” isn't in the Al Ramsa lexicon yet, so it can't be verified. It may be correct.",
+            "message": f"“{word}” isn't in the AEAI lexicon yet, so it can't be verified. It may be correct.",
         },
     }
 

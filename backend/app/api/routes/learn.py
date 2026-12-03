@@ -128,7 +128,7 @@ def start_lesson(lesson_id: int, db: DB, user: CurrentUser) -> dict:
     lesson = _get_visible_lesson(db, lesson_id)
     access = _lesson_access(db, user, lesson)
     if not access["accessible"]:
-        raise HTTPException(status.HTTP_402_PAYMENT_REQUIRED, "This lesson is part of Al Ramsa Premium.")
+        raise HTTPException(status.HTTP_402_PAYMENT_REQUIRED, "This lesson is part of AEAI Premium.")
     if not access["unlocked"]:
         raise HTTPException(status.HTTP_403_FORBIDDEN, "Complete the previous lesson to unlock this one.")
     statuses = visible_statuses()

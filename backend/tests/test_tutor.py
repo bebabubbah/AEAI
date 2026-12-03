@@ -1,4 +1,4 @@
-"""Al Ramsa tutor: grounding, honesty about unverified language, modes, validation and limits."""
+"""AEAI tutor: grounding, honesty about unverified language, modes, validation and limits."""
 
 from unittest.mock import patch
 
@@ -183,7 +183,7 @@ def test_llm_enrichment_is_validated_and_labelled(api: ApiClient):
             return True
 
         def generate(self, messages, **kw):
-            assert any("Al Ramsa CONTEXT" in m.content for m in messages)  # grounded prompt
+            assert any("AEAI CONTEXT" in m.content for m in messages)  # grounded prompt
             return GenerationResult(
                 "Use باچر when talking about plans, e.g. باچر الجمعة.", "ollama", "fake-model"
             )

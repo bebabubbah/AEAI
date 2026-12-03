@@ -1,4 +1,4 @@
-"""The Al Ramsa lexicon: a dictionary-first view of approved/visible curriculum language.
+"""The AEAI lexicon: a dictionary-first view of approved/visible curriculum language.
 
 Transliteration between Arabic script and Latin is done in this order:
 

@@ -58,7 +58,7 @@ def dev_checkout(body: DevCheckoutIn, db: DB, user: CurrentUser) -> dict[str, An
     if not get_settings().billing_dev_mode:
         raise HTTPException(503, "Payments are not available yet.")
     if body.plan == Plan.INSTITUTIONAL:
-        raise HTTPException(400, "Institutional plans are set up by Al Ramsa for organisations.")
+        raise HTTPException(400, "Institutional plans are set up by AEAI for organisations.")
     now = datetime.now(UTC)
     for s in db.query(Subscription).filter(
         Subscription.user_id == user.id, Subscription.status == SubscriptionStatus.ACTIVE.value

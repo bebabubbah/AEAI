@@ -18,7 +18,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name
 def create_app() -> FastAPI:
     settings = get_settings()
     app = FastAPI(
-        title="Al Ramsa API",
+        title="AEAI API",
         version="0.1.0",
         description="Emirati Arabic learning platform API",
         docs_url=None if settings.is_production else "/api/docs",

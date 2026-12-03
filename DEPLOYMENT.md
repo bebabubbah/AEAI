@@ -1,6 +1,6 @@
-# Deploying Al Ramsa (Vercel + Railway)
+# Deploying AEAI (Vercel + Railway)
 
-This guide publishes the Al Ramsa prototype at a public link you can share with testers.
+This guide publishes the AEAI prototype at a public link you can share with testers.
 
 ```
  Learner's browser ──https──▶  Vercel  (frontend: Next.js, folder frontend/)
@@ -16,9 +16,6 @@ This guide publishes the Al Ramsa prototype at a public link you can share with 
 
 Expect about **30–45 minutes** the first time.
 
-> **Live deployment (2 Dec 2026):** frontend https://alramsa-prototype.vercel.app · API https://api-production-70ae33a8.up.railway.app
-> (Railway project `alramsa-prototype`, services `api` + `Postgres`, volume `api-volume` at `/app/var`; Vercel project `alramsa-prototype`).
->
 > Lessons from the first real deploy, already reflected in the code:
 > - Railway **ignored `railway.json`** for a CLI upload (no pre-deploy step, no health check). The Docker image therefore
 >   runs `python -m app.cli predeploy` (migrations + seed, idempotent) **on start**, before Uvicorn. This works on any host.
@@ -47,7 +44,7 @@ The project has no commits yet. From the project folder:
 cd ~/Desktop/AEAI
 git status                    # .env, node_modules, .venv, backend/var must NOT appear
 git add .
-git commit -m "Al Ramsa prototype"
+git commit -m "AEAI prototype"
 gh repo create aeai --private --source . --push      # or create a private repo on github.com and push
 ```
 
@@ -100,7 +97,7 @@ gh repo create aeai --private --source . --push      # or create a private repo 
    AEAI_PROTOTYPE_NOTICE=true
    ```
 
-   `AEAI_PROTOTYPE_NOTICE=true` shows "Prototype concept prepared for Al Ramsa Institute · not an official Al Ramsa product". Switch it to `false` (and redeploy) only once Al Ramsa approves the app under their name.
+   `AEAI_PROTOTYPE_NOTICE=true` shows a "Prototype" notice. Switch it to `false` (and redeploy) for a final release.
 
    Use no trailing slash, and it must be `https://`; the build stops with a clear error otherwise. These are read **at build time**, so redeploy after changing them.
 5. **Deploy.** Your site is `https://aeai-preview.vercel.app`.
@@ -149,16 +146,16 @@ On your **phone** and a **laptop**, using the Vercel URL:
 - [ ] Sign in as admin and open **/admin**: the overview shows your test users.
 - [ ] *Forgot password* shows "Email reset isn't available in this preview" (expected unless you configure SMTP; see below).
 
-## 6. What to tell Al Ramsa Institute's testers
+## 6. What to tell testers
 
 Suggested message:
 
-> This is an early prototype of Al Ramsa. Lessons marked **"Awaiting native-speaker review"** were drafted by our team and haven't been checked by native Emirati speakers yet. Your corrections are very welcome. The **Premium** switch on the Plans page is a test feature; no payment is ever taken. Password-reset emails are switched off in this preview, so if you forget your password, contact us. There's no audio recorded by native speakers yet; where your device supports it, a clearly labelled synthetic voice is used instead.
+> This is an early prototype of AEAI. Lessons marked **"Awaiting native-speaker review"** were drafted by our team and haven't been checked by native Emirati speakers yet. Your corrections are very welcome. The **Premium** switch on the Plans page is a test feature; no payment is ever taken. Password-reset emails are switched off in this preview, so if you forget your password, contact us. There's no audio recorded by native speakers yet; where your device supports it, a clearly labelled synthetic voice is used instead.
 
 Practical notes:
 
 - Testers create their own accounts. Many sign-ups from one office network are fine (up to 60 per hour per IP address by default).
-- If Al Ramsa staff will review language, give them the `language_reviewer` role (step 4) and point them to **/admin/review**.
+- If AEAI staff will review language, give them the `language_reviewer` role (step 4) and point them to **/admin/review**.
 - Test accounts and their activity are stored in your Railway database. Delete them after the pilot if you promised to (Admin → Users can deactivate; learners can delete their own account from Profile).
 
 ## 7. Optional: enable password-reset emails
@@ -171,7 +168,7 @@ AEAI_SMTP_HOST=smtp.yourprovider.com
 AEAI_SMTP_PORT=587
 AEAI_SMTP_USERNAME=...
 AEAI_SMTP_PASSWORD=...          # keep it only in Railway, never in the repo
-AEAI_SMTP_FROM=Al Ramsa <no-reply@yourdomain.com>
+AEAI_SMTP_FROM=AEAI <no-reply@yourdomain.com>
 ```
 
 Reset links use `AEAI_FRONTEND_URL`. The forgot-password page switches back to sending emails automatically.
@@ -188,7 +185,7 @@ Reset links use `AEAI_FRONTEND_URL`. The forgot-password page switches back to s
 | Symptom | Cause / fix |
 |---|---|
 | Vercel build fails: "AEAI_API_URL is not set" or "must be an https:// URL" | Set it in Vercel → Settings → Environment Variables, then redeploy. |
-| Site loads but every action says "Can't reach Al Ramsa" or shows 502/504 | `AEAI_API_URL` is wrong, or the Railway service is down. Open `<api>/api/health`. |
+| Site loads but every action says "Can't reach AEAI" or shows 502/504 | `AEAI_API_URL` is wrong, or the Railway service is down. Open `<api>/api/health`. |
 | Railway deploy fails with `Unsafe production configuration` | Fix the variable the message names (step 2.5). |
 | Sign-in "works" but you're immediately signed out | You're on the Railway URL instead of the Vercel URL, or `AEAI_COOKIE_SECURE` isn't `true`. Always use the Vercel link. |
 | Everyone suddenly gets "Too many attempts" | `AEAI_TRUST_PROXY_HEADERS` isn't `true`, so all users share Vercel's IP. Set it and redeploy. |

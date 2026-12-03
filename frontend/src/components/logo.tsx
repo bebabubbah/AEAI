@@ -1,11 +1,11 @@
 import clsx from "clsx";
 
 /**
- * Al Ramsa mark: an arch, the doorway shape found throughout Emirati architecture,
+ * AEAI mark: an arch, the doorway shape found throughout Emirati architecture,
  * framing a single nuqta (the dot that distinguishes Arabic letters). The arch
  * suggests an open door into a language; the dot is the first detail you learn.
  */
-export function LogoMark({ className, title = "Al Ramsa" }: { className?: string; title?: string }) {
+export function LogoMark({ className, title = "AEAI" }: { className?: string; title?: string }) {
   return (
     <svg viewBox="0 0 40 40" className={clsx("shrink-0", className)} role="img" aria-label={title}>
       <rect width="40" height="40" rx="11" fill="var(--color-emerald-800)" />
@@ -20,7 +20,7 @@ export function Logo({ className, tone = "dark" }: { className?: string; tone?: 
     <span className={clsx("inline-flex items-center gap-2.5", className)}>
       <LogoMark className="size-8" />
       <span className={clsx("font-display text-[1.35rem] font-semibold tracking-[0.06em]", tone === "dark" ? "text-ink-950" : "text-ivory-50")}>
-        Al Ramsa
+        AEAI
       </span>
     </span>
   );

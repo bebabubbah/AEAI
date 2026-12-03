@@ -1,6 +1,6 @@
 """Latin transliteration / Arabizi normalisation.
 
-Emirati Arabic has no single standard Latin spelling. Al Ramsa therefore compares Latin
+Emirati Arabic has no single standard Latin spelling. AEAI therefore compares Latin
 text on two levels:
 
 * ``plain``: lower-case, scholarly diacritics removed (ḥ→h, ā→a), punctuation and

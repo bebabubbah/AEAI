@@ -8,9 +8,9 @@ A reviewer can *reject* content, with a required comment, and it returns to the 
 
 Editing the language fields of approved or published content (Arabic, transliteration, translations, payload, answers and so on) **automatically returns it to `awaiting_review`**, and the change is logged.
 
-## Al Ramsa transliteration scheme
+## AEAI transliteration scheme
 
-| Arabic | Al Ramsa | Common alternatives the engine accepts |
+| Arabic | AEAI | Common alternatives the engine accepts |
 |---|---|---|
 | ح | ḥ | h, 7 |
 | ع | ʿ | 3, ', (omitted) |

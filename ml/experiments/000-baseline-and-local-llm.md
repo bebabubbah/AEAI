@@ -1,4 +1,4 @@
-# Experiment 000: Al Ramsa baseline engine + optional local LLM
+# Experiment 000: AEAI baseline engine + optional local LLM
 
 - **Date:** 2026-11-30
 - **Engine:** `aeai-baseline` 0.1.0 (registry: origin `aeai-software`)

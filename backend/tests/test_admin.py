@@ -182,7 +182,7 @@ def test_audio_upload_requires_consent_and_valid_file(api: ApiClient, db: Sessio
         "/api/admin/audio",
         files=files,
         data={
-            "license": "Al Ramsa recording agreement v1",
+            "license": "AEAI recording agreement v1",
             "consent_confirmed": "true",
             "speaker_label": "Speaker A",
             "speaker_is_native_emirati": "true",

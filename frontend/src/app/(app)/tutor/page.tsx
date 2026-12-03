@@ -51,8 +51,8 @@ function TutorHome() {
 
   return (
     <div>
-      <PageHeader eyebrow="Al Ramsa Tutor" title="Your Emirati Arabic teacher">
-        {s.engine_description}{s.llm_enrichment && " A local language model adds extra explanations, checked against the Al Ramsa lexicon."}
+      <PageHeader eyebrow="AEAI Tutor" title="Your Emirati Arabic teacher">
+        {s.engine_description}{s.llm_enrichment && " A local language model adds extra explanations, checked against the AEAI lexicon."}
       </PageHeader>
       <div className="mb-6 flex flex-wrap items-center gap-3 text-sm text-ink-600">
         <Badge tone="emerald">{s.usage.used_today} / {s.usage.daily_limit} messages today</Badge>

@@ -109,10 +109,10 @@ def request_password_reset(db: Session, email: str) -> None:
     link = f"{settings.frontend_url.rstrip('/')}/reset-password?token={token}"
     send_email(
         to=user.email,
-        subject="Reset your Al Ramsa password",
+        subject="Reset your AEAI password",
         body=(
             f"Hello {user.profile.display_name},\n\n"
-            f"Use this link to choose a new Al Ramsa password. It expires in {settings.password_reset_ttl_minutes} minutes:\n\n"
+            f"Use this link to choose a new AEAI password. It expires in {settings.password_reset_ttl_minutes} minutes:\n\n"
             f"{link}\n\nIf you didn't ask for this, you can ignore this email.\n"
         ),
     )

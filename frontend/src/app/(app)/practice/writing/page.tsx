@@ -44,7 +44,7 @@ export default function WritingLabPage() {
   return (
     <div>
       <PageHeader eyebrow="Writing lab" title="Write Emirati Arabic">
-        Type in Arabic script or Latin letters (Arabizi is fine). Al Ramsa checks each word against its lexicon and tells you whether it&apos;s
+        Type in Arabic script or Latin letters (Arabizi is fine). AEAI checks each word against its lexicon and tells you whether it&apos;s
         correct, an accepted spelling variant, a probable typo, a formal MSA word, or something it can&apos;t verify.
       </PageHeader>
       <Card className="p-5 sm:p-6">

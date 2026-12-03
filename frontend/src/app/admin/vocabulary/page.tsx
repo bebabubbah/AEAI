@@ -40,7 +40,7 @@ export default function LexiconAdmin() {
         <h2 className="text-lg">{editing ? `Edit “${editing.arabic}”` : "Add an entry"}</h2>
         <div className="grid gap-3 sm:grid-cols-3">
           <Field label="Arabic"><Input dir="rtl" lang="ar" value={f.arabic} onChange={set("arabic")} /></Field>
-          <Field label="Transliteration (Al Ramsa scheme)"><Input value={f.transliteration} onChange={set("transliteration")} /></Field>
+          <Field label="Transliteration (AEAI scheme)"><Input value={f.transliteration} onChange={set("transliteration")} /></Field>
           <Field label="English meaning"><Input value={f.en} onChange={set("en")} /></Field>
           <Field label="Latin spelling variants" hint="comma-separated, e.g. sh7alak, shhalak"><Input value={f.transliteration_variants} onChange={set("transliteration_variants")} /></Field>
           <Field label="Arabic spelling variants"><Input dir="rtl" value={f.arabic_variants} onChange={set("arabic_variants")} /></Field>

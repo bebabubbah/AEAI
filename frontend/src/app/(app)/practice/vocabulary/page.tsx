@@ -60,7 +60,7 @@ export default function VocabularyPage() {
       )}
       {state && <p className="mb-4 text-sm text-ink-500">{debounced ? `${state.total} matches` : `Showing ${Math.min(state.items.length, state.total)} of ${state.total} words`}</p>}
       {!state ? <Spinner /> : state.error && !state.items.length ? <ErrorState message={state.error.message} onRetry={() => setPages((p) => p)} /> : state.items.length === 0 && !loading ? (
-        <EmptyState title="No matches">Al Ramsa doesn&apos;t have that in its lexicon yet.</EmptyState>
+        <EmptyState title="No matches">AEAI doesn&apos;t have that in its lexicon yet.</EmptyState>
       ) : (
         <>
           <div className={cx("grid gap-3 sm:grid-cols-2 lg:grid-cols-3 transition-opacity", loading && "opacity-60")}>

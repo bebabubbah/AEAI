@@ -28,7 +28,7 @@ def transliterate(body: TransliterateIn, db: DB, _user: CurrentUser) -> dict[str
     result["notice"] = (
         None
         if conv.fully_from_dictionary
-        else "Some words aren't in the Al Ramsa lexicon, so they were converted with approximate rules. "
+        else "Some words aren't in the AEAI lexicon, so they were converted with approximate rules. "
         "Arabic script doesn't write short vowels and Arabizi has no fixed standard, so treat those parts as a guess."
     )
     return result

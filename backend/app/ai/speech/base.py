@@ -1,6 +1,6 @@
 """Speech recognition and pronunciation assessment interfaces.
 
-Not yet implemented: Al Ramsa does not fabricate speech-recognition results. These
+Not yet implemented: AEAI does not fabricate speech-recognition results. These
 interfaces define where a self-hosted engine (e.g. whisper.cpp fine-tuned on
 consented Emirati recordings) will plug in. Until then the frontend offers
 record-and-compare self-assessment only (the learner hears their own recording
@@ -42,4 +42,4 @@ class NotConfiguredRecognizer:
         return False
 
     def transcribe(self, audio: bytes, mime: str, language: str = "ar-AE") -> Transcript:
-        raise NotImplementedError("Speech recognition is not configured in this Al Ramsa build.")
+        raise NotImplementedError("Speech recognition is not configured in this AEAI build.")
